@@ -1,0 +1,3687 @@
+[
+  {
+    "id": 1,
+    "code_name": "google_bigquery",
+    "name": "BigQuery",
+    "category": "Google Cloud",
+    "image_source": "/logos/google_bigquery.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": true,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": true,
+    "source_form": [
+      {
+        "key": "json_credentials",
+        "label": "JSON Credentials",
+        "type": "textarea",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "project",
+        "label": "Project ID",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": [
+      {
+        "key": "json_credentials",
+        "label": "JSON Credentials",
+        "type": "textarea",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "project",
+        "label": "Project ID",
+        "type": "text",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code_name": "rdbms_postgres",
+    "name": "PostgreSQL",
+    "category": "Database",
+    "image_source": "/logos/rdbms_postgres.png",
+    "can_hash_columns": true,
+    "can_list_columns": true,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "db",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": true,
+    "source_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": true,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": true,
+        "placeholder": "5432"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": true,
+        "placeholder": "user name"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "database",
+        "label": "Database",
+        "type": "text",
+        "required": true,
+        "placeholder": "database name"
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "ensure_utc",
+        "label": "Ensure UTC",
+        "type": "switch",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "secret key",
+        "group": "advanced"
+      }
+    ],
+    "destination_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": true,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": true,
+        "placeholder": "5432"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": true,
+        "placeholder": "user name"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "database",
+        "label": "Database",
+        "type": "text",
+        "required": true,
+        "placeholder": "database name"
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "ensure_utc",
+        "label": "Ensure UTC",
+        "type": "switch",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "secret key",
+        "group": "advanced"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code_name": "rdbms_mysql",
+    "name": "MySQL",
+    "category": "Database",
+    "image_source": "/logos/rdbms_mysql.png",
+    "can_hash_columns": true,
+    "can_list_columns": true,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "db",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": true,
+    "source_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": true,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": true,
+        "placeholder": "3306"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": true,
+        "placeholder": "user name"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "database",
+        "label": "Database",
+        "type": "text",
+        "required": true,
+        "placeholder": "database name"
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "ensure_utc",
+        "label": "Ensure UTC",
+        "type": "switch",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "secret key",
+        "group": "advanced"
+      }
+    ],
+    "destination_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": true,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": true,
+        "placeholder": "3306"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": true,
+        "placeholder": "user name"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "database",
+        "label": "Database",
+        "type": "text",
+        "required": true,
+        "placeholder": "database name"
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "ensure_utc",
+        "label": "Ensure UTC",
+        "type": "switch",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "secret key",
+        "group": "advanced"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "code_name": "mongodb",
+    "name": "MongoDB",
+    "category": "Database",
+    "image_source": "/logos/mongodb.png",
+    "can_hash_columns": true,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "",
+        "label": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "hosts_and_ports_comma_separated",
+        "label": "Hosts and ports (comma-separated)",
+        "type": "text",
+        "required": true,
+        "placeholder": "host1:port1,host2:port2"
+      },
+      {
+        "key": "",
+        "label": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": false,
+        "help": "Leave blank for a replica set or several MongoDB instances."
+      },
+      {
+        "key": "username",
+        "label": "Username",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "authentication_database",
+        "label": "Authentication database",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "read_preference",
+        "label": "Read preference",
+        "type": "select",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "replica_set_name",
+        "label": "Replica set name",
+        "type": "text",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "extra_config_json_format",
+        "label": "Extra config (JSON format)",
+        "type": "textarea",
+        "required": false,
+        "group": "advanced"
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 6,
+    "code_name": "email",
+    "name": "Email",
+    "category": "API",
+    "image_source": "/logos/email.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "email_server",
+        "label": "Email server",
+        "type": "text",
+        "required": false,
+        "placeholder": "imap.gmail.com"
+      },
+      {
+        "key": "email",
+        "label": "Email",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 8,
+    "code_name": "tiktok_shop",
+    "name": "Tiktok Shop",
+    "category": "API",
+    "image_source": "/logos/tiktok_shop.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "TikTok Shop",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_key",
+        "label": "App Key",
+        "type": "text",
+        "required": false,
+        "help": "Partner Center → App & Service → your app. An in-house app can only be authorized by its own shop, so each shop has its own app. Empty = the default app in backend/.env."
+      },
+      {
+        "key": "app_secret",
+        "label": "App Secret",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "help": "Same app → App secret (copy icon). Needed when App Key is set."
+      },
+      {
+        "key": "service_id",
+        "label": "Service ID",
+        "type": "text",
+        "required": false,
+        "help": "The app's ID shown under its name (also service_id=… in its authorization link). Needed when App Key is set."
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 9,
+    "code_name": "lazada",
+    "name": "Lazada",
+    "category": "API",
+    "image_source": "/logos/lazada.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Lazada",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 11,
+    "code_name": "google_drive",
+    "name": "Google Drive",
+    "category": "Google Suite",
+    "image_source": "/logos/google_drive.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "Service account",
+        "options": [
+          "Service account"
+        ]
+      },
+      {
+        "key": "json_credentials",
+        "label": "JSON Credentials",
+        "type": "textarea",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 12,
+    "code_name": "google_sheets",
+    "name": "Google Sheets",
+    "category": "Google Suite",
+    "image_source": "/logos/google_sheets.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": true,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "Service account",
+        "options": [
+          "Service account"
+        ]
+      },
+      {
+        "key": "json_credentials",
+        "label": "JSON Credentials",
+        "type": "textarea",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "Service account",
+        "options": [
+          "Service account"
+        ]
+      },
+      {
+        "key": "json_credentials",
+        "label": "JSON Credentials",
+        "type": "textarea",
+        "required": true,
+        "secret": true
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "code_name": "facebook_ads",
+    "name": "Facebook Ads",
+    "category": "API",
+    "image_source": "/logos/facebook_ads.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Facebook",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 14,
+    "code_name": "google_ad_manager",
+    "name": "Google Ad Manager",
+    "category": "API",
+    "image_source": "/logos/google_ad_manager.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "Google",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "get_all_ad_account_levels",
+        "label": "Get all ad account levels",
+        "type": "switch",
+        "required": false
+      },
+      {
+        "key": "get_active_accounts_only",
+        "label": "Get active accounts only",
+        "type": "switch",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 15,
+    "code_name": "google_analytics_v4",
+    "name": "Google Analytics v4",
+    "category": "API",
+    "image_source": "/logos/google_analytics_v4.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "Google",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 16,
+    "code_name": "rdbms_mssql",
+    "name": "Microsoft SQL Server",
+    "category": "Database",
+    "image_source": "/logos/rdbms_mssql.png",
+    "can_hash_columns": true,
+    "can_list_columns": true,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "db",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": true,
+    "source_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": true,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": true,
+        "placeholder": "1433"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": true,
+        "placeholder": "user name"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "database",
+        "label": "Database",
+        "type": "text",
+        "required": true,
+        "placeholder": "database name"
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "ensure_utc",
+        "label": "Ensure UTC",
+        "type": "switch",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "secret key",
+        "group": "advanced"
+      }
+    ],
+    "destination_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": true,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": true,
+        "placeholder": "1433"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": true,
+        "placeholder": "user name"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "database",
+        "label": "Database",
+        "type": "text",
+        "required": true,
+        "placeholder": "database name"
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "ensure_utc",
+        "label": "Ensure UTC",
+        "type": "switch",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "secret key",
+        "group": "advanced"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "code_name": "youtube_analytics",
+    "name": "YouTube Analytics",
+    "category": "API",
+    "image_source": "/logos/youtube_analytics.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "Google",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 18,
+    "code_name": "shopee",
+    "name": "Shopee",
+    "category": "API",
+    "image_source": "/logos/shopee.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Shopee",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false,
+        "help": "Optional. If left blank, the shop name from Shopee is used as the table suffix."
+      },
+      {
+        "key": "partner_id",
+        "label": "Partner ID",
+        "type": "text",
+        "required": false,
+        "help": "Shopee Open Platform (open.shopee.com) → Console → App List → your app → Live Partner ID. Empty = the default app in backend/.env (SHOPEE_PARTNER_ID)."
+      },
+      {
+        "key": "partner_key",
+        "label": "Partner Key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "help": "Same app → Live Partner Key. Needed when Partner ID is set."
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 19,
+    "code_name": "tiktok_ads",
+    "name": "TikTok Ads",
+    "category": "API",
+    "image_source": "/logos/tiktok_ads.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "TikTok",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": false,
+        "help": "TikTok for Business developer app (business-api.tiktok.com → My Apps). Its Advertiser redirect URL must be http://localhost:8000/api/v1/oauth/callback/tiktok_ads. Empty = the default app in backend/.env."
+      },
+      {
+        "key": "app_secret",
+        "label": "Secret",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "help": "Same app → Secret. Needed when App ID is set."
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 20,
+    "code_name": "nhanhvn",
+    "name": "Nhanh.vn",
+    "category": "API",
+    "image_source": "/logos/nhanhvn.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_version",
+        "label": "API Version",
+        "type": "select",
+        "required": false,
+        "default": "v3",
+        "options": [
+          "v3"
+        ]
+      },
+      {
+        "key": "business_name",
+        "label": "Business name",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 21,
+    "code_name": "criteo",
+    "name": "Criteo",
+    "category": "API",
+    "image_source": "/logos/criteo.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "client_secret",
+        "label": "Client Secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 22,
+    "code_name": "xml_endpoint",
+    "name": "XML Endpoint",
+    "category": "API",
+    "image_source": "/logos/xml_endpoint.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "endpoint_url",
+        "label": "Endpoint URL",
+        "type": "text",
+        "required": true,
+        "placeholder": "Link to XML endpoint, example: https://yourdomain.com/feed.xml"
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 23,
+    "code_name": "haravan",
+    "name": "Haravan",
+    "category": "API",
+    "image_source": "/logos/haravan.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 24,
+    "code_name": "kiotviet",
+    "name": "KiotViet Retail",
+    "category": "API",
+    "image_source": "/logos/kiotviet.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "client_secret",
+        "label": "Client Secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "shop_name",
+        "label": "Shop name",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 25,
+    "code_name": "cloud_team",
+    "name": "Cloud Team",
+    "category": "API",
+    "image_source": "/logos/cloud_team.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_base_url",
+        "label": "API Base Url",
+        "type": "text",
+        "required": true,
+        "placeholder": "https://abc.cloudteam.vn"
+      },
+      {
+        "key": "secret",
+        "label": "Secret",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 26,
+    "code_name": "caresoft",
+    "name": "CareSoft",
+    "category": "API",
+    "image_source": "/logos/caresoft.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "domain",
+        "label": "Domain",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "api_token",
+        "label": "API Token",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 27,
+    "code_name": "lark",
+    "name": "Lark Base",
+    "category": "API",
+    "image_source": "/logos/lark.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "Lark",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": true,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "ONE app",
+        "options": [
+          "ONE app"
+        ]
+      }
+    ],
+    "destination_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "ONE app",
+        "options": [
+          "ONE app"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "code_name": "getfly",
+    "name": "GetFly CRM",
+    "category": "API",
+    "image_source": "/logos/getfly.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "company_name",
+        "label": "Company name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "getfly_version",
+        "label": "Getfly version",
+        "type": "select",
+        "required": false,
+        "default": "v6",
+        "options": [
+          "v6"
+        ]
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 29,
+    "code_name": "subiz",
+    "name": "Subiz Chat",
+    "category": "API",
+    "image_source": "/logos/subiz.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "enable_webhook",
+        "label": "Enable webhook",
+        "type": "switch",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 30,
+    "code_name": "oracle_soap",
+    "name": "Oracle BI Publisher",
+    "category": "API",
+    "image_source": "/logos/oracle_soap.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "url",
+        "label": "URL",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "user_id",
+        "label": "User ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 31,
+    "code_name": "insider_web_push",
+    "name": "Insiders Web Push",
+    "category": "API",
+    "image_source": "/logos/insider_web_push.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "partner_id",
+        "label": "Partner ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 32,
+    "code_name": "facebook_page_insights",
+    "name": "Facebook Page Insights",
+    "category": "API",
+    "image_source": "/logos/facebook_page_insights.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Facebook",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 33,
+    "code_name": "palexy",
+    "name": "Palexy",
+    "category": "API",
+    "image_source": "/logos/palexy.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 34,
+    "code_name": "rdbms_oracledb",
+    "name": "Oracle Database",
+    "category": "Database",
+    "image_source": "/logos/rdbms_oracledb.png",
+    "can_hash_columns": true,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "db",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": true,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": true,
+        "placeholder": "1521"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": true,
+        "placeholder": "user name"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "",
+        "label": "",
+        "type": "select",
+        "required": false
+      },
+      {
+        "key": "",
+        "label": "",
+        "type": "text",
+        "required": false,
+        "placeholder": "ORCLCDB"
+      },
+      {
+        "key": "private_ip",
+        "label": "Private IP",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1",
+        "group": "advanced"
+      },
+      {
+        "key": "ensure_utc",
+        "label": "Ensure UTC",
+        "type": "switch",
+        "required": false,
+        "group": "advanced"
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "secret key",
+        "group": "advanced"
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 35,
+    "code_name": "mux",
+    "name": "Mux",
+    "category": "API",
+    "image_source": "/logos/mux.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "token_id",
+        "label": "Token ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "token_secret",
+        "label": "Token Secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 36,
+    "code_name": "stripe",
+    "name": "Stripe",
+    "category": "API",
+    "image_source": "/logos/stripe.webp",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 37,
+    "code_name": "mixpanel",
+    "name": "Mixpanel",
+    "category": "API",
+    "image_source": "/logos/mixpanel.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "service_account_username",
+        "label": "Service account username",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "service_account_secret",
+        "label": "Service account secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "server_location",
+        "label": "Server location",
+        "type": "select",
+        "required": false,
+        "default": "US",
+        "options": [
+          "US"
+        ]
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 38,
+    "code_name": "pancake_pos",
+    "name": "Pancake POS",
+    "category": "API",
+    "image_source": "/logos/pancake_pos.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false,
+        "help": "Optional, for your own reference."
+      },
+      {
+        "key": "shop_id",
+        "label": "Shop ID",
+        "type": "text",
+        "required": true,
+        "help": "Pancake POS → Settings → Shop ID (the number in pos.pancake.vn/shop/<id>)"
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "help": "Pancake POS → Settings → Application → API KEY → Create"
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 39,
+    "code_name": "notion",
+    "name": "Notion",
+    "category": "API",
+    "image_source": "/logos/notion.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "Notion",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 40,
+    "code_name": "paypal",
+    "name": "Paypal",
+    "category": "API",
+    "image_source": "/logos/paypal.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "client_secret",
+        "label": "Client secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 41,
+    "code_name": "misa_amis",
+    "name": "MISA AMIS",
+    "category": "API",
+    "image_source": "/logos/misa_amis.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "org_company_code",
+        "label": "Org company code",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "access_code",
+        "label": "Access code",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 42,
+    "code_name": "shopbase",
+    "name": "ShopBase",
+    "category": "API",
+    "image_source": "/logos/shopbase.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_key",
+        "label": "API key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "base_url",
+        "label": "Base Url",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 43,
+    "code_name": "instagram_insights",
+    "name": "Instagram Insights",
+    "category": "API",
+    "image_source": "/logos/instagram_insights.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Instagram",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 44,
+    "code_name": "shopify",
+    "name": "Shopify",
+    "category": "API",
+    "image_source": "/logos/shopify.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "shop_name",
+        "label": "Shop name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "Dev Dashboard app",
+        "options": [
+          "Dev Dashboard app"
+        ]
+      },
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "client_secret",
+        "label": "Client Secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "shopify_plan",
+        "label": "Shopify plan",
+        "type": "select",
+        "required": false,
+        "default": "Basic",
+        "options": [
+          "Basic"
+        ]
+      },
+      {
+        "key": "app_has_read_users_permission",
+        "label": "App has read_users permission",
+        "type": "switch",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 45,
+    "code_name": "sapo_web",
+    "name": "Sapo Web",
+    "category": "API",
+    "image_source": "/logos/sapo_web.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "store_name",
+        "label": "Store name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "version",
+        "label": "Version",
+        "type": "select",
+        "required": false,
+        "default": "v3",
+        "options": [
+          "v3"
+        ]
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret key",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "group": "advanced"
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 46,
+    "code_name": "pancake",
+    "name": "Pancake Chat",
+    "category": "API",
+    "image_source": "/logos/pancake.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "access_token",
+        "label": "Access Token",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "help": "Pancake (pages.fm) → Account → Personal Settings → API Access Token. Valid up to 90 days; the user must be an admin of the pages to load."
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 47,
+    "code_name": "tiktok_account_insights",
+    "name": "Tiktok Account Insights",
+    "category": "API",
+    "image_source": "/logos/tiktok_account_insights.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "TikTok",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "ONE app",
+        "options": [
+          "ONE app"
+        ]
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 48,
+    "code_name": "zalo_oa",
+    "name": "Zalo OA",
+    "category": "API",
+    "image_source": "/logos/zalo_oa.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Zalo",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 49,
+    "code_name": "oncustomer",
+    "name": "OnCustomer",
+    "category": "API",
+    "image_source": "/logos/oncustomer.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "domain",
+        "label": "Domain",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "api_token",
+        "label": "API Token",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 50,
+    "code_name": "cukcuk",
+    "name": "CukCuk",
+    "category": "API",
+    "image_source": "/logos/cukcuk.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "domain",
+        "label": "Domain",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "secret",
+        "label": "Secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 51,
+    "code_name": "shopee_ads",
+    "name": "Shopee Ads",
+    "category": "API",
+    "image_source": "/logos/shopee_ads.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Shopee",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 52,
+    "code_name": "htsoft",
+    "name": "HTsoft",
+    "category": "API",
+    "image_source": "/logos/htsoft.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "client_tag",
+        "label": "Client Tag",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 53,
+    "code_name": "apple_app_store",
+    "name": "Apple App Store",
+    "category": "API",
+    "image_source": "/logos/apple_app_store.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_key_type",
+        "label": "API Key Type",
+        "type": "select",
+        "required": true
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "private_key",
+        "label": "Private Key",
+        "type": "textarea",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "app",
+        "label": "App",
+        "type": "select",
+        "required": true,
+        "default": "Select an app",
+        "options": [
+          "Select an app"
+        ]
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 54,
+    "code_name": "mepuzz",
+    "name": "MePuzz",
+    "category": "API",
+    "image_source": "/logos/mepuzz.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_code",
+        "label": "App Code",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 55,
+    "code_name": "smax",
+    "name": "Smax",
+    "category": "API",
+    "image_source": "/logos/smax.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "business_alias",
+        "label": "Business Alias",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "token",
+        "label": "Token",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 56,
+    "code_name": "google_search_console",
+    "name": "Google Search Console",
+    "category": "API",
+    "image_source": "/logos/google_search_console.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "Google",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 57,
+    "code_name": "kafka",
+    "name": "Kafka",
+    "category": "Pub Sub System",
+    "image_source": "/logos/kafka.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "consumer_group",
+        "label": "Consumer group",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "bootstrap_servers",
+        "label": "Bootstrap Servers",
+        "type": "text",
+        "required": true,
+        "placeholder": "host1:port1, host2:port2, host3:port3, ..."
+      },
+      {
+        "key": "offset_reset",
+        "label": "Offset Reset",
+        "type": "select",
+        "required": true,
+        "default": "Earliest",
+        "options": [
+          "Earliest"
+        ]
+      },
+      {
+        "key": "security_protocol",
+        "label": "Security protocol",
+        "type": "select",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 58,
+    "code_name": "lazada_ads",
+    "name": "Lazada Ads",
+    "category": "API",
+    "image_source": "/logos/lazada_ads.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Lazada",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 59,
+    "code_name": "kiotviet_fnb",
+    "name": "KiotViet F&B",
+    "category": "API",
+    "image_source": "/logos/kiotviet_fnb.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "client_secret",
+        "label": "Client Secret",
+        "type": "password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "shop_name",
+        "label": "Shop name",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 60,
+    "code_name": "vietful",
+    "name": "VietFul",
+    "category": "API",
+    "image_source": "/logos/vietful.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "realm",
+        "label": "Realm",
+        "type": "text",
+        "required": true,
+        "help": "Client code VietFul gave you: the first three letters of the link you log in with (e.g. lyb)"
+      },
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "type": "text",
+        "required": true,
+        "help": "VietFul portal → Developer Settings → Client ID"
+      },
+      {
+        "key": "client_secret",
+        "label": "Client Secret",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "help": "VietFul portal → Developer Settings → Client Secret"
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 61,
+    "code_name": "namitech",
+    "name": "Namitech",
+    "category": "API",
+    "image_source": "/logos/namitech.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_sub_domain",
+        "label": "API Sub Domain",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "api_token",
+        "label": "API Token",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 62,
+    "code_name": "ghn",
+    "name": "Giao Hang Nhanh",
+    "category": "API",
+    "image_source": "/logos/ghn.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "token_api",
+        "label": "Token API",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 63,
+    "code_name": "sapo_pos",
+    "name": "Sapo POS",
+    "category": "API",
+    "image_source": "/logos/sapo_pos.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "store_name",
+        "label": "Store Name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "secret_key",
+        "label": "Secret Key",
+        "type": "password",
+        "required": true,
+        "secret": true,
+        "group": "advanced"
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 64,
+    "code_name": "ghtk",
+    "name": "Giao Hang Tiet Kiem",
+    "category": "API",
+    "image_source": "/logos/ghtk.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "token_api",
+        "label": "Token API",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 65,
+    "code_name": "insider_analytics",
+    "name": "Insiders Analytics",
+    "category": "API",
+    "image_source": "/logos/insider_analytics.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "partner_name",
+        "label": "Partner name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "partner_id",
+        "label": "Partner ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 66,
+    "code_name": "loyverse",
+    "name": "Loyverse",
+    "category": "API",
+    "image_source": "/logos/loyverse.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "access_token",
+        "label": "Access token",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 67,
+    "code_name": "stocky",
+    "name": "Stocky (Shopify App)",
+    "category": "API",
+    "image_source": "/logos/stocky.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "shop_name",
+        "label": "Shop name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 68,
+    "code_name": "misa_crm",
+    "name": "MISA CRM",
+    "category": "API",
+    "image_source": "/logos/misa_crm.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "app_secret",
+        "label": "App secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 69,
+    "code_name": "xero",
+    "name": "Xero",
+    "category": "API",
+    "image_source": "/logos/xero.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Xero",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 70,
+    "code_name": "cin7_core",
+    "name": "Cin7 Core",
+    "category": "API",
+    "image_source": "/logos/cin7_core.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_id",
+        "label": "Account ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "application_key",
+        "label": "Application key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 71,
+    "code_name": "aws_s3",
+    "name": "S3",
+    "category": "AWS",
+    "image_source": "/logos/aws_s3.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": true,
+    "can_test_connection": false,
+    "can_be_source": false,
+    "can_be_destination": true,
+    "source_form": null,
+    "destination_form": [
+      {
+        "key": "access_key_id",
+        "label": "Access key ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "secret_access_key",
+        "label": "Secret access key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "s3_bucket_name",
+        "label": "S3 bucket name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "s3_prefix_path",
+        "label": "S3 prefix path",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "s3_region",
+        "label": "S3 Region",
+        "type": "text",
+        "required": false,
+        "placeholder": "ap-southeast-1"
+      },
+      {
+        "key": "use_athena_as_query_engine",
+        "label": "Use Athena as query engine",
+        "type": "switch",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "code_name": "aws_redshift",
+    "name": "Redshift",
+    "category": "AWS",
+    "image_source": "/logos/aws_redshift.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": true,
+    "can_test_connection": false,
+    "can_be_source": false,
+    "can_be_destination": true,
+    "source_form": null,
+    "destination_form": [
+      {
+        "key": "access_key_id",
+        "label": "Access key ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "secret_access_key",
+        "label": "Secret access key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "s3_bucket_name",
+        "label": "S3 bucket name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "s3_prefix_path",
+        "label": "S3 prefix path",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "region",
+        "label": "Region",
+        "type": "text",
+        "required": false,
+        "placeholder": "ap-southeast-1"
+      },
+      {
+        "key": "redshift_workgroup",
+        "label": "Redshift workgroup",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "redshift_iam_role_arn",
+        "label": "Redshift IAM role ARN",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "redshift_database",
+        "label": "Redshift database",
+        "type": "select",
+        "required": false,
+        "default": "Select database",
+        "options": [
+          "Select database"
+        ]
+      },
+      {
+        "key": "redshift_database_schema",
+        "label": "Redshift database schema",
+        "type": "text",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "code_name": "pinterest",
+    "name": "Pinterest",
+    "category": "API",
+    "image_source": "/logos/pinterest.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Pinterest",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 74,
+    "code_name": "huboo",
+    "name": "Huboo",
+    "category": "API",
+    "image_source": "/logos/huboo.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_token",
+        "label": "API Token",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 75,
+    "code_name": "basprovn",
+    "name": "Baspro",
+    "category": "API",
+    "image_source": "/logos/basprovn.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_client_code",
+        "label": "API client code",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_client_secret",
+        "label": "API client secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "request_client_code",
+        "label": "Request client code",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "warehouse_code",
+        "label": "Warehouse code",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 76,
+    "code_name": "lark_sheets",
+    "name": "Lark Sheets",
+    "category": "API",
+    "image_source": "/logos/lark_sheets.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "oauth",
+    "oauth_provider": "Lark",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": true,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "ONE app",
+        "options": [
+          "ONE app"
+        ]
+      }
+    ],
+    "destination_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "ONE app",
+        "options": [
+          "ONE app"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "code_name": "lark_approval",
+    "name": "Lark Approval",
+    "category": "API",
+    "image_source": "/logos/lark_approval.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "Custom app",
+        "options": [
+          "Custom app"
+        ]
+      },
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "app_secret",
+        "label": "App secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 78,
+    "code_name": "clickhouse",
+    "name": "ClickHouse",
+    "category": "Database",
+    "image_source": "/logos/clickhouse.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "db",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": false,
+    "can_be_destination": true,
+    "source_form": null,
+    "destination_form": [
+      {
+        "key": "host",
+        "label": "Host",
+        "type": "text",
+        "required": false,
+        "placeholder": "127.0.0.1"
+      },
+      {
+        "key": "port",
+        "label": "Port",
+        "type": "text",
+        "required": false,
+        "placeholder": "8123"
+      },
+      {
+        "key": "username",
+        "label": "User",
+        "type": "text",
+        "required": false,
+        "placeholder": "default"
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": false,
+        "secret": true,
+        "placeholder": "password"
+      },
+      {
+        "key": "database",
+        "label": "Database",
+        "type": "text",
+        "required": false,
+        "placeholder": "default"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "code_name": "adjust",
+    "name": "Adjust",
+    "category": "API",
+    "image_source": "/logos/adjust.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": false,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_token",
+        "label": "API Token",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 80,
+    "code_name": "klaviyo",
+    "name": "Klaviyo",
+    "category": "API",
+    "image_source": "/logos/klaviyo.jpg",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 81,
+    "code_name": "amazon",
+    "name": "Amazon",
+    "category": "API",
+    "image_source": "/logos/amazon.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Amazon",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "ONE app",
+        "options": [
+          "ONE app"
+        ]
+      },
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "seller_central_marketplace",
+        "label": "Seller Central marketplace",
+        "type": "select",
+        "required": false,
+        "default": "US",
+        "options": [
+          "US"
+        ]
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 82,
+    "code_name": "amazon_ads",
+    "name": "Amazon Ads",
+    "category": "API",
+    "image_source": "/logos/amazon_ads.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Amazon Ads",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "region",
+        "label": "Region",
+        "type": "select",
+        "required": false,
+        "default": "North America (NA)",
+        "options": [
+          "North America (NA)"
+        ]
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 83,
+    "code_name": "google_business_profile",
+    "name": "Google Business Profile",
+    "category": "API",
+    "image_source": "/logos/google_business_profile.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "app_secret",
+        "label": "App secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 84,
+    "code_name": "shopee_ams",
+    "name": "Shopee Affiliate Marketing Solution",
+    "category": "API",
+    "image_source": "/logos/shopee_ams.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Shopee",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false,
+        "help": "Optional. If left blank, the shop name from Shopee is used as the table suffix."
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 85,
+    "code_name": "jst_erp",
+    "name": "JST ERP",
+    "category": "API",
+    "image_source": "/logos/jst_erp.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [],
+    "destination_form": null
+  },
+  {
+    "id": 86,
+    "code_name": "south_telecom_vn",
+    "name": "South Telecom VN",
+    "category": "API",
+    "image_source": "/logos/south_telecom_vn.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_secret",
+        "label": "API Secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 87,
+    "code_name": "google_play_store",
+    "name": "Google Play Store",
+    "category": "Google Cloud",
+    "image_source": "/logos/google_play_store.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "json_credentials",
+        "label": "JSON Credentials",
+        "type": "textarea",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "authorized_bucket_id",
+        "label": "Authorized bucket ID",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 88,
+    "code_name": "anchanto",
+    "name": "Anchanto",
+    "category": "API",
+    "image_source": "/logos/anchanto.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_secret",
+        "label": "API Secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 89,
+    "code_name": "fpt_vmsmart",
+    "name": "FPT VMSmart",
+    "category": "API",
+    "image_source": "/logos/fpt_vmsmart.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 90,
+    "code_name": "pitel_call_center",
+    "name": "PiTEL Call Center",
+    "category": "API",
+    "image_source": "/logos/pitel_call_center.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_url",
+        "label": "API URL",
+        "type": "text",
+        "required": false,
+        "placeholder": "example.tel4vn.com"
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 91,
+    "code_name": "lark_admin",
+    "name": "Lark Admin",
+    "category": "API",
+    "image_source": "/logos/lark_admin.jpg",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "Custom app",
+        "options": [
+          "Custom app"
+        ]
+      },
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "app_secret",
+        "label": "App secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 92,
+    "code_name": "omicallvn",
+    "name": "OmiCall",
+    "category": "API",
+    "image_source": "/logos/omicallvn.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 93,
+    "code_name": "oviro",
+    "name": "Oviro",
+    "category": "API",
+    "image_source": "/logos/oviro.png",
+    "can_hash_columns": true,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_secret",
+        "label": "API Secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "company_id",
+        "label": "Company ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "base_url",
+        "label": "Base URL",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 94,
+    "code_name": "lark_attendance",
+    "name": "Lark Attendance",
+    "category": "API",
+    "image_source": "/logos/lark_attendance.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "app_type",
+        "label": "App type",
+        "type": "select",
+        "required": false,
+        "default": "Custom app",
+        "options": [
+          "Custom app"
+        ]
+      },
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "app_secret",
+        "label": "App secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 95,
+    "code_name": "high_level",
+    "name": "HighLevel",
+    "category": "API",
+    "image_source": "/logos/high_level.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "location_ids",
+        "label": "Location IDs",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_token",
+        "label": "API Token",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 96,
+    "code_name": "istore_isend",
+    "name": "iStore iSend",
+    "category": "API",
+    "image_source": "/logos/istore_isend.jpg",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "base_url",
+        "label": "Base URL",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "account_number",
+        "label": "Account number",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "password",
+        "label": "Password",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 97,
+    "code_name": "sapo_invoice",
+    "name": "Sapo Invoice",
+    "category": "API",
+    "image_source": "/logos/sapo_invoice.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "account_name",
+        "label": "Account name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "client_secret",
+        "label": "Client secret",
+        "type": "password",
+        "required": false,
+        "secret": true
+      },
+      {
+        "key": "connected_tenant_id",
+        "label": "Connected tenant ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "connected_tenant_name",
+        "label": "Connected tenant name",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 98,
+    "code_name": "shopee_brand_portal",
+    "name": "Shopee Brand Portal",
+    "category": "API",
+    "image_source": "/logos/shopee_brand_portal.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "oauth",
+    "oauth_provider": "Shopee",
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "timezone",
+        "label": "Timezone",
+        "type": "select",
+        "required": false,
+        "default": "GMT+7",
+        "options": [
+          "GMT+7"
+        ]
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 99,
+    "code_name": "openai_ads",
+    "name": "OpenAI Ads",
+    "category": "API",
+    "image_source": "/logos/openai_ads.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": true,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "api_token",
+        "label": "API Token",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  },
+  {
+    "id": 100,
+    "code_name": "flash_fulfillment",
+    "name": "Flash Fulfillment",
+    "category": "API",
+    "image_source": "/logos/flash_fulfillment.png",
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "ignore_destination_table_name_config": true,
+    "auth_kind": "key",
+    "oauth_provider": null,
+    "has_default_settings": false,
+    "can_test_connection": false,
+    "can_be_source": true,
+    "can_be_destination": false,
+    "source_form": [
+      {
+        "key": "base_url",
+        "label": "Base URL",
+        "type": "text",
+        "required": false,
+        "placeholder": "https://open.flashfulfillment.vn"
+      },
+      {
+        "key": "merchant_id",
+        "label": "Merchant ID",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "api_key",
+        "label": "API Key",
+        "type": "password",
+        "required": false,
+        "secret": true
+      }
+    ],
+    "destination_form": null
+  }
+]

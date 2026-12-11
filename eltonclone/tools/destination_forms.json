@@ -1,0 +1,1136 @@
+{
+ "BigQuery": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=1",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nBigQuery"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "JSON Credentials *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "JSON Credentials *"
+   },
+   {
+    "label": "Project ID",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Project ID"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nGeneral information\nType\nBigQuery\nName\nDescription\nConfiguration\nJSON Credentials *\nProject ID\nDefault settings\nTest connection\nCancel\nCreate destination"
+ },
+ "PostgreSQL": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=2",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPostgreSQL"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host *"
+   },
+   {
+    "label": "Port *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "5432",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port *"
+   },
+   {
+    "label": "User *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "user name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Database *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "database name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Database *"
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Ensure UTC",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Ensure UTC"
+   },
+   {
+    "label": "Secret key",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "secret key",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nShow documentation\nGeneral information\nType\nPostgreSQL\nName\nDescription\nConfiguration\nHost *\nPort *\nUser *\nPassword *\nDatabase *\nAdvanced settings\nPrivate IP\nEnsure UTC\nSecret key\nTest connection\nCancel\nCreate destination"
+ },
+ "Redshift": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=72",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nRedshift"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Access key ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Access key ID"
+   },
+   {
+    "label": "Secret access key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret access key"
+   },
+   {
+    "label": "S3 bucket name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "S3 bucket name\nSee\nAWS bucket naming rules."
+   },
+   {
+    "label": "S3 prefix path",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "S3 prefix path"
+   },
+   {
+    "label": "Region",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "ap-southeast-1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Region\nTo see all available regions, please go to\nAWS Regions."
+   },
+   {
+    "label": "Redshift workgroup",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Redshift workgroup"
+   },
+   {
+    "label": "Redshift IAM role ARN",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Redshift IAM role ARN"
+   },
+   {
+    "label": "Redshift database",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Redshift database\nSelect database"
+   },
+   {
+    "label": "Redshift database schema",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": "public"
+     }
+    ],
+    "extra": "",
+    "text": "Redshift database schema"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nShow documentation\nGeneral information\nType\nRedshift\nName\nDescription\nConfiguration\nAccess key ID\nSecret access key\nDefault settings\nThese settings serve as the default configurations for establishing new connections in Basic mode, facilitating quicker creation. You have the flexibility to customize configurations for individual connections later using Advanced mode. If these default configurations are left unspecified in Basic mode, a system-generated name will be assigned automatically.\nS3 bucket name\nSee\nAWS bucket naming rules.\nS3 prefix path\nRegion\nTo see all available regions, please go to\nAWS Regions.\nRedshift workgroup\nRedshift IAM role ARN\nRedshift database\nSelect database\nRedshift database schema\nCancel\nCreate destination"
+ },
+ "Lark Sheets": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=76",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLark Sheets"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nShow documentation\nGeneral information\nType\nLark Sheets\nName\nDescription\nConfiguration\nApp type\nElton app\n\nYou'll authorize this destination with Lark after you create it.\n\nCancel\nCreate destination"
+ },
+ "S3": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=71",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nS3"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Access key ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Access key ID"
+   },
+   {
+    "label": "Secret access key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret access key"
+   },
+   {
+    "label": "S3 bucket name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "S3 bucket name\nSee\nAWS bucket naming rules."
+   },
+   {
+    "label": "S3 prefix path",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "S3 prefix path"
+   },
+   {
+    "label": "S3 Region",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "ap-southeast-1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "S3 Region\nTo see all available regions, please go to\nAWS Regions."
+   },
+   {
+    "label": "Use Athena as query engine",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Use Athena as query engine"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nGeneral information\nType\nS3\nName\nDescription\nConfiguration\nAccess key ID\nSecret access key\nDefault settings\nThese settings serve as the default configurations for establishing new connections in Basic mode, facilitating quicker creation. You have the flexibility to customize configurations for individual connections later using Advanced mode. If these default configurations are left unspecified in Basic mode, a system-generated name will be assigned automatically.\nS3 bucket name\nSee\nAWS bucket naming rules.\nS3 prefix path\nS3 Region\nTo see all available regions, please go to\nAWS Regions.\nUse Athena as query engine\nCancel\nCreate destination"
+ },
+ "MySQL": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=3",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMySQL"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host *"
+   },
+   {
+    "label": "Port *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "3306",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port *"
+   },
+   {
+    "label": "User *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "user name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Database *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "database name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Database *"
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Ensure UTC",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Ensure UTC"
+   },
+   {
+    "label": "Secret key",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "secret key",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nShow documentation\nGeneral information\nType\nMySQL\nName\nDescription\nConfiguration\nHost *\nPort *\nUser *\nPassword *\nDatabase *\nAdvanced settings\nPrivate IP\nEnsure UTC\nSecret key\nTest connection\nCancel\nCreate destination"
+ },
+ "Microsoft SQL Server": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=16",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMicrosoft SQL Server"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host *"
+   },
+   {
+    "label": "Port *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "1433",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port *"
+   },
+   {
+    "label": "User *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "user name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Database *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "database name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Database *"
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Ensure UTC",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Ensure UTC"
+   },
+   {
+    "label": "Secret key",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "secret key",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nShow documentation\nGeneral information\nType\nMicrosoft SQL Server\nName\nDescription\nConfiguration\nHost *\nPort *\nUser *\nPassword *\nDatabase *\nAdvanced settings\nPrivate IP\nEnsure UTC\nSecret key\nTest connection\nCancel\nCreate destination"
+ },
+ "Lark Base": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=27",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLark Base"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nGeneral information\nType\nLark Base\nName\nDescription\nConfiguration\nApp type\nElton app\n\nYou'll authorize this destination with Lark after you create it.\n\nCancel\nCreate destination"
+ },
+ "Google Sheets": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=12",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Sheets"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nService account"
+   },
+   {
+    "label": "JSON Credentials *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "JSON Credentials *"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nGeneral information\nType\nGoogle Sheets\nName\nDescription\nConfiguration\nApp type\nService account\nJSON Credentials *\nCancel\nCreate destination"
+ },
+ "ClickHouse": {
+  "url": "https://eltondata.com/en/app/destination/create?sourceTypeId=78",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nClickHouse"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host"
+   },
+   {
+    "label": "Port",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "8123",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port"
+   },
+   {
+    "label": "User",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "default",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User"
+   },
+   {
+    "label": "Password",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password"
+   },
+   {
+    "label": "Database",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "default",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Database"
+   }
+  ],
+  "text": "Destinations\n/\nCreate destination\nShow documentation\nGeneral information\nType\nClickHouse\nName\nDescription\nConfiguration\nHost\nPort\nUser\nPassword\nDatabase\nTest connection\nCancel\nCreate destination"
+ }
+}

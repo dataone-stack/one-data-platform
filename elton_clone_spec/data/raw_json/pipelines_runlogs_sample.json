@@ -1,0 +1,5175 @@
+{
+ "7086": {
+  "type": "shopee",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+      "duration": 15.207964,
+      "end_time": "2026-10-30T06:09:01+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7860852,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T06:01:40+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T11:00:00+00:00",
+      "duration": 16.92351,
+      "end_time": "2026-10-29T22:09:18+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7858253,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T22:00:56+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T07:00:00+00:00",
+      "duration": 15.426676,
+      "end_time": "2026-10-29T18:09:35+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7855572,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T18:01:56+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T03:00:00+00:00",
+      "duration": 15.203277,
+      "end_time": "2026-10-29T14:09:28+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7852800,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T14:01:50+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T23:00:00+00:00",
+      "duration": 16.537900999999998,
+      "end_time": "2026-10-29T10:09:29+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7849949,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T10:01:44+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T15:00:00+00:00",
+      "duration": 16.387536,
+      "end_time": "2026-10-29T06:09:14+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7846821,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T06:01:26+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T11:00:00+00:00",
+      "duration": 15.011733,
+      "end_time": "2026-10-28T22:08:48+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7844239,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T22:00:55+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T07:00:00+00:00",
+      "duration": 15.658227,
+      "end_time": "2026-10-28T18:09:22+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7841538,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T18:01:29+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T03:00:00+00:00",
+      "duration": 15.447433,
+      "end_time": "2026-10-28T14:10:27+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7838828,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T14:01:56+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T23:00:00+00:00",
+      "duration": 15.721903000000001,
+      "end_time": "2026-10-28T10:09:17+07:00",
+      "extra_data": {
+       "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing."
+      },
+      "id": 7835907,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T10:00:58+07:00",
+      "status": "failed"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+    "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+    "end_time": "2026-10-30T06:09:01+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_order_detail.load_data_order_detail",
+       "source": "extract_data",
+       "target": "process_order_detail.load_data_order_detail",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_payment_escrow_detail.load_data_payment_escrow_detail",
+       "source": "extract_data",
+       "target": "process_payment_escrow_detail.load_data_payment_escrow_detail",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_payment_escrow_listing.load_data_payment_escrow_listing",
+       "source": "extract_data",
+       "target": "process_payment_escrow_listing.load_data_payment_escrow_listing",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_payment_wallet_transaction.load_data_payment_wallet_transaction",
+       "source": "extract_data",
+       "target": "process_payment_wallet_transaction.load_data_payment_wallet_transaction",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_tracking_number.load_data_tracking_number",
+       "source": "extract_data",
+       "target": "process_tracking_number.load_data_tracking_number",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product.load_data_product",
+       "source": "extract_data",
+       "target": "process_product.load_data_product",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_return.load_data_return",
+       "source": "extract_data",
+       "target": "process_return.load_data_return",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_sbs_current_inventory.load_data_sbs_current_inventory",
+       "source": "extract_data",
+       "target": "process_sbs_current_inventory.load_data_sbs_current_inventory",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_sbs_bound_whs_info.load_data_sbs_bound_whs_info",
+       "source": "extract_data",
+       "target": "process_sbs_bound_whs_info.load_data_sbs_bound_whs_info",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product_extra_info.load_data_product_extra_info",
+       "source": "extract_data",
+       "target": "process_product_extra_info.load_data_product_extra_info",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_product_extra_info.load_data_product_extra_info->end",
+       "source": "process_product_extra_info.load_data_product_extra_info",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_payment_wallet_transaction.load_data_payment_wallet_transaction->end",
+       "source": "process_payment_wallet_transaction.load_data_payment_wallet_transaction",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_order_detail.load_data_order_detail->end",
+       "source": "process_order_detail.load_data_order_detail",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_sbs_current_inventory.load_data_sbs_current_inventory->end",
+       "source": "process_sbs_current_inventory.load_data_sbs_current_inventory",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_return.load_data_return->end",
+       "source": "process_return.load_data_return",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_tracking_number.load_data_tracking_number->end",
+       "source": "process_tracking_number.load_data_tracking_number",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_payment_escrow_detail.load_data_payment_escrow_detail->end",
+       "source": "process_payment_escrow_detail.load_data_payment_escrow_detail",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_payment_escrow_listing.load_data_payment_escrow_listing->end",
+       "source": "process_payment_escrow_listing.load_data_payment_escrow_listing",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_sbs_bound_whs_info.load_data_sbs_bound_whs_info->end",
+       "source": "process_sbs_bound_whs_info.load_data_sbs_bound_whs_info",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_product.load_data_product->end",
+       "source": "process_product.load_data_product",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 2,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": "Cannot refresh access token! It might be expired, please try re-authorizing.",
+        "label": "Extract Data",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_failed"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Order Detail",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_order_detail.load_data_order_detail"
+       },
+       "id": "process_order_detail.load_data_order_detail",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_order_detail.load_data_order_detail",
+       "task_name": "Load Data Order Detail",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Payment Escrow Detail",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_payment_escrow_detail.load_data_payment_escrow_detail"
+       },
+       "id": "process_payment_escrow_detail.load_data_payment_escrow_detail",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_payment_escrow_detail.load_data_payment_escrow_detail",
+       "task_name": "Load Data Payment Escrow Detail",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Payment Escrow Listing",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_payment_escrow_listing.load_data_payment_escrow_listing"
+       },
+       "id": "process_payment_escrow_listing.load_data_payment_escrow_listing",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_payment_escrow_listing.load_data_payment_escrow_listing",
+       "task_name": "Load Data Payment Escrow Listing",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Payment Wallet Transaction",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_payment_wallet_transaction.load_data_payment_wallet_transaction"
+       },
+       "id": "process_payment_wallet_transaction.load_data_payment_wallet_transaction",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_payment_wallet_transaction.load_data_payment_wallet_transaction",
+       "task_name": "Load Data Payment Wallet Transaction",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Tracking Number",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_tracking_number.load_data_tracking_number"
+       },
+       "id": "process_tracking_number.load_data_tracking_number",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_tracking_number.load_data_tracking_number",
+       "task_name": "Load Data Tracking Number",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_product.load_data_product"
+       },
+       "id": "process_product.load_data_product",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product.load_data_product",
+       "task_name": "Load Data Product",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Return",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_return.load_data_return"
+       },
+       "id": "process_return.load_data_return",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_return.load_data_return",
+       "task_name": "Load Data Return",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Sbs Current Inventory",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_sbs_current_inventory.load_data_sbs_current_inventory"
+       },
+       "id": "process_sbs_current_inventory.load_data_sbs_current_inventory",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_sbs_current_inventory.load_data_sbs_current_inventory",
+       "task_name": "Load Data Sbs Current Inventory",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Sbs Bound Whs Info",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_sbs_bound_whs_info.load_data_sbs_bound_whs_info"
+       },
+       "id": "process_sbs_bound_whs_info.load_data_sbs_bound_whs_info",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_sbs_bound_whs_info.load_data_sbs_bound_whs_info",
+       "task_name": "Load Data Sbs Bound Whs Info",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product Extra Info",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "process_product_extra_info.load_data_product_extra_info"
+       },
+       "id": "process_product_extra_info.load_data_product_extra_info",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product_extra_info.load_data_product_extra_info",
+       "task_name": "Load Data Product Extra Info",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-shopee-a859f1b6-73ce-463d-9246-d98e7563f1e7",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 7086,
+        "pipeline_run_log_id": 7860852,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 7086,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7860852,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T06:01:40+07:00",
+    "status": "failed"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "7020": {
+  "type": "vietful",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+      "duration": 581.9825909999998,
+      "end_time": "2026-10-30T09:09:43+07:00",
+      "extra_data": null,
+      "id": 7863198,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T09:00:10+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-30T00:00:00+00:00",
+      "duration": 581.4019780000001,
+      "end_time": "2026-10-30T08:09:42+07:00",
+      "extra_data": null,
+      "id": 7862394,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T08:00:11+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T23:00:00+00:00",
+      "duration": 652.595754,
+      "end_time": "2026-10-30T07:10:39+07:00",
+      "extra_data": null,
+      "id": 7861707,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T07:00:12+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+      "duration": 732.4342300000001,
+      "end_time": "2026-10-30T06:24:31+07:00",
+      "extra_data": null,
+      "id": 7860790,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T06:00:51+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T14:00:00+00:00",
+      "duration": 683.9732250000001,
+      "end_time": "2026-10-29T22:27:20+07:00",
+      "extra_data": null,
+      "id": 7858235,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T22:00:47+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T13:00:00+00:00",
+      "duration": 622.7206729999999,
+      "end_time": "2026-10-29T21:10:22+07:00",
+      "extra_data": null,
+      "id": 7857559,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T21:00:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T12:00:00+00:00",
+      "duration": 606.661971,
+      "end_time": "2026-10-29T20:10:07+07:00",
+      "extra_data": null,
+      "id": 7856871,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T20:00:10+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T11:00:00+00:00",
+      "duration": 608.438466,
+      "end_time": "2026-10-29T19:10:06+07:00",
+      "extra_data": null,
+      "id": 7856323,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T19:00:08+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T10:00:00+00:00",
+      "duration": 713.0944810000001,
+      "end_time": "2026-10-29T18:24:10+07:00",
+      "extra_data": null,
+      "id": 7855499,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T18:00:55+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T09:00:00+00:00",
+      "duration": 603.4981449999998,
+      "end_time": "2026-10-29T17:10:07+07:00",
+      "extra_data": null,
+      "id": 7854829,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T17:00:10+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+    "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+    "end_time": "2026-10-30T09:09:43+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "process_product_inventory.load_data_product_inventory->end",
+       "source": "process_product_inventory.load_data_product_inventory",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_product_inventory_by_expired.load_data_product_inventory_by_expired->end",
+       "source": "process_product_inventory_by_expired.load_data_product_inventory_by_expired",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_outbound_request.load_data_outbound_request->end",
+       "source": "process_outbound_request.load_data_outbound_request",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_product.load_data_product->end",
+       "source": "process_product.load_data_product",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_inbound_request.load_data_inbound_request->end",
+       "source": "process_inbound_request.load_data_inbound_request",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_inbound_request.load_data_inbound_request",
+       "source": "extract_data",
+       "target": "process_inbound_request.load_data_inbound_request",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_outbound_request.load_data_outbound_request",
+       "source": "extract_data",
+       "target": "process_outbound_request.load_data_outbound_request",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product.load_data_product",
+       "source": "extract_data",
+       "target": "process_product.load_data_product",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product_inventory.load_data_product_inventory",
+       "source": "extract_data",
+       "target": "process_product_inventory.load_data_product_inventory",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product_inventory_by_expired.load_data_product_inventory_by_expired",
+       "source": "extract_data",
+       "target": "process_product_inventory_by_expired.load_data_product_inventory_by_expired",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Inbound Request",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "process_inbound_request.load_data_inbound_request"
+       },
+       "id": "process_inbound_request.load_data_inbound_request",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_inbound_request.load_data_inbound_request",
+       "task_name": "Load Data Inbound Request",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Outbound Request",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "process_outbound_request.load_data_outbound_request"
+       },
+       "id": "process_outbound_request.load_data_outbound_request",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_outbound_request.load_data_outbound_request",
+       "task_name": "Load Data Outbound Request",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "process_product.load_data_product"
+       },
+       "id": "process_product.load_data_product",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product.load_data_product",
+       "task_name": "Load Data Product",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product Inventory",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "process_product_inventory.load_data_product_inventory"
+       },
+       "id": "process_product_inventory.load_data_product_inventory",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product_inventory.load_data_product_inventory",
+       "task_name": "Load Data Product Inventory",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product Inventory By Expired",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "process_product_inventory_by_expired.load_data_product_inventory_by_expired"
+       },
+       "id": "process_product_inventory_by_expired.load_data_product_inventory_by_expired",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product_inventory_by_expired.load_data_product_inventory_by_expired",
+       "task_name": "Load Data Product Inventory By Expired",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-vietful-b828b6b0-17a9-4634-b6f3-fe3bee7cb70b",
+        "dag_run_id": "scheduled__2026-10-30T01:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 7020,
+        "pipeline_run_log_id": 7863198,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 7020,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      }
+     ]
+    },
+    "id": 7863198,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T09:00:10+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "9703": {
+  "type": "google_bigquery",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T00:30:00+00:00",
+      "duration": 120.40350799999999,
+      "end_time": "2026-10-30T07:32:26+07:00",
+      "extra_data": null,
+      "id": 7862108,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T07:30:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "manual__2026-10-29T06:33:33.500934+00:00",
+      "duration": 123.20262199999999,
+      "end_time": "2026-10-29T13:37:35+07:00",
+      "extra_data": null,
+      "id": 7852460,
+      "run_type": "manual",
+      "start_time": "2026-10-29T13:35:17+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T00:30:00+00:00",
+      "duration": 4.812395,
+      "end_time": "2026-10-29T11:43:26+07:00",
+      "extra_data": {
+       "error_message": "400 CREATE TABLE columns must be named, but column 13 has no name at [4:13]; reason: invalidQuery, location: query, message: CREATE TABLE columns must be named, but column 13 has no name at [4:13]\n\nLocation: asia-southeast1\nJob ID: eltondata_1793249005154115_2j7ol0th8pecf01bbc12c0340314c014d52c40e087\n"
+      },
+      "id": 7851056,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T11:42:04+07:00",
+      "status": "failed"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-google_bigquery-97aad5da-91ed-465a-b3a3-c0147137e161",
+    "dag_run_id": "scheduled__2026-10-29T00:30:00+00:00",
+    "end_time": "2026-10-30T07:32:26+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "transfer_data->end",
+       "source": "transfer_data",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "start->transfer_data",
+       "source": "start",
+       "target": "transfer_data",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-google_bigquery-97aad5da-91ed-465a-b3a3-c0147137e161",
+        "dag_run_id": "scheduled__2026-10-29T00:30:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 9703,
+        "pipeline_run_log_id": 7862108,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 9703,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-google_bigquery-97aad5da-91ed-465a-b3a3-c0147137e161",
+        "dag_run_id": "scheduled__2026-10-29T00:30:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 9703,
+        "pipeline_run_log_id": 7862108,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 9703,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-google_bigquery-97aad5da-91ed-465a-b3a3-c0147137e161",
+        "dag_run_id": "scheduled__2026-10-29T00:30:00+00:00",
+        "error_message": null,
+        "label": "Transfer Data",
+        "pipeline_id": 9703,
+        "pipeline_run_log_id": 7862108,
+        "task_id": "transfer_data"
+       },
+       "id": "transfer_data",
+       "pipeline_id": 9703,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "transfer_data",
+       "task_name": "Transfer Data",
+       "type": "task_success"
+      }
+     ]
+    },
+    "id": 7862108,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T07:30:09+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "6543": {
+  "type": "facebook_ads",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+      "duration": 127.42794799999999,
+      "end_time": "2026-10-30T07:17:54+07:00",
+      "extra_data": null,
+      "id": 7862001,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T07:15:15+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T00:15:00+00:00",
+      "duration": 140.53835199999997,
+      "end_time": "2026-10-30T02:18:04+07:00",
+      "extra_data": null,
+      "id": 7860088,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T02:15:13+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T19:15:00+00:00",
+      "duration": 133.962747,
+      "end_time": "2026-10-29T07:17:59+07:00",
+      "extra_data": null,
+      "id": 7847974,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T07:15:14+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T00:15:00+00:00",
+      "duration": 130.95143499999998,
+      "end_time": "2026-10-29T02:17:54+07:00",
+      "extra_data": null,
+      "id": 7846067,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T02:15:13+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T19:15:00+00:00",
+      "duration": 127.24308,
+      "end_time": "2026-10-28T07:17:49+07:00",
+      "extra_data": null,
+      "id": 7833990,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T07:15:13+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T00:15:00+00:00",
+      "duration": 130.215971,
+      "end_time": "2026-10-28T02:17:50+07:00",
+      "extra_data": null,
+      "id": 7832094,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T02:15:11+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-26T19:15:00+00:00",
+      "duration": 132.11586200000002,
+      "end_time": "2026-10-27T07:18:23+07:00",
+      "extra_data": null,
+      "id": 7820039,
+      "run_type": "scheduled",
+      "start_time": "2026-10-27T07:15:19+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-26T00:15:00+00:00",
+      "duration": 133.54947199999998,
+      "end_time": "2026-10-27T02:18:08+07:00",
+      "extra_data": null,
+      "id": 7818141,
+      "run_type": "scheduled",
+      "start_time": "2026-10-27T02:15:17+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-25T19:15:00+00:00",
+      "duration": 130.463874,
+      "end_time": "2026-10-26T07:18:08+07:00",
+      "extra_data": null,
+      "id": 7806131,
+      "run_type": "scheduled",
+      "start_time": "2026-10-26T07:15:17+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-25T00:15:00+00:00",
+      "duration": 128.046681,
+      "end_time": "2026-10-26T02:18:07+07:00",
+      "extra_data": null,
+      "id": 7804231,
+      "run_type": "scheduled",
+      "start_time": "2026-10-26T02:15:18+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-facebook_ads-a76bd760-9ca0-4569-989e-9a2d2fecee3b",
+    "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+    "end_time": "2026-10-30T07:17:54+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_ads.load_data_ads",
+       "source": "extract_data",
+       "target": "load_ads.load_data_ads",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_ad_creatives.load_data_ad_creatives",
+       "source": "extract_data",
+       "target": "load_ad_creatives.load_data_ad_creatives",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_ads_insights.load_data_ads_insights",
+       "source": "extract_data",
+       "target": "load_ads_insights.load_data_ads_insights",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_ads.load_data_ads->end",
+       "source": "load_ads.load_data_ads",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_ads_insights.load_data_ads_insights->end",
+       "source": "load_ads_insights.load_data_ads_insights",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_ad_creatives.load_data_ad_creatives->end",
+       "source": "load_ad_creatives.load_data_ad_creatives",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-facebook_ads-a76bd760-9ca0-4569-989e-9a2d2fecee3b",
+        "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 6543,
+        "pipeline_run_log_id": 7862001,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 6543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-facebook_ads-a76bd760-9ca0-4569-989e-9a2d2fecee3b",
+        "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 6543,
+        "pipeline_run_log_id": 7862001,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 6543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-facebook_ads-a76bd760-9ca0-4569-989e-9a2d2fecee3b",
+        "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+        "error_message": null,
+        "label": "Load Data Ads",
+        "pipeline_id": 6543,
+        "pipeline_run_log_id": 7862001,
+        "task_id": "load_ads.load_data_ads"
+       },
+       "id": "load_ads.load_data_ads",
+       "pipeline_id": 6543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_ads.load_data_ads",
+       "task_name": "Load Data Ads",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-facebook_ads-a76bd760-9ca0-4569-989e-9a2d2fecee3b",
+        "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+        "error_message": null,
+        "label": "Load Data Ad Creatives",
+        "pipeline_id": 6543,
+        "pipeline_run_log_id": 7862001,
+        "task_id": "load_ad_creatives.load_data_ad_creatives"
+       },
+       "id": "load_ad_creatives.load_data_ad_creatives",
+       "pipeline_id": 6543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_ad_creatives.load_data_ad_creatives",
+       "task_name": "Load Data Ad Creatives",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-facebook_ads-a76bd760-9ca0-4569-989e-9a2d2fecee3b",
+        "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+        "error_message": null,
+        "label": "Load Data Ads Insights",
+        "pipeline_id": 6543,
+        "pipeline_run_log_id": 7862001,
+        "task_id": "load_ads_insights.load_data_ads_insights"
+       },
+       "id": "load_ads_insights.load_data_ads_insights",
+       "pipeline_id": 6543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_ads_insights.load_data_ads_insights",
+       "task_name": "Load Data Ads Insights",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-facebook_ads-a76bd760-9ca0-4569-989e-9a2d2fecee3b",
+        "dag_run_id": "scheduled__2026-10-29T19:15:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 6543,
+        "pipeline_run_log_id": 7862001,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 6543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7862001,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T07:15:15+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "7038": {
+  "type": "shopee_ads",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+      "duration": 106.919456,
+      "end_time": "2026-10-30T06:22:33+07:00",
+      "extra_data": null,
+      "id": 7860937,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T06:02:58+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T11:00:00+00:00",
+      "duration": 106.346279,
+      "end_time": "2026-10-29T22:22:49+07:00",
+      "extra_data": null,
+      "id": 7858404,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T22:02:50+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T07:00:00+00:00",
+      "duration": 106.158199,
+      "end_time": "2026-10-29T18:23:12+07:00",
+      "extra_data": null,
+      "id": 7855641,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T18:03:00+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T03:00:00+00:00",
+      "duration": 105.67686599999999,
+      "end_time": "2026-10-29T14:22:25+07:00",
+      "extra_data": null,
+      "id": 7852886,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T14:03:04+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T23:00:00+00:00",
+      "duration": 109.993485,
+      "end_time": "2026-10-29T10:23:39+07:00",
+      "extra_data": null,
+      "id": 7850050,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T10:02:51+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T15:00:00+00:00",
+      "duration": 109.305189,
+      "end_time": "2026-10-29T06:23:16+07:00",
+      "extra_data": null,
+      "id": 7846932,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T06:02:52+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T11:00:00+00:00",
+      "duration": 105.03688,
+      "end_time": "2026-10-28T22:22:22+07:00",
+      "extra_data": null,
+      "id": 7844395,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T22:02:42+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T07:00:00+00:00",
+      "duration": 102.418925,
+      "end_time": "2026-10-28T18:23:38+07:00",
+      "extra_data": null,
+      "id": 7841642,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T18:03:01+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T03:00:00+00:00",
+      "duration": 111.57052100000001,
+      "end_time": "2026-10-28T14:24:06+07:00",
+      "extra_data": null,
+      "id": 7838903,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T14:03:00+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T23:00:00+00:00",
+      "duration": 121.052821,
+      "end_time": "2026-10-28T10:24:11+07:00",
+      "extra_data": null,
+      "id": 7836082,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T10:03:12+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-shopee_ads-a6e5aeb0-aa18-419a-8493-945505e50b05",
+    "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+    "end_time": "2026-10-30T06:22:33+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_cpc_ads_daily_performance.load_data_cpc_ads_daily_performance",
+       "source": "extract_data",
+       "target": "process_cpc_ads_daily_performance.load_data_cpc_ads_daily_performance",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product_campaign_daily_performance.load_data_product_campaign_daily_performance",
+       "source": "extract_data",
+       "target": "process_product_campaign_daily_performance.load_data_product_campaign_daily_performance",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_gms_campaign_daily_performance.load_data_gms_campaign_daily_performance",
+       "source": "extract_data",
+       "target": "process_gms_campaign_daily_performance.load_data_gms_campaign_daily_performance",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_product_campaign_daily_performance.load_data_product_campaign_daily_performance->end",
+       "source": "process_product_campaign_daily_performance.load_data_product_campaign_daily_performance",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_cpc_ads_daily_performance.load_data_cpc_ads_daily_performance->end",
+       "source": "process_cpc_ads_daily_performance.load_data_cpc_ads_daily_performance",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_gms_campaign_daily_performance.load_data_gms_campaign_daily_performance->end",
+       "source": "process_gms_campaign_daily_performance.load_data_gms_campaign_daily_performance",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-shopee_ads-a6e5aeb0-aa18-419a-8493-945505e50b05",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 7038,
+        "pipeline_run_log_id": 7860937,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 7038,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-shopee_ads-a6e5aeb0-aa18-419a-8493-945505e50b05",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 7038,
+        "pipeline_run_log_id": 7860937,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 7038,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-shopee_ads-a6e5aeb0-aa18-419a-8493-945505e50b05",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Cpc Ads Daily Performance",
+        "pipeline_id": 7038,
+        "pipeline_run_log_id": 7860937,
+        "task_id": "process_cpc_ads_daily_performance.load_data_cpc_ads_daily_performance"
+       },
+       "id": "process_cpc_ads_daily_performance.load_data_cpc_ads_daily_performance",
+       "pipeline_id": 7038,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_cpc_ads_daily_performance.load_data_cpc_ads_daily_performance",
+       "task_name": "Load Data Cpc Ads Daily Performance",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-shopee_ads-a6e5aeb0-aa18-419a-8493-945505e50b05",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product Campaign Daily Performance",
+        "pipeline_id": 7038,
+        "pipeline_run_log_id": 7860937,
+        "task_id": "process_product_campaign_daily_performance.load_data_product_campaign_daily_performance"
+       },
+       "id": "process_product_campaign_daily_performance.load_data_product_campaign_daily_performance",
+       "pipeline_id": 7038,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product_campaign_daily_performance.load_data_product_campaign_daily_performance",
+       "task_name": "Load Data Product Campaign Daily Performance",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-shopee_ads-a6e5aeb0-aa18-419a-8493-945505e50b05",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Gms Campaign Daily Performance",
+        "pipeline_id": 7038,
+        "pipeline_run_log_id": 7860937,
+        "task_id": "process_gms_campaign_daily_performance.load_data_gms_campaign_daily_performance"
+       },
+       "id": "process_gms_campaign_daily_performance.load_data_gms_campaign_daily_performance",
+       "pipeline_id": 7038,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_gms_campaign_daily_performance.load_data_gms_campaign_daily_performance",
+       "task_name": "Load Data Gms Campaign Daily Performance",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-shopee_ads-a6e5aeb0-aa18-419a-8493-945505e50b05",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 7038,
+        "pipeline_run_log_id": 7860937,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 7038,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7860937,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T06:02:58+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "6991": {
+  "type": "tiktok_shop",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+      "duration": 153.302128,
+      "end_time": "2026-10-30T06:23:30+07:00",
+      "extra_data": null,
+      "id": 7860933,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T06:02:50+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T11:00:00+00:00",
+      "duration": 144.48279,
+      "end_time": "2026-10-29T22:23:30+07:00",
+      "extra_data": null,
+      "id": 7858403,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T22:02:49+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T07:00:00+00:00",
+      "duration": 148.419105,
+      "end_time": "2026-10-29T18:23:08+07:00",
+      "extra_data": null,
+      "id": 7855646,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T18:03:03+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T03:00:00+00:00",
+      "duration": 146.042157,
+      "end_time": "2026-10-29T14:23:06+07:00",
+      "extra_data": null,
+      "id": 7852882,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T14:02:56+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T23:00:00+00:00",
+      "duration": 159.90160900000004,
+      "end_time": "2026-10-29T10:23:36+07:00",
+      "extra_data": null,
+      "id": 7850052,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T10:02:53+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T15:00:00+00:00",
+      "duration": 174.09608999999998,
+      "end_time": "2026-10-29T06:23:18+07:00",
+      "extra_data": null,
+      "id": 7846927,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T06:02:46+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T11:00:00+00:00",
+      "duration": 166.04677500000003,
+      "end_time": "2026-10-28T22:23:24+07:00",
+      "extra_data": null,
+      "id": 7844373,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T22:02:52+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T07:00:00+00:00",
+      "duration": 157.26828999999998,
+      "end_time": "2026-10-28T18:22:50+07:00",
+      "extra_data": null,
+      "id": 7841635,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T18:02:48+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T03:00:00+00:00",
+      "duration": 224.63063099999997,
+      "end_time": "2026-10-28T14:24:08+07:00",
+      "extra_data": null,
+      "id": 7838915,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T14:03:04+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T23:00:00+00:00",
+      "duration": 160.127511,
+      "end_time": "2026-10-28T10:23:42+07:00",
+      "extra_data": null,
+      "id": 7836085,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T10:03:16+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+    "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+    "end_time": "2026-10-30T06:23:30+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_order.load_data_order",
+       "source": "extract_data",
+       "target": "process_order.load_data_order",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_statement_transaction_order.load_data_statement_transaction_order",
+       "source": "extract_data",
+       "target": "process_statement_transaction_order.load_data_statement_transaction_order",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_return_order.load_data_return_order",
+       "source": "extract_data",
+       "target": "process_return_order.load_data_return_order",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product.load_data_product",
+       "source": "extract_data",
+       "target": "process_product.load_data_product",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_product_category.load_data_product_category",
+       "source": "extract_data",
+       "target": "process_product_category.load_data_product_category",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_warehouse.load_data_warehouse",
+       "source": "extract_data",
+       "target": "process_warehouse.load_data_warehouse",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_seller_affiliate_order.load_data_seller_affiliate_order",
+       "source": "extract_data",
+       "target": "process_seller_affiliate_order.load_data_seller_affiliate_order",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_analytics_shop_performance.load_data_analytics_shop_performance",
+       "source": "extract_data",
+       "target": "process_analytics_shop_performance.load_data_analytics_shop_performance",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_analytics_shop_video_performance.load_data_analytics_shop_video_performance",
+       "source": "extract_data",
+       "target": "process_analytics_shop_video_performance.load_data_analytics_shop_video_performance",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_analytics_shop_product_performance.load_data_analytics_shop_product_performance",
+       "source": "extract_data",
+       "target": "process_analytics_shop_product_performance.load_data_analytics_shop_product_performance",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_order.load_data_order->end",
+       "source": "process_order.load_data_order",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_return_order.load_data_return_order->end",
+       "source": "process_return_order.load_data_return_order",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_analytics_shop_product_performance.load_data_analytics_shop_product_performance->end",
+       "source": "process_analytics_shop_product_performance.load_data_analytics_shop_product_performance",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_statement_transaction_order.load_data_statement_transaction_order->end",
+       "source": "process_statement_transaction_order.load_data_statement_transaction_order",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_analytics_shop_video_performance.load_data_analytics_shop_video_performance->end",
+       "source": "process_analytics_shop_video_performance.load_data_analytics_shop_video_performance",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_product_category.load_data_product_category->end",
+       "source": "process_product_category.load_data_product_category",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_seller_affiliate_order.load_data_seller_affiliate_order->end",
+       "source": "process_seller_affiliate_order.load_data_seller_affiliate_order",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_analytics_shop_performance.load_data_analytics_shop_performance->end",
+       "source": "process_analytics_shop_performance.load_data_analytics_shop_performance",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_warehouse.load_data_warehouse->end",
+       "source": "process_warehouse.load_data_warehouse",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_product.load_data_product->end",
+       "source": "process_product.load_data_product",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Order",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_order.load_data_order"
+       },
+       "id": "process_order.load_data_order",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_order.load_data_order",
+       "task_name": "Load Data Order",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Statement Transaction Order",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_statement_transaction_order.load_data_statement_transaction_order"
+       },
+       "id": "process_statement_transaction_order.load_data_statement_transaction_order",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_statement_transaction_order.load_data_statement_transaction_order",
+       "task_name": "Load Data Statement Transaction Order",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Return Order",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_return_order.load_data_return_order"
+       },
+       "id": "process_return_order.load_data_return_order",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_return_order.load_data_return_order",
+       "task_name": "Load Data Return Order",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_product.load_data_product"
+       },
+       "id": "process_product.load_data_product",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product.load_data_product",
+       "task_name": "Load Data Product",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product Category",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_product_category.load_data_product_category"
+       },
+       "id": "process_product_category.load_data_product_category",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_product_category.load_data_product_category",
+       "task_name": "Load Data Product Category",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Warehouse",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_warehouse.load_data_warehouse"
+       },
+       "id": "process_warehouse.load_data_warehouse",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_warehouse.load_data_warehouse",
+       "task_name": "Load Data Warehouse",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Seller Affiliate Order",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_seller_affiliate_order.load_data_seller_affiliate_order"
+       },
+       "id": "process_seller_affiliate_order.load_data_seller_affiliate_order",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_seller_affiliate_order.load_data_seller_affiliate_order",
+       "task_name": "Load Data Seller Affiliate Order",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Analytics Shop Performance",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_analytics_shop_performance.load_data_analytics_shop_performance"
+       },
+       "id": "process_analytics_shop_performance.load_data_analytics_shop_performance",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_analytics_shop_performance.load_data_analytics_shop_performance",
+       "task_name": "Load Data Analytics Shop Performance",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Analytics Shop Video Performance",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_analytics_shop_video_performance.load_data_analytics_shop_video_performance"
+       },
+       "id": "process_analytics_shop_video_performance.load_data_analytics_shop_video_performance",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_analytics_shop_video_performance.load_data_analytics_shop_video_performance",
+       "task_name": "Load Data Analytics Shop Video Performance",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Analytics Shop Product Performance",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "process_analytics_shop_product_performance.load_data_analytics_shop_product_performance"
+       },
+       "id": "process_analytics_shop_product_performance.load_data_analytics_shop_product_performance",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_analytics_shop_product_performance.load_data_analytics_shop_product_performance",
+       "task_name": "Load Data Analytics Shop Product Performance",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_shop-52fb25ff-74be-412b-b5e5-559fd0f1cfdd",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 6991,
+        "pipeline_run_log_id": 7860933,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 6991,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7860933,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T06:02:50+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "8899": {
+  "type": "rdbms_postgres",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+      "duration": 553.656991,
+      "end_time": "2026-10-30T06:23:59+07:00",
+      "extra_data": null,
+      "id": 7860926,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T06:02:40+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T11:00:00+00:00",
+      "duration": 509.3837029999999,
+      "end_time": "2026-10-29T22:24:00+07:00",
+      "extra_data": null,
+      "id": 7858339,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T22:01:59+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T07:00:00+00:00",
+      "duration": 524.48191,
+      "end_time": "2026-10-29T18:24:16+07:00",
+      "extra_data": null,
+      "id": 7855636,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T18:02:50+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T03:00:00+00:00",
+      "duration": 554.970333,
+      "end_time": "2026-10-29T14:24:28+07:00",
+      "extra_data": null,
+      "id": 7852831,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T14:02:05+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T23:00:00+00:00",
+      "duration": 556.670763,
+      "end_time": "2026-10-29T10:24:03+07:00",
+      "extra_data": null,
+      "id": 7849987,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T10:01:59+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T15:00:00+00:00",
+      "duration": 554.3608700000001,
+      "end_time": "2026-10-29T06:24:04+07:00",
+      "extra_data": null,
+      "id": 7846873,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T06:01:56+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T11:00:00+00:00",
+      "duration": 540.835663,
+      "end_time": "2026-10-28T22:23:46+07:00",
+      "extra_data": null,
+      "id": 7844390,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T22:02:36+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T07:00:00+00:00",
+      "duration": 544.9398950000001,
+      "end_time": "2026-10-28T18:23:50+07:00",
+      "extra_data": null,
+      "id": 7841620,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T18:02:25+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T03:00:00+00:00",
+      "duration": 560.3485710000001,
+      "end_time": "2026-10-28T14:25:11+07:00",
+      "extra_data": null,
+      "id": 7838846,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T14:02:03+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T23:00:00+00:00",
+      "duration": 576.280046,
+      "end_time": "2026-10-28T10:24:53+07:00",
+      "extra_data": null,
+      "id": 7836090,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T10:03:18+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+    "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+    "end_time": "2026-10-30T06:23:59+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "check_connection->bank_account_number.check_table_state",
+       "source": "check_connection",
+       "target": "bank_account_number.check_table_state",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "bank_account_number.check_table_state->bank_account_number.extract_data",
+       "source": "bank_account_number.check_table_state",
+       "target": "bank_account_number.extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "bank_account_number.extract_data->bank_account_number.load_data_bank_account_number",
+       "source": "bank_account_number.extract_data",
+       "target": "bank_account_number.load_data_bank_account_number",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "check_connection->bank_transaction.check_table_state",
+       "source": "check_connection",
+       "target": "bank_transaction.check_table_state",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "bank_transaction.check_table_state->bank_transaction.extract_data",
+       "source": "bank_transaction.check_table_state",
+       "target": "bank_transaction.extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "bank_transaction.extract_data->bank_transaction.load_data_bank_transaction",
+       "source": "bank_transaction.extract_data",
+       "target": "bank_transaction.load_data_bank_transaction",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "start->check_connection",
+       "source": "start",
+       "target": "check_connection",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "check_connection->company_bank.check_table_state",
+       "source": "check_connection",
+       "target": "company_bank.check_table_state",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "company_bank.check_table_state->company_bank.extract_data",
+       "source": "company_bank.check_table_state",
+       "target": "company_bank.extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "company_bank.extract_data->company_bank.load_data_company_bank",
+       "source": "company_bank.extract_data",
+       "target": "company_bank.load_data_company_bank",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "check_connection->crawl_sms.check_table_state",
+       "source": "check_connection",
+       "target": "crawl_sms.check_table_state",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "crawl_sms.check_table_state->crawl_sms.extract_data",
+       "source": "crawl_sms.check_table_state",
+       "target": "crawl_sms.extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "crawl_sms.extract_data->crawl_sms.load_data_crawl_sms",
+       "source": "crawl_sms.extract_data",
+       "target": "crawl_sms.load_data_crawl_sms",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "bank_transaction.load_data_bank_transaction->end",
+       "source": "bank_transaction.load_data_bank_transaction",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "company_bank.load_data_company_bank->end",
+       "source": "company_bank.load_data_company_bank",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "shipping_reconciliation.load_data_shipping_reconciliation->end",
+       "source": "shipping_reconciliation.load_data_shipping_reconciliation",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "shipping_reconciliation_detail.load_data_shipping_reconciliation_detail->end",
+       "source": "shipping_reconciliation_detail.load_data_shipping_reconciliation_detail",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "bank_account_number.load_data_bank_account_number->end",
+       "source": "bank_account_number.load_data_bank_account_number",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "crawl_sms.load_data_crawl_sms->end",
+       "source": "crawl_sms.load_data_crawl_sms",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "check_connection->shipping_reconciliation.check_table_state",
+       "source": "check_connection",
+       "target": "shipping_reconciliation.check_table_state",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "shipping_reconciliation.check_table_state->shipping_reconciliation.extract_data",
+       "source": "shipping_reconciliation.check_table_state",
+       "target": "shipping_reconciliation.extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "shipping_reconciliation.extract_data->shipping_reconciliation.load_data_shipping_reconciliation",
+       "source": "shipping_reconciliation.extract_data",
+       "target": "shipping_reconciliation.load_data_shipping_reconciliation",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "check_connection->shipping_reconciliation_detail.check_table_state",
+       "source": "check_connection",
+       "target": "shipping_reconciliation_detail.check_table_state",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "shipping_reconciliation_detail.check_table_state->shipping_reconciliation_detail.extract_data",
+       "source": "shipping_reconciliation_detail.check_table_state",
+       "target": "shipping_reconciliation_detail.extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "shipping_reconciliation_detail.extract_data->shipping_reconciliation_detail.load_data_shipping_reconciliation_detail",
+       "source": "shipping_reconciliation_detail.extract_data",
+       "target": "shipping_reconciliation_detail.load_data_shipping_reconciliation_detail",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Check Table State",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "bank_account_number.check_table_state"
+       },
+       "id": "bank_account_number.check_table_state",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "bank_account_number.check_table_state",
+       "task_name": "Check Table State",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "bank_account_number.extract_data"
+       },
+       "id": "bank_account_number.extract_data",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "bank_account_number.extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Bank Account Number",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "bank_account_number.load_data_bank_account_number"
+       },
+       "id": "bank_account_number.load_data_bank_account_number",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "bank_account_number.load_data_bank_account_number",
+       "task_name": "Load Data Bank Account Number",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Check Table State",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "bank_transaction.check_table_state"
+       },
+       "id": "bank_transaction.check_table_state",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "bank_transaction.check_table_state",
+       "task_name": "Check Table State",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "bank_transaction.extract_data"
+       },
+       "id": "bank_transaction.extract_data",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "bank_transaction.extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Bank Transaction",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "bank_transaction.load_data_bank_transaction"
+       },
+       "id": "bank_transaction.load_data_bank_transaction",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "bank_transaction.load_data_bank_transaction",
+       "task_name": "Load Data Bank Transaction",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Check Connection",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "check_connection"
+       },
+       "id": "check_connection",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "check_connection",
+       "task_name": "Check Connection",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Check Table State",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "company_bank.check_table_state"
+       },
+       "id": "company_bank.check_table_state",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "company_bank.check_table_state",
+       "task_name": "Check Table State",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "company_bank.extract_data"
+       },
+       "id": "company_bank.extract_data",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "company_bank.extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Company Bank",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "company_bank.load_data_company_bank"
+       },
+       "id": "company_bank.load_data_company_bank",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "company_bank.load_data_company_bank",
+       "task_name": "Load Data Company Bank",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Check Table State",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "crawl_sms.check_table_state"
+       },
+       "id": "crawl_sms.check_table_state",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "crawl_sms.check_table_state",
+       "task_name": "Check Table State",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "crawl_sms.extract_data"
+       },
+       "id": "crawl_sms.extract_data",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "crawl_sms.extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Crawl Sms",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "crawl_sms.load_data_crawl_sms"
+       },
+       "id": "crawl_sms.load_data_crawl_sms",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "crawl_sms.load_data_crawl_sms",
+       "task_name": "Load Data Crawl Sms",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Check Table State",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "shipping_reconciliation.check_table_state"
+       },
+       "id": "shipping_reconciliation.check_table_state",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "shipping_reconciliation.check_table_state",
+       "task_name": "Check Table State",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "shipping_reconciliation.extract_data"
+       },
+       "id": "shipping_reconciliation.extract_data",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "shipping_reconciliation.extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Shipping Reconciliation",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "shipping_reconciliation.load_data_shipping_reconciliation"
+       },
+       "id": "shipping_reconciliation.load_data_shipping_reconciliation",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "shipping_reconciliation.load_data_shipping_reconciliation",
+       "task_name": "Load Data Shipping Reconciliation",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Check Table State",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "shipping_reconciliation_detail.check_table_state"
+       },
+       "id": "shipping_reconciliation_detail.check_table_state",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "shipping_reconciliation_detail.check_table_state",
+       "task_name": "Check Table State",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "shipping_reconciliation_detail.extract_data"
+       },
+       "id": "shipping_reconciliation_detail.extract_data",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "shipping_reconciliation_detail.extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Shipping Reconciliation Detail",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "shipping_reconciliation_detail.load_data_shipping_reconciliation_detail"
+       },
+       "id": "shipping_reconciliation_detail.load_data_shipping_reconciliation_detail",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "shipping_reconciliation_detail.load_data_shipping_reconciliation_detail",
+       "task_name": "Load Data Shipping Reconciliation Detail",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-posgrest_crawler-66cb7137-eb2b-4fc3-a8ca-d6c189651c9b",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 8899,
+        "pipeline_run_log_id": 7860926,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 8899,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      }
+     ]
+    },
+    "id": 7860926,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T06:02:40+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "7014": {
+  "type": "tiktok_ads",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+      "duration": 1081.432936,
+      "end_time": "2026-10-30T06:24:26+07:00",
+      "extra_data": null,
+      "id": 7860878,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T06:01:52+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T11:00:00+00:00",
+      "duration": 1176.51829,
+      "end_time": "2026-10-29T22:24:24+07:00",
+      "extra_data": null,
+      "id": 7858304,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T22:01:39+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T07:00:00+00:00",
+      "duration": 1157.718222,
+      "end_time": "2026-10-29T18:24:41+07:00",
+      "extra_data": null,
+      "id": 7855548,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T18:01:31+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T03:00:00+00:00",
+      "duration": 1159.938574,
+      "end_time": "2026-10-29T14:24:46+07:00",
+      "extra_data": null,
+      "id": 7852796,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T14:01:48+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T23:00:00+00:00",
+      "duration": 1082.6067050000001,
+      "end_time": "2026-10-29T10:24:11+07:00",
+      "extra_data": null,
+      "id": 7849906,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T10:00:56+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T15:00:00+00:00",
+      "duration": 1038.675019,
+      "end_time": "2026-10-29T06:24:00+07:00",
+      "extra_data": null,
+      "id": 7846830,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T06:01:33+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T11:00:00+00:00",
+      "duration": 1207.604726,
+      "end_time": "2026-10-28T22:24:10+07:00",
+      "extra_data": null,
+      "id": 7844295,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T22:01:42+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T07:00:00+00:00",
+      "duration": 1216.417729,
+      "end_time": "2026-10-28T18:24:30+07:00",
+      "extra_data": null,
+      "id": 7841578,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T18:01:55+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T03:00:00+00:00",
+      "duration": 1133.9213500000003,
+      "end_time": "2026-10-28T14:25:21+07:00",
+      "extra_data": null,
+      "id": 7838766,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T14:01:01+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T23:00:00+00:00",
+      "duration": 1176.544956,
+      "end_time": "2026-10-28T10:25:07+07:00",
+      "extra_data": null,
+      "id": 7835974,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T10:01:55+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-tiktok_ads-5601018d-aeb5-4d2e-8885-2163c6153e75",
+    "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+    "end_time": "2026-10-30T06:24:26+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_general_report.load_data_general_report",
+       "source": "extract_data",
+       "target": "process_general_report.load_data_general_report",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->process_ad_report.load_data_ad_report",
+       "source": "extract_data",
+       "target": "process_ad_report.load_data_ad_report",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_general_report.load_data_general_report->end",
+       "source": "process_general_report.load_data_general_report",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "process_ad_report.load_data_ad_report->end",
+       "source": "process_ad_report.load_data_ad_report",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_ads-5601018d-aeb5-4d2e-8885-2163c6153e75",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 7014,
+        "pipeline_run_log_id": 7860878,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 7014,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_ads-5601018d-aeb5-4d2e-8885-2163c6153e75",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 7014,
+        "pipeline_run_log_id": 7860878,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 7014,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_ads-5601018d-aeb5-4d2e-8885-2163c6153e75",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data General Report",
+        "pipeline_id": 7014,
+        "pipeline_run_log_id": 7860878,
+        "task_id": "process_general_report.load_data_general_report"
+       },
+       "id": "process_general_report.load_data_general_report",
+       "pipeline_id": 7014,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_general_report.load_data_general_report",
+       "task_name": "Load Data General Report",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_ads-5601018d-aeb5-4d2e-8885-2163c6153e75",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Ad Report",
+        "pipeline_id": 7014,
+        "pipeline_run_log_id": 7860878,
+        "task_id": "process_ad_report.load_data_ad_report"
+       },
+       "id": "process_ad_report.load_data_ad_report",
+       "pipeline_id": 7014,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "process_ad_report.load_data_ad_report",
+       "task_name": "Load Data Ad Report",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-tiktok_ads-5601018d-aeb5-4d2e-8885-2163c6153e75",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 7014,
+        "pipeline_run_log_id": 7860878,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 7014,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7860878,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T06:01:52+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "7017": {
+  "type": "pancake_pos",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+      "duration": 82.69401500000001,
+      "end_time": "2026-10-30T06:21:53+07:00",
+      "extra_data": null,
+      "id": 7860842,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T06:01:32+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T11:00:00+00:00",
+      "duration": 82.94598699999999,
+      "end_time": "2026-10-29T22:23:39+07:00",
+      "extra_data": null,
+      "id": 7858265,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T22:00:59+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T07:00:00+00:00",
+      "duration": 76.54940099999999,
+      "end_time": "2026-10-29T18:22:37+07:00",
+      "extra_data": null,
+      "id": 7855494,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T18:00:53+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-29T03:00:00+00:00",
+      "duration": 79.339601,
+      "end_time": "2026-10-29T14:22:12+07:00",
+      "extra_data": null,
+      "id": 7852797,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T14:01:48+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T23:00:00+00:00",
+      "duration": 79.80673800000001,
+      "end_time": "2026-10-29T10:21:45+07:00",
+      "extra_data": null,
+      "id": 7849892,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T10:00:52+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T15:00:00+00:00",
+      "duration": 83.78591600000001,
+      "end_time": "2026-10-29T06:22:36+07:00",
+      "extra_data": null,
+      "id": 7846790,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T06:00:56+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T11:00:00+00:00",
+      "duration": 83.020624,
+      "end_time": "2026-10-28T22:22:54+07:00",
+      "extra_data": null,
+      "id": 7844306,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T22:01:50+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T07:00:00+00:00",
+      "duration": 73.00810000000001,
+      "end_time": "2026-10-28T18:22:06+07:00",
+      "extra_data": null,
+      "id": 7841498,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T18:00:56+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-28T03:00:00+00:00",
+      "duration": 88.815234,
+      "end_time": "2026-10-28T14:23:18+07:00",
+      "extra_data": null,
+      "id": 7838829,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T14:01:56+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T23:00:00+00:00",
+      "duration": 90.137222,
+      "end_time": "2026-10-28T10:22:55+07:00",
+      "extra_data": null,
+      "id": 7835903,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T10:00:56+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-pancake_pos-5fd3f3ad-d6f3-4d59-a8cd-8956032960ce",
+    "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+    "end_time": "2026-10-30T06:21:53+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_order.load_data_order",
+       "source": "extract_data",
+       "target": "load_order.load_data_order",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_product.load_data_product",
+       "source": "extract_data",
+       "target": "load_product.load_data_product",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_customer.load_data_customer",
+       "source": "extract_data",
+       "target": "load_customer.load_data_customer",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_customer.load_data_customer->end",
+       "source": "load_customer.load_data_customer",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_product.load_data_product->end",
+       "source": "load_product.load_data_product",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_order.load_data_order->end",
+       "source": "load_order.load_data_order",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake_pos-5fd3f3ad-d6f3-4d59-a8cd-8956032960ce",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 7017,
+        "pipeline_run_log_id": 7860842,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 7017,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake_pos-5fd3f3ad-d6f3-4d59-a8cd-8956032960ce",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 7017,
+        "pipeline_run_log_id": 7860842,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 7017,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake_pos-5fd3f3ad-d6f3-4d59-a8cd-8956032960ce",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Order",
+        "pipeline_id": 7017,
+        "pipeline_run_log_id": 7860842,
+        "task_id": "load_order.load_data_order"
+       },
+       "id": "load_order.load_data_order",
+       "pipeline_id": 7017,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_order.load_data_order",
+       "task_name": "Load Data Order",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake_pos-5fd3f3ad-d6f3-4d59-a8cd-8956032960ce",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Product",
+        "pipeline_id": 7017,
+        "pipeline_run_log_id": 7860842,
+        "task_id": "load_product.load_data_product"
+       },
+       "id": "load_product.load_data_product",
+       "pipeline_id": 7017,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_product.load_data_product",
+       "task_name": "Load Data Product",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake_pos-5fd3f3ad-d6f3-4d59-a8cd-8956032960ce",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Customer",
+        "pipeline_id": 7017,
+        "pipeline_run_log_id": 7860842,
+        "task_id": "load_customer.load_data_customer"
+       },
+       "id": "load_customer.load_data_customer",
+       "pipeline_id": 7017,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_customer.load_data_customer",
+       "task_name": "Load Data Customer",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake_pos-5fd3f3ad-d6f3-4d59-a8cd-8956032960ce",
+        "dag_run_id": "scheduled__2026-10-29T15:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 7017,
+        "pipeline_run_log_id": 7860842,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 7017,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7860842,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T06:01:32+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "7544": {
+  "type": "lazada_ads",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+      "duration": 57.886365000000005,
+      "end_time": "2026-10-30T01:12:32+07:00",
+      "extra_data": null,
+      "id": 7859649,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T01:00:59+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T18:00:00+00:00",
+      "duration": 61.237759000000004,
+      "end_time": "2026-10-29T01:12:24+07:00",
+      "extra_data": null,
+      "id": 7845624,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T01:00:55+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-26T18:00:00+00:00",
+      "duration": 61.832634,
+      "end_time": "2026-10-28T01:12:32+07:00",
+      "extra_data": null,
+      "id": 7831643,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T01:00:51+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-25T18:00:00+00:00",
+      "duration": 53.278165,
+      "end_time": "2026-10-27T01:16:36+07:00",
+      "extra_data": null,
+      "id": 7817717,
+      "run_type": "scheduled",
+      "start_time": "2026-10-27T01:01:15+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-24T18:00:00+00:00",
+      "duration": 57.616225,
+      "end_time": "2026-10-26T01:15:46+07:00",
+      "extra_data": null,
+      "id": 7803770,
+      "run_type": "scheduled",
+      "start_time": "2026-10-26T01:01:11+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-23T18:00:00+00:00",
+      "duration": 56.30292299999999,
+      "end_time": "2026-10-25T01:16:24+07:00",
+      "extra_data": null,
+      "id": 7789929,
+      "run_type": "scheduled",
+      "start_time": "2026-10-25T01:01:14+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-22T18:00:00+00:00",
+      "duration": 57.10691100000001,
+      "end_time": "2026-10-24T01:16:51+07:00",
+      "extra_data": null,
+      "id": 7776005,
+      "run_type": "scheduled",
+      "start_time": "2026-10-24T01:01:19+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-21T18:00:00+00:00",
+      "duration": 56.17242,
+      "end_time": "2026-10-23T01:16:31+07:00",
+      "extra_data": null,
+      "id": 7762067,
+      "run_type": "scheduled",
+      "start_time": "2026-10-23T01:01:13+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-20T18:00:00+00:00",
+      "duration": 55.21083600000001,
+      "end_time": "2026-10-22T01:16:11+07:00",
+      "extra_data": null,
+      "id": 7748146,
+      "run_type": "scheduled",
+      "start_time": "2026-10-22T01:01:13+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-19T18:00:00+00:00",
+      "duration": 58.23249800000001,
+      "end_time": "2026-10-21T01:18:49+07:00",
+      "extra_data": null,
+      "id": 7734237,
+      "run_type": "scheduled",
+      "start_time": "2026-10-21T01:01:18+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-lazada_ads-fe3a9e33-44ce-4cb5-93b8-6de50f51c84b",
+    "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+    "end_time": "2026-10-30T01:12:32+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_sponsored_solution_discovery_report_campaign.load_data_sponsored_solution_discovery_report_campaign",
+       "source": "extract_data",
+       "target": "load_sponsored_solution_discovery_report_campaign.load_data_sponsored_solution_discovery_report_campaign",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_sponsored_solution_report_overview.load_data_sponsored_solution_report_overview",
+       "source": "extract_data",
+       "target": "load_sponsored_solution_report_overview.load_data_sponsored_solution_report_overview",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_sponsored_solution_discovery_report_campaign.load_data_sponsored_solution_discovery_report_campaign->end",
+       "source": "load_sponsored_solution_discovery_report_campaign.load_data_sponsored_solution_discovery_report_campaign",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_sponsored_solution_report_overview.load_data_sponsored_solution_report_overview->end",
+       "source": "load_sponsored_solution_report_overview.load_data_sponsored_solution_report_overview",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada_ads-fe3a9e33-44ce-4cb5-93b8-6de50f51c84b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 7544,
+        "pipeline_run_log_id": 7859649,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 7544,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada_ads-fe3a9e33-44ce-4cb5-93b8-6de50f51c84b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 7544,
+        "pipeline_run_log_id": 7859649,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 7544,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada_ads-fe3a9e33-44ce-4cb5-93b8-6de50f51c84b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Sponsored Solution Discovery Report Campaign",
+        "pipeline_id": 7544,
+        "pipeline_run_log_id": 7859649,
+        "task_id": "load_sponsored_solution_discovery_report_campaign.load_data_sponsored_solution_discovery_report_campaign"
+       },
+       "id": "load_sponsored_solution_discovery_report_campaign.load_data_sponsored_solution_discovery_report_campaign",
+       "pipeline_id": 7544,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_sponsored_solution_discovery_report_campaign.load_data_sponsored_solution_discovery_report_campaign",
+       "task_name": "Load Data Sponsored Solution Discovery Report Campaign",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada_ads-fe3a9e33-44ce-4cb5-93b8-6de50f51c84b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Sponsored Solution Report Overview",
+        "pipeline_id": 7544,
+        "pipeline_run_log_id": 7859649,
+        "task_id": "load_sponsored_solution_report_overview.load_data_sponsored_solution_report_overview"
+       },
+       "id": "load_sponsored_solution_report_overview.load_data_sponsored_solution_report_overview",
+       "pipeline_id": 7544,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_sponsored_solution_report_overview.load_data_sponsored_solution_report_overview",
+       "task_name": "Load Data Sponsored Solution Report Overview",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada_ads-fe3a9e33-44ce-4cb5-93b8-6de50f51c84b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 7544,
+        "pipeline_run_log_id": 7859649,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 7544,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7859649,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T01:00:59+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "7543": {
+  "type": "lazada",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+      "duration": 55.940104999999996,
+      "end_time": "2026-10-30T01:12:41+07:00",
+      "extra_data": null,
+      "id": 7859630,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T01:00:54+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T18:00:00+00:00",
+      "duration": 63.544833,
+      "end_time": "2026-10-29T01:12:59+07:00",
+      "extra_data": null,
+      "id": 7845625,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T01:00:55+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-26T18:00:00+00:00",
+      "duration": 59.288149999999995,
+      "end_time": "2026-10-28T01:12:51+07:00",
+      "extra_data": null,
+      "id": 7831658,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T01:00:57+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-25T18:00:00+00:00",
+      "duration": 52.449871,
+      "end_time": "2026-10-27T01:17:15+07:00",
+      "extra_data": null,
+      "id": 7817720,
+      "run_type": "scheduled",
+      "start_time": "2026-10-27T01:01:15+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-24T18:00:00+00:00",
+      "duration": 54.972207999999995,
+      "end_time": "2026-10-26T01:16:59+07:00",
+      "extra_data": null,
+      "id": 7803807,
+      "run_type": "scheduled",
+      "start_time": "2026-10-26T01:01:19+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-23T18:00:00+00:00",
+      "duration": 53.359311,
+      "end_time": "2026-10-25T01:16:51+07:00",
+      "extra_data": null,
+      "id": 7789943,
+      "run_type": "scheduled",
+      "start_time": "2026-10-25T01:01:18+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-22T18:00:00+00:00",
+      "duration": 52.814148,
+      "end_time": "2026-10-24T01:17:07+07:00",
+      "extra_data": null,
+      "id": 7776004,
+      "run_type": "scheduled",
+      "start_time": "2026-10-24T01:01:17+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-21T18:00:00+00:00",
+      "duration": 54.43877499999999,
+      "end_time": "2026-10-23T01:17:04+07:00",
+      "extra_data": null,
+      "id": 7762052,
+      "run_type": "scheduled",
+      "start_time": "2026-10-23T01:01:06+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-20T18:00:00+00:00",
+      "duration": 51.17154400000001,
+      "end_time": "2026-10-22T01:17:12+07:00",
+      "extra_data": null,
+      "id": 7748154,
+      "run_type": "scheduled",
+      "start_time": "2026-10-22T01:01:15+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-19T18:00:00+00:00",
+      "duration": 60.737595,
+      "end_time": "2026-10-21T01:19:37+07:00",
+      "extra_data": null,
+      "id": 7734244,
+      "run_type": "scheduled",
+      "start_time": "2026-10-21T01:01:21+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-lazada-bad050cc-3c20-4aba-b202-1a529fdf634b",
+    "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+    "end_time": "2026-10-30T01:12:41+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_orders.load_data_orders",
+       "source": "extract_data",
+       "target": "load_orders.load_data_orders",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_orders.load_data_orders->load_orders.load_data_order_items",
+       "source": "load_orders.load_data_orders",
+       "target": "load_orders.load_data_order_items",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_transaction.load_data_transaction",
+       "source": "extract_data",
+       "target": "load_transaction.load_data_transaction",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_transaction.load_data_transaction->end",
+       "source": "load_transaction.load_data_transaction",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_orders.load_data_order_items->end",
+       "source": "load_orders.load_data_order_items",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada-bad050cc-3c20-4aba-b202-1a529fdf634b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 7543,
+        "pipeline_run_log_id": 7859630,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 7543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada-bad050cc-3c20-4aba-b202-1a529fdf634b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 7543,
+        "pipeline_run_log_id": 7859630,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 7543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada-bad050cc-3c20-4aba-b202-1a529fdf634b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Orders",
+        "pipeline_id": 7543,
+        "pipeline_run_log_id": 7859630,
+        "task_id": "load_orders.load_data_orders"
+       },
+       "id": "load_orders.load_data_orders",
+       "pipeline_id": 7543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_orders.load_data_orders",
+       "task_name": "Load Data Orders",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada-bad050cc-3c20-4aba-b202-1a529fdf634b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Order Items",
+        "pipeline_id": 7543,
+        "pipeline_run_log_id": 7859630,
+        "task_id": "load_orders.load_data_order_items"
+       },
+       "id": "load_orders.load_data_order_items",
+       "pipeline_id": 7543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_orders.load_data_order_items",
+       "task_name": "Load Data Order Items",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada-bad050cc-3c20-4aba-b202-1a529fdf634b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "Load Data Transaction",
+        "pipeline_id": 7543,
+        "pipeline_run_log_id": 7859630,
+        "task_id": "load_transaction.load_data_transaction"
+       },
+       "id": "load_transaction.load_data_transaction",
+       "pipeline_id": 7543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_transaction.load_data_transaction",
+       "task_name": "Load Data Transaction",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-lazada-bad050cc-3c20-4aba-b202-1a529fdf634b",
+        "dag_run_id": "scheduled__2026-10-28T18:00:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 7543,
+        "pipeline_run_log_id": 7859630,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 7543,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7859630,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T01:00:54+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "9562": {
+  "type": "pancake",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+      "duration": 156.78042100000005,
+      "end_time": "2026-10-30T00:22:09+07:00",
+      "extra_data": null,
+      "id": 7859217,
+      "run_type": "scheduled",
+      "start_time": "2026-10-30T00:20:06+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-27T17:20:00+00:00",
+      "duration": 164.423909,
+      "end_time": "2026-10-29T00:22:13+07:00",
+      "extra_data": null,
+      "id": 7845203,
+      "run_type": "scheduled",
+      "start_time": "2026-10-29T00:20:07+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-26T17:20:00+00:00",
+      "duration": 164.58551500000002,
+      "end_time": "2026-10-28T00:22:08+07:00",
+      "extra_data": null,
+      "id": 7831234,
+      "run_type": "scheduled",
+      "start_time": "2026-10-28T00:20:07+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-25T17:20:00+00:00",
+      "duration": 167.87335200000004,
+      "end_time": "2026-10-27T00:22:17+07:00",
+      "extra_data": null,
+      "id": 7817285,
+      "run_type": "scheduled",
+      "start_time": "2026-10-27T00:20:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-24T17:20:00+00:00",
+      "duration": 164.66533000000004,
+      "end_time": "2026-10-26T00:22:19+07:00",
+      "extra_data": null,
+      "id": 7803370,
+      "run_type": "scheduled",
+      "start_time": "2026-10-26T00:20:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-23T17:20:00+00:00",
+      "duration": 178.708869,
+      "end_time": "2026-10-25T00:22:20+07:00",
+      "extra_data": null,
+      "id": 7789499,
+      "run_type": "scheduled",
+      "start_time": "2026-10-25T00:20:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-22T17:20:00+00:00",
+      "duration": 173.88527399999995,
+      "end_time": "2026-10-24T00:22:23+07:00",
+      "extra_data": null,
+      "id": 7775568,
+      "run_type": "scheduled",
+      "start_time": "2026-10-24T00:20:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-21T17:20:00+00:00",
+      "duration": 168.16460599999996,
+      "end_time": "2026-10-23T00:22:20+07:00",
+      "extra_data": null,
+      "id": 7761644,
+      "run_type": "scheduled",
+      "start_time": "2026-10-23T00:20:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-20T17:20:00+00:00",
+      "duration": 172.41882899999996,
+      "end_time": "2026-10-22T00:22:21+07:00",
+      "extra_data": null,
+      "id": 7747719,
+      "run_type": "scheduled",
+      "start_time": "2026-10-22T00:20:09+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "scheduled__2026-10-19T17:20:00+00:00",
+      "duration": 174.878719,
+      "end_time": "2026-10-21T00:22:34+07:00",
+      "extra_data": null,
+      "id": 7733819,
+      "run_type": "scheduled",
+      "start_time": "2026-10-21T00:20:10+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+    "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+    "end_time": "2026-10-30T00:22:09+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_conversation.load_data_conversation",
+       "source": "extract_data",
+       "target": "load_conversation.load_data_conversation",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_message.load_data_message",
+       "source": "extract_data",
+       "target": "load_message.load_data_message",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_page_post.load_data_page_post",
+       "source": "extract_data",
+       "target": "load_page_post.load_data_page_post",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_page_customer.load_data_page_customer",
+       "source": "extract_data",
+       "target": "load_page_customer.load_data_page_customer",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_statistics_customer_engagement.load_data_statistics_customer_engagement",
+       "source": "extract_data",
+       "target": "load_statistics_customer_engagement.load_data_statistics_customer_engagement",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_statistics_user_engagement.load_data_statistics_user_engagement",
+       "source": "extract_data",
+       "target": "load_statistics_user_engagement.load_data_statistics_user_engagement",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_statistics_user.load_data_statistics_user",
+       "source": "extract_data",
+       "target": "load_statistics_user.load_data_statistics_user",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_statistics_new_customer.load_data_statistics_new_customer",
+       "source": "extract_data",
+       "target": "load_statistics_new_customer.load_data_statistics_new_customer",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_statistics_user.load_data_statistics_user->end",
+       "source": "load_statistics_user.load_data_statistics_user",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_message.load_data_message->end",
+       "source": "load_message.load_data_message",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_page_customer.load_data_page_customer->end",
+       "source": "load_page_customer.load_data_page_customer",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_conversation.load_data_conversation->end",
+       "source": "load_conversation.load_data_conversation",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_statistics_user_engagement.load_data_statistics_user_engagement->end",
+       "source": "load_statistics_user_engagement.load_data_statistics_user_engagement",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_statistics_customer_engagement.load_data_statistics_customer_engagement->end",
+       "source": "load_statistics_customer_engagement.load_data_statistics_customer_engagement",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_page_post.load_data_page_post->end",
+       "source": "load_page_post.load_data_page_post",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_statistics_new_customer.load_data_statistics_new_customer->end",
+       "source": "load_statistics_new_customer.load_data_statistics_new_customer",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Conversation",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_conversation.load_data_conversation"
+       },
+       "id": "load_conversation.load_data_conversation",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_conversation.load_data_conversation",
+       "task_name": "Load Data Conversation",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Message",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_message.load_data_message"
+       },
+       "id": "load_message.load_data_message",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_message.load_data_message",
+       "task_name": "Load Data Message",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Page Post",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_page_post.load_data_page_post"
+       },
+       "id": "load_page_post.load_data_page_post",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_page_post.load_data_page_post",
+       "task_name": "Load Data Page Post",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Page Customer",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_page_customer.load_data_page_customer"
+       },
+       "id": "load_page_customer.load_data_page_customer",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_page_customer.load_data_page_customer",
+       "task_name": "Load Data Page Customer",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Statistics Customer Engagement",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_statistics_customer_engagement.load_data_statistics_customer_engagement"
+       },
+       "id": "load_statistics_customer_engagement.load_data_statistics_customer_engagement",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_statistics_customer_engagement.load_data_statistics_customer_engagement",
+       "task_name": "Load Data Statistics Customer Engagement",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Statistics User Engagement",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_statistics_user_engagement.load_data_statistics_user_engagement"
+       },
+       "id": "load_statistics_user_engagement.load_data_statistics_user_engagement",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_statistics_user_engagement.load_data_statistics_user_engagement",
+       "task_name": "Load Data Statistics User Engagement",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Statistics User",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_statistics_user.load_data_statistics_user"
+       },
+       "id": "load_statistics_user.load_data_statistics_user",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_statistics_user.load_data_statistics_user",
+       "task_name": "Load Data Statistics User",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "Load Data Statistics New Customer",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "load_statistics_new_customer.load_data_statistics_new_customer"
+       },
+       "id": "load_statistics_new_customer.load_data_statistics_new_customer",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_statistics_new_customer.load_data_statistics_new_customer",
+       "task_name": "Load Data Statistics New Customer",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-pancake-3d69dff9-886a-40b1-a29c-9de9f83f2046",
+        "dag_run_id": "scheduled__2026-10-28T17:20:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 9562,
+        "pipeline_run_log_id": 7859217,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 9562,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 7859217,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2026-10-30T00:20:06+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "9576": {
+  "type": "rdbms_mssql",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+      "duration": 1033.018989,
+      "end_time": "2026-10-27T15:22:23+07:00",
+      "extra_data": null,
+      "id": 7825628,
+      "run_type": "manual",
+      "start_time": "2026-10-27T15:04:18+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "manual__2026-10-27T06:51:18.157220+00:00",
+      "duration": 1168.130978,
+      "end_time": "2026-10-27T14:44:51+07:00",
+      "extra_data": null,
+      "id": 7824641,
+      "run_type": "manual",
+      "start_time": "2026-10-27T13:51:29+07:00",
+      "status": "terminated"
+     },
+     {
+      "dag_run_id": "manual__2026-10-27T06:46:18.522060+00:00",
+      "duration": 4.49457,
+      "end_time": "2026-10-27T13:47:12+07:00",
+      "extra_data": null,
+      "id": 7824611,
+      "run_type": "manual",
+      "start_time": "2026-10-27T13:46:37+07:00",
+      "status": "terminated"
+     },
+     {
+      "dag_run_id": "manual__2026-10-27T03:43:04.700268+00:00",
+      "duration": 9822.407333000001,
+      "end_time": "2026-10-27T13:45:59+07:00",
+      "extra_data": null,
+      "id": 7822520,
+      "run_type": "manual",
+      "start_time": "2026-10-27T10:44:52+07:00",
+      "status": "terminated"
+     },
+     {
+      "dag_run_id": "manual__2026-10-27T03:20:53.282240+00:00",
+      "duration": 7.810123,
+      "end_time": "2026-10-27T10:32:06+07:00",
+      "extra_data": {
+       "error_message": "207, b\"Invalid column name 'sdt'.DB-Lib error message 20018, severity 16:\\nGeneral SQL Server error: Check messages from the SQL Server\\nDB-Lib error message 20018, severity 16:\\nGeneral SQL Server error: Check messages from the SQL Server\\nDB-Lib error message 20018, severity 16:\\nGeneral SQL Server error: Check messages from the SQL Server\\nDB-Lib error message 20018, severity 16:\\nGeneral SQL Server error: Check messages from the SQL Server\\nDB-Lib error message 20018, severity 16:\\nGeneral SQL Server error: Check messages from the SQL Server\\n\""
+      },
+      "id": 7822359,
+      "run_type": "manual",
+      "start_time": "2026-10-27T10:28:00+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "manual__2026-10-24T04:52:11.431966+00:00",
+      "duration": 948.7561969999999,
+      "end_time": "2026-10-24T12:18:15+07:00",
+      "extra_data": null,
+      "id": 7781521,
+      "run_type": "manual",
+      "start_time": "2026-10-24T11:52:38+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "manual__2026-10-22T07:43:52.636695+00:00",
+      "duration": 1294.3955250000001,
+      "end_time": "2026-10-22T15:06:53+07:00",
+      "extra_data": null,
+      "id": 7755751,
+      "run_type": "manual",
+      "start_time": "2026-10-22T14:44:16+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "manual__2026-10-17T01:44:49.685661+00:00",
+      "duration": 945.578163,
+      "end_time": "2026-10-17T09:01:42+07:00",
+      "extra_data": null,
+      "id": 7681821,
+      "run_type": "manual",
+      "start_time": "2026-10-17T08:45:02+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "manual__2026-10-16T08:46:00.166350+00:00",
+      "duration": 1318.4667510000002,
+      "end_time": "2026-10-16T16:09:13+07:00",
+      "extra_data": null,
+      "id": 7672602,
+      "run_type": "manual",
+      "start_time": "2026-10-16T15:46:19+07:00",
+      "status": "success"
+     },
+     {
+      "dag_run_id": "manual__2026-10-16T07:44:23.039811+00:00",
+      "duration": 1283.33777,
+      "end_time": "2026-10-16T15:06:48+07:00",
+      "extra_data": null,
+      "id": 7671918,
+      "run_type": "manual",
+      "start_time": "2026-10-16T14:44:35+07:00",
+      "status": "success"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-sql_server-8d0bc1cd-581c-4865-a33b-01814bcec90c",
+    "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+    "end_time": "2026-10-27T15:22:23+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->check_connection",
+       "source": "start",
+       "target": "check_connection",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "order_bq.load_data_order_bq->end",
+       "source": "order_bq.load_data_order_bq",
+       "target": "end",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "check_connection->order_bq.check_table_state",
+       "source": "check_connection",
+       "target": "order_bq.check_table_state",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "order_bq.check_table_state->order_bq.extract_data",
+       "source": "order_bq.check_table_state",
+       "target": "order_bq.extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "order_bq.extract_data->order_bq.load_data_order_bq",
+       "source": "order_bq.extract_data",
+       "target": "order_bq.load_data_order_bq",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-sql_server-8d0bc1cd-581c-4865-a33b-01814bcec90c",
+        "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+        "error_message": null,
+        "label": "Check Connection",
+        "pipeline_id": 9576,
+        "pipeline_run_log_id": 7825628,
+        "task_id": "check_connection"
+       },
+       "id": "check_connection",
+       "pipeline_id": 9576,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "check_connection",
+       "task_name": "Check Connection",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-sql_server-8d0bc1cd-581c-4865-a33b-01814bcec90c",
+        "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 9576,
+        "pipeline_run_log_id": 7825628,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 9576,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-sql_server-8d0bc1cd-581c-4865-a33b-01814bcec90c",
+        "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+        "error_message": null,
+        "label": "Check Table State",
+        "pipeline_id": 9576,
+        "pipeline_run_log_id": 7825628,
+        "task_id": "order_bq.check_table_state"
+       },
+       "id": "order_bq.check_table_state",
+       "pipeline_id": 9576,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "order_bq.check_table_state",
+       "task_name": "Check Table State",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-sql_server-8d0bc1cd-581c-4865-a33b-01814bcec90c",
+        "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 9576,
+        "pipeline_run_log_id": 7825628,
+        "task_id": "order_bq.extract_data"
+       },
+       "id": "order_bq.extract_data",
+       "pipeline_id": 9576,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "order_bq.extract_data",
+       "task_name": "Extract Data",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-sql_server-8d0bc1cd-581c-4865-a33b-01814bcec90c",
+        "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+        "error_message": null,
+        "label": "Load Data Order Bq",
+        "pipeline_id": 9576,
+        "pipeline_run_log_id": 7825628,
+        "task_id": "order_bq.load_data_order_bq"
+       },
+       "id": "order_bq.load_data_order_bq",
+       "pipeline_id": 9576,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "order_bq.load_data_order_bq",
+       "task_name": "Load Data Order Bq",
+       "type": "task_success"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-sql_server-8d0bc1cd-581c-4865-a33b-01814bcec90c",
+        "dag_run_id": "manual__2026-10-27T08:04:05.700280+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 9576,
+        "pipeline_run_log_id": 7825628,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 9576,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      }
+     ]
+    },
+    "id": 7825628,
+    "run_info_available": true,
+    "run_type": "manual",
+    "start_time": "2026-10-27T15:04:18+07:00",
+    "status": "success"
+   },
+   "message": "Success",
+   "success": true
+  }
+ },
+ "6598": {
+  "type": "google_ad_manager",
+  "run_logs": {
+   "data": {
+    "run_logs": [
+     {
+      "dag_run_id": "scheduled__2025-08-18T07:30:00+00:00",
+      "duration": 24.637141,
+      "end_time": "2025-08-18T16:31:59+07:00",
+      "extra_data": null,
+      "id": 3117798,
+      "run_type": "scheduled",
+      "start_time": "2025-08-18T16:30:12+07:00",
+      "status": "terminated"
+     },
+     {
+      "dag_run_id": "manual__2025-08-18T07:58:57.957094+00:00",
+      "duration": 34.478803,
+      "end_time": "2025-08-18T15:01:33+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.250.4.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.250.4.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"wRC6zBjAxLhQyvuIFKnYnA\"\n, 'wRC6zBjAxLhQyvuIFKnYnA"
+      },
+      "id": 3117186,
+      "run_type": "manual",
+      "start_time": "2025-08-18T14:59:03+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-18T05:30:00+00:00",
+      "duration": 80.690711,
+      "end_time": "2025-08-18T14:33:27+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:74.125.24.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:74.125.24.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"17okf00ky7xt9nIO0Kxmwg\"\n, '17okf00ky7xt9nIO0Kxmwg"
+      },
+      "id": 3117007,
+      "run_type": "scheduled",
+      "start_time": "2025-08-18T14:30:12+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-18T03:30:00+00:00",
+      "duration": 71.205219,
+      "end_time": "2025-08-18T12:33:22+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:172.253.118.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:172.253.118.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"MiseT5dyIYG-O6eZSrV9LQ\"\n, 'MiseT5dyIYG-O6eZSrV9LQ"
+      },
+      "id": 3116235,
+      "run_type": "scheduled",
+      "start_time": "2025-08-18T12:30:13+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-18T01:30:00+00:00",
+      "duration": 44.951588,
+      "end_time": "2025-08-18T10:33:07+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:172.253.118.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:172.253.118.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"XuaBt-BDUOMYQjlcYnsTyA\"\n, 'XuaBt-BDUOMYQjlcYnsTyA"
+      },
+      "id": 3115445,
+      "run_type": "scheduled",
+      "start_time": "2025-08-18T10:30:11+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-17T23:30:00+00:00",
+      "duration": 108.503563,
+      "end_time": "2025-08-18T08:33:50+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:64.233.170.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:64.233.170.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"2qKOl6dp4hxMJ49xI04Gfw\"\n, '2qKOl6dp4hxMJ49xI04Gfw"
+      },
+      "id": 3114660,
+      "run_type": "scheduled",
+      "start_time": "2025-08-18T08:30:12+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-17T15:30:00+00:00",
+      "duration": 104.573762,
+      "end_time": "2025-08-18T06:33:48+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:172.253.118.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:172.253.118.95:443 {grpc_message:\"The caller does not have permission\", grpc_status:7}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"Nc9KOjb7rYvxch28KnpetQ\"\n, 'Nc9KOjb7rYvxch28KnpetQ"
+      },
+      "id": 3113816,
+      "run_type": "scheduled",
+      "start_time": "2025-08-18T06:30:11+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-17T13:30:00+00:00",
+      "duration": 25.843519999999998,
+      "end_time": "2025-08-17T22:32:54+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.250.4.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.250.4.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"sk3cPR3l-9l0iMNWUe_JJA\"\n, 'sk3cPR3l-9l0iMNWUe_JJA"
+      },
+      "id": 3112165,
+      "run_type": "scheduled",
+      "start_time": "2025-08-17T22:30:09+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-17T11:30:00+00:00",
+      "duration": 35.513512,
+      "end_time": "2025-08-17T20:33:02+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.251.12.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.251.12.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"tRwQ1ngEAmodxeQAz0pPkg\"\n, 'tRwQ1ngEAmodxeQAz0pPkg"
+      },
+      "id": 3111411,
+      "run_type": "scheduled",
+      "start_time": "2025-08-17T20:30:11+07:00",
+      "status": "failed"
+     },
+     {
+      "dag_run_id": "scheduled__2025-08-17T09:30:00+00:00",
+      "duration": 83.18489100000001,
+      "end_time": "2025-08-17T18:33:31+07:00",
+      "extra_data": {
+       "error_message": "_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.251.10.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, _InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.PERMISSION_DENIED\n\tdetails = \"The caller does not have permission\"\n\tdebug_error_string = \"UNKNOWN:Error received from peer ipv4:142.251.10.95:443 {grpc_status:7, grpc_message:\"The caller does not have permission\"}\"\n, errors {\n  error_code {\n    authorization_error: CUSTOMER_NOT_ENABLED\n  }\n  message: \"The customer account can\\'t be accessed because it is not yet enabled or has been deactivated.\"\n}\nrequest_id: \"ioYpBWAyeHs2fjPZjuSDfQ\"\n, 'ioYpBWAyeHs2fjPZjuSDfQ"
+      },
+      "id": 3110656,
+      "run_type": "scheduled",
+      "start_time": "2025-08-17T18:30:12+07:00",
+      "status": "failed"
+     }
+    ]
+   },
+   "message": "Success",
+   "success": true
+  },
+  "latest": {
+   "data": {
+    "dag_id": "onegroup-google_ad_manager-07880ab5-fb0f-4f65-af8f-cf6474d065fa",
+    "dag_run_id": "scheduled__2025-08-18T07:30:00+00:00",
+    "end_time": "2025-08-18T16:31:59+07:00",
+    "graph": {
+     "edges": [
+      {
+       "animated": true,
+       "id": "start->extract_data",
+       "source": "start",
+       "target": "extract_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "extract_data->load_data",
+       "source": "extract_data",
+       "target": "load_data",
+       "type": "default"
+      },
+      {
+       "animated": true,
+       "id": "load_data->end",
+       "source": "load_data",
+       "target": "end",
+       "type": "default"
+      }
+     ],
+     "nodes": [
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-google_ad_manager-07880ab5-fb0f-4f65-af8f-cf6474d065fa",
+        "dag_run_id": "scheduled__2025-08-18T07:30:00+00:00",
+        "error_message": null,
+        "label": "Start",
+        "pipeline_id": 6598,
+        "pipeline_run_log_id": 3117798,
+        "task_id": "start"
+       },
+       "id": "start",
+       "pipeline_id": 6598,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "start",
+       "task_name": "Start",
+       "type": "start"
+      },
+      {
+       "data": {
+        "attempted_number": 1,
+        "dag_id": "onegroup-google_ad_manager-07880ab5-fb0f-4f65-af8f-cf6474d065fa",
+        "dag_run_id": "scheduled__2025-08-18T07:30:00+00:00",
+        "error_message": null,
+        "label": "Extract Data",
+        "pipeline_id": 6598,
+        "pipeline_run_log_id": 3117798,
+        "task_id": "extract_data"
+       },
+       "id": "extract_data",
+       "pipeline_id": 6598,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "extract_data",
+       "task_name": "Extract Data",
+       "type": "task_running"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-google_ad_manager-07880ab5-fb0f-4f65-af8f-cf6474d065fa",
+        "dag_run_id": "scheduled__2025-08-18T07:30:00+00:00",
+        "error_message": null,
+        "label": "Load Data",
+        "pipeline_id": 6598,
+        "pipeline_run_log_id": 3117798,
+        "task_id": "load_data"
+       },
+       "id": "load_data",
+       "pipeline_id": 6598,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "load_data",
+       "task_name": "Load Data",
+       "type": "task"
+      },
+      {
+       "data": {
+        "attempted_number": null,
+        "dag_id": "onegroup-google_ad_manager-07880ab5-fb0f-4f65-af8f-cf6474d065fa",
+        "dag_run_id": "scheduled__2025-08-18T07:30:00+00:00",
+        "error_message": null,
+        "label": "End",
+        "pipeline_id": 6598,
+        "pipeline_run_log_id": 3117798,
+        "task_id": "end"
+       },
+       "id": "end",
+       "pipeline_id": 6598,
+       "position": {
+        "x": 0,
+        "y": 100
+       },
+       "task_id": "end",
+       "task_name": "End",
+       "type": "end"
+      }
+     ]
+    },
+    "id": 3117798,
+    "run_info_available": true,
+    "run_type": "scheduled",
+    "start_time": "2025-08-18T16:30:12+07:00",
+    "status": "terminated"
+   },
+   "message": "Success",
+   "success": true
+  }
+ }
+}

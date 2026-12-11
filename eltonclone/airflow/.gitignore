@@ -1,0 +1,3 @@
+.env
+dags/.connections_cache.json
+dags/__pycache__/

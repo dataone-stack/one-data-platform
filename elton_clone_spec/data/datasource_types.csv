@@ -1,0 +1,98 @@
+﻿id,code_name,name,category,usable_as_destination,can_hash_columns,can_list_columns,ignore_destination_table_name_config,is_hidden_ui,logo
+1,google_bigquery,BigQuery,Google Cloud,True,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/bigquery.png
+87,google_play_store,Google Play Store,Google Cloud,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/google_play.png
+4,mongodb,MongoDB,Database,False,True,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/mongodb_icon.png
+16,rdbms_mssql,Microsoft SQL Server,Database,True,True,True,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/microsoft-sql-server.png
+3,rdbms_mysql,MySQL,Database,True,True,True,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/mysql.png
+34,rdbms_oracledb,Oracle Database,Database,False,True,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/oracle_db.png
+2,rdbms_postgres,PostgreSQL,Database,True,True,True,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/Postgresql_elephant.svg.png
+79,adjust,Adjust,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/adjust_logo_black.png
+81,amazon,Amazon,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/amazon_seller.png
+82,amazon_ads,Amazon Ads,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/amazon_seller.png
+88,anchanto,Anchanto,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/anchanto_logo.png
+53,apple_app_store,Apple App Store,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/app_store.png
+75,basprovn,Baspro,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/baspro.png
+26,caresoft,CareSoft,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/caresoft.png
+70,cin7_core,Cin7 Core,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/cin7_core.png
+25,cloud_team,Cloud Team,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/cloudteam.png
+21,criteo,Criteo,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/criteo_logo.png
+50,cukcuk,CukCuk,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/misa_cukcuk.png
+6,email,Email,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/email.png
+13,facebook_ads,Facebook Ads,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/facebook.png
+32,facebook_page_insights,Facebook Page Insights,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/facebook_page_insight.png
+100,flash_fulfillment,Flash Fulfillment,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/flash_fulfillment.png
+89,fpt_vmsmart,FPT VMSmart,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/fpt_camera.png
+28,getfly,GetFly CRM,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/getfly_crm_icon.png
+62,ghn,Giao Hang Nhanh,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/ghn.png
+64,ghtk,Giao Hang Tiet Kiem,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/ghtk_logo.png
+14,google_ad_manager,Google Ad Manager,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/google_ads.png
+15,google_analytics_v4,Google Analytics v4,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/google_analytics.png
+83,google_business_profile,Google Business Profile,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/google_business_profile.png
+56,google_search_console,Google Search Console,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/google_search_console_logo.png
+23,haravan,Haravan,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/haravan.png
+95,high_level,HighLevel,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/gohighlevel.png
+52,htsoft,HTsoft,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/htsoft.png
+74,huboo,Huboo,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/Huboo.png
+65,insider_analytics,Insiders Analytics,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/insiders_logo.png
+31,insider_web_push,Insiders Web Push,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/insiders_logo.png
+43,instagram_insights,Instagram Insights,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/Instagram_icon.png
+96,istore_isend,iStore iSend,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/istoreisend.jpg
+85,jst_erp,JST ERP,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/jst_erp.png
+24,kiotviet,KiotViet Retail,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/kiotviet.png
+59,kiotviet_fnb,KiotViet F&B,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/kiotviet_fnb.png
+80,klaviyo,Klaviyo,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/klaviyo_logo.jpg
+27,lark,Lark Base,API,True,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/lark_base.png
+91,lark_admin,Lark Admin,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/lark_admin_icon.jpg
+77,lark_approval,Lark Approval,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/lark_approval.png
+94,lark_attendance,Lark Attendance,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/lark_attendance.png
+76,lark_sheets,Lark Sheets,API,True,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/lark_sheets_logo.png
+9,lazada,Lazada,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/logo-lazada-2.png
+58,lazada_ads,Lazada Ads,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/logo-lazada-2.png
+66,loyverse,Loyverse,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/loyverse.png
+54,mepuzz,MePuzz,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/mepuzz.png
+41,misa_amis,MISA AMIS,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/misa.png
+68,misa_crm,MISA CRM,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/misa_crm.png
+37,mixpanel,Mixpanel,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/mixpanel.png
+35,mux,Mux,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/mux-logo.png
+61,namitech,Namitech,API,False,False,False,True,False,https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/namitech.png
+20,nhanhvn,Nhanh.vn,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/nhanhvn.png
+39,notion,Notion,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/notion_logo.png
+92,omicallvn,OmiCall,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/omnicall_logo.png
+49,oncustomer,OnCustomer,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/OnCustomer.png
+99,openai_ads,OpenAI Ads,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/openai.png
+30,oracle_soap,Oracle BI Publisher,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/oracle.png
+93,oviro,Oviro,API,False,True,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/oviro.png
+33,palexy,Palexy,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/palexy.png
+46,pancake,Pancake Chat,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/pancake_logo.png
+38,pancake_pos,Pancake POS,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/pancake_logo.png
+40,paypal,Paypal,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/paypal_logo.png
+73,pinterest,Pinterest,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/pinterest.png
+90,pitel_call_center,PiTEL Call Center,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/pitel_call_center_logo.png
+97,sapo_invoice,Sapo Invoice,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/sapo_logo_icon.png
+63,sapo_pos,Sapo POS,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/sapo_logo_icon.png
+45,sapo_web,Sapo Web,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/sapo_logo_icon.png
+42,shopbase,ShopBase,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/shopbase.png
+18,shopee,Shopee,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/shopee.png
+51,shopee_ads,Shopee Ads,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/shopee.png
+84,shopee_ams,Shopee Affiliate Marketing Solution,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/shopee.png
+98,shopee_brand_portal,Shopee Brand Portal,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/shopee.png
+44,shopify,Shopify,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/shopify.png
+55,smax,Smax,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/smax_logo.png
+86,south_telecom_vn,South Telecom VN,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/south_telecom.png
+67,stocky,Stocky (Shopify App),API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/stocky_shopify.png
+36,stripe,Stripe,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/stripe_logo.webp
+29,subiz,Subiz Chat,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/subiz_chat.png
+47,tiktok_account_insights,Tiktok Account Insights,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/Social-media_Tiktok-512.png
+19,tiktok_ads,TikTok Ads,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/Social-media_Tiktok-512.png
+8,tiktok_shop,Tiktok Shop,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/Social-media_Tiktok-512.png
+60,vietful,VietFul,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/vietful.png
+69,xero,Xero,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/xero_software_logo.png
+22,xml_endpoint,XML Endpoint,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/xml_icon.png
+17,youtube_analytics,YouTube Analytics,API,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/youtube-logo-hd-8.png
+48,zalo_oa,Zalo OA,API,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/ZaloOA.png
+57,kafka,Kafka,Pub Sub System,False,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/kafka_logo.png
+11,google_drive,Google Drive,Google Suite,False,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/google_drive_logo.png
+12,google_sheets,Google Sheets,Google Suite,True,False,False,False,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/google_sheets.png
+72,aws_redshift,Redshift,AWS,True,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/aws_redshift.png
+71,aws_s3,S3,AWS,True,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/aws_s3_logo.png
+78,clickhouse,ClickHouse,Database,True,False,False,True,False,https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/clickhouse.png

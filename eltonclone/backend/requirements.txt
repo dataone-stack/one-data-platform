@@ -1,0 +1,11 @@
+fastapi==0.127.0
+uvicorn==0.40.0
+sqlalchemy==2.0.36
+pydantic==2.12.5
+PyJWT==2.10.1
+cryptography==46.0.0
+requests==2.31.0
+croniter==3.0.3
+psycopg2-binary==2.9.10
+google-cloud-bigquery==3.47.0
+tzdata==2025.2

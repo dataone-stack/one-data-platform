@@ -1,0 +1,53 @@
+{
+ "data": {
+  "datasource_types": [
+   {
+    "can_access": true,
+    "can_hash_columns": false,
+    "can_list_columns": false,
+    "code_name": "google_bigquery",
+    "datasource_type_category": "Google Cloud",
+    "datasource_type_category_id": 1,
+    "destination_required_advanced_config": false,
+    "id": 1,
+    "ignore_destination_table_name_config": false,
+    "image_source": "https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/bigquery.png",
+    "is_active": true,
+    "is_hidden_ui": false,
+    "name": "BigQuery"
+   },
+   {
+    "can_access": true,
+    "can_hash_columns": true,
+    "can_list_columns": true,
+    "code_name": "rdbms_postgres",
+    "datasource_type_category": "Database",
+    "datasource_type_category_id": 2,
+    "destination_required_advanced_config": false,
+    "id": 2,
+    "ignore_destination_table_name_config": false,
+    "image_source": "https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/Postgresql_elephant.svg.png",
+    "is_active": true,
+    "is_hidden_ui": false,
+    "name": "PostgreSQL"
+   },
+   {
+    "can_access": true,
+    "can_hash_columns": true,
+    "can_list_columns": true,
+    "code_name": "rdbms_mssql",
+    "datasource_type_category": "Database",
+    "datasource_type_category_id": 2,
+    "destination_required_advanced_config": false,
+    "id": 16,
+    "ignore_destination_table_name_config": false,
+    "image_source": "https://assets.eltondata.com/https://storage.googleapis.com/elton_data_website_public_file/datasource_logo/microsoft-sql-server.png",
+    "is_active": true,
+    "is_hidden_ui": false,
+    "name": "Microsoft SQL Server"
+   }
+  ]
+ },
+ "status": "ok",
+ "success": true
+}

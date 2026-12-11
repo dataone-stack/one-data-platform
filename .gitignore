@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.local
+!.env.example
+!.env.local.example
+
+# Python
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Local data
+*.db
+*.sqlite*
+exports/
+dags/.connections_cache.json

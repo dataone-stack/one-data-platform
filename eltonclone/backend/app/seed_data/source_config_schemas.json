@@ -1,0 +1,777 @@
+{
+  "_time_ranges": {
+    "default": [
+      [
+        86400,
+        "Last 1 day"
+      ],
+      [
+        259200,
+        "Last 3 days"
+      ],
+      [
+        604800,
+        "Last 7 days"
+      ],
+      [
+        2592000,
+        "Last 30 days"
+      ]
+    ],
+    "facebook_ads": [
+      [
+        86400,
+        "Last 1 day"
+      ],
+      [
+        259200,
+        "Last 3 days"
+      ],
+      [
+        604800,
+        "Last 7 days"
+      ],
+      [
+        1209600,
+        "Last 14 days"
+      ],
+      [
+        2592000,
+        "Last 30 days"
+      ],
+      [
+        7776000,
+        "Last 90 days"
+      ]
+    ],
+    "pancake_pos": [
+      [
+        86400,
+        "Last 1 day"
+      ],
+      [
+        259200,
+        "Last 3 days"
+      ],
+      [
+        604800,
+        "Last 7 days"
+      ],
+      [
+        1209600,
+        "Last 14 days"
+      ],
+      [
+        1814400,
+        "Last 21 days"
+      ],
+      [
+        2592000,
+        "Last 30 days"
+      ]
+    ],
+    "tiktok_shop": [
+      [
+        86400,
+        "Last 1 day"
+      ],
+      [
+        259200,
+        "Last 3 days"
+      ],
+      [
+        604800,
+        "Last 7 days"
+      ],
+      [
+        2592000,
+        "Last 30 days"
+      ],
+      [
+        5184000,
+        "Last 60 days"
+      ],
+      [
+        7776000,
+        "Last 90 days"
+      ]
+    ],
+    "tiktok_ads": [
+      [
+        86400,
+        "Last 1 day"
+      ],
+      [
+        259200,
+        "Last 3 days"
+      ],
+      [
+        604800,
+        "Last 7 days"
+      ],
+      [
+        2592000,
+        "Last 30 days"
+      ],
+      [
+        7776000,
+        "Last 90 days"
+      ],
+      [
+        10368000,
+        "Last 120 days"
+      ],
+      [
+        12960000,
+        "Last 150 days"
+      ]
+    ]
+  },
+  "shopee": {
+    "kind": "api",
+    "data_to_extract": [
+      [
+        "order_detail",
+        "Order"
+      ],
+      [
+        "payment_escrow_detail",
+        "Payment Escrow (Order must be selected)"
+      ],
+      [
+        "payment_escrow_listing",
+        "Payment Escrow Listing"
+      ],
+      [
+        "payment_wallet_transaction",
+        "Payment Wallet Transaction"
+      ],
+      [
+        "tracking_number",
+        "Tracking Number"
+      ],
+      [
+        "tracking_info",
+        "Tracking Info"
+      ],
+      [
+        "product",
+        "Product"
+      ],
+      [
+        "product_model",
+        "Product Model (variations)"
+      ],
+      [
+        "product_extra_info",
+        "Product Extra Info (daily sales, views, likes, rating)"
+      ],
+      [
+        "return",
+        "Return"
+      ]
+    ],
+    "extra_fields": [
+      {
+        "key": "tracking_number_ignore_status",
+        "label": "Tracking number ignore status",
+        "type": "text",
+        "help": "Order statuses to skip for Tracking Number / Tracking Info, comma separated (default UNPAID,CANCELLED,IN_CANCEL). See order_status in the Shopee documentation."
+      }
+    ]
+  },
+  "shopee_ads": {
+    "kind": "api",
+    "data_to_extract": [
+      [
+        "cpc_ads_daily_performance",
+        "CPC Ads Daily Performance"
+      ],
+      [
+        "cpc_ads_hourly_performance",
+        "CPC Ads Hourly Performance"
+      ],
+      [
+        "product_campaign_daily_performance",
+        "Product Campaign Daily Performance"
+      ],
+      [
+        "product_campaign_hourly_performance",
+        "Product Campaign Hourly Performance"
+      ],
+      [
+        "gms_campaign_daily_performance",
+        "GMS Campaign Daily Performance"
+      ],
+      [
+        "gms_item_daily_performance",
+        "GMS Item Daily Performance"
+      ]
+    ]
+  },
+  "tiktok_shop": {
+    "kind": "api",
+    "data_to_extract": [
+      [
+        "order",
+        "Order"
+      ],
+      [
+        "affiliate_order",
+        "Affiliate Order"
+      ],
+      [
+        "statement_transaction_order",
+        "Order Statement Transactions"
+      ],
+      [
+        "unsettled_transaction",
+        "Unsettled Transactions"
+      ],
+      [
+        "return_order",
+        "Return Order"
+      ],
+      [
+        "product",
+        "Product"
+      ],
+      [
+        "product_category",
+        "Product Category"
+      ],
+      [
+        "warehouse",
+        "Warehouse"
+      ],
+      [
+        "statement",
+        "Statements"
+      ],
+      [
+        "payment",
+        "Payments"
+      ],
+      [
+        "withdrawal",
+        "Withdrawals"
+      ]
+    ]
+  },
+  "facebook_ads": {
+    "kind": "api",
+    "account_picker": true,
+    "data_to_extract": [
+      [
+        "ad_account",
+        "Ad Account"
+      ],
+      [
+        "campaigns",
+        "Campaigns"
+      ],
+      [
+        "ad_sets",
+        "Ad Sets"
+      ],
+      [
+        "ads",
+        "Ads"
+      ],
+      [
+        "ad_creatives",
+        "Ad Creatives (Ads must be selected)"
+      ],
+      [
+        "ads_insights",
+        "Insights"
+      ]
+    ],
+    "extra_fields": [
+      {
+        "key": "facebook_ads_insights_level",
+        "label": "Insights Level",
+        "type": "select",
+        "default": "ad",
+        "options": [
+          [
+            "ad",
+            "Ads"
+          ],
+          [
+            "adset",
+            "Ad Set"
+          ],
+          [
+            "campaign",
+            "Campaign"
+          ],
+          [
+            "account",
+            "Account"
+          ]
+        ]
+      },
+      {
+        "key": "custom_attribution_windows",
+        "label": "Custom attribution windows",
+        "type": "switch",
+        "default": true
+      },
+      {
+        "key": "facebook_ads_insights_breakdowns",
+        "label": "Insights Breakdowns",
+        "type": "multiselect",
+        "help": "NOTE: If you change breakdown, please reload data to avoid duplication!!!",
+        "options": [
+          "publisher_platform",
+          "platform_position",
+          "device_platform",
+          "ad_format_asset",
+          "age",
+          "gender",
+          "app_id",
+          "body_asset",
+          "call_to_action_asset",
+          "country",
+          "region",
+          "description_asset",
+          "hourly_stats_aggregated_by_advertiser_time_zone"
+        ]
+      },
+      {
+        "key": "delay_between_account",
+        "label": "Delay between accounts (minutes)",
+        "type": "number",
+        "default": 1
+      }
+    ]
+  },
+  "tiktok_ads": {
+    "kind": "api",
+    "account_picker": true,
+    "data_to_extract": [],
+    "extra_fields": [
+      {
+        "key": "tiktok_ads_service_type",
+        "label": "Service type",
+        "type": "select",
+        "default": "ads_reporting",
+        "options": [
+          [
+            "ads_reporting",
+            "Ads Reporting"
+          ]
+        ]
+      },
+      {
+        "key": "report_type",
+        "label": "Report type",
+        "type": "select",
+        "default": "BASIC",
+        "options": [
+          [
+            "BASIC",
+            "Basic"
+          ],
+          [
+            "GMV_MAX",
+            "GMV Max"
+          ]
+        ]
+      },
+      {
+        "key": "data_level",
+        "label": "Data level",
+        "type": "select",
+        "default": "AUCTION_AD",
+        "show_if": {
+          "report_type": "BASIC"
+        },
+        "help": "An ad level also loads the ads themselves into <table>_ad.",
+        "options": [
+          "AUCTION_AD",
+          "AUCTION_ADGROUP",
+          "AUCTION_CAMPAIGN",
+          "AUCTION_ADVERTISER"
+        ]
+      },
+      {
+        "key": "dimensions",
+        "label": "Dimensions",
+        "type": "text",
+        "default": "ad_id, stat_time_day",
+        "placeholder": "ad_id, stat_time_day",
+        "show_if": {
+          "report_type": "BASIC"
+        },
+        "help": "Must include stat_time_day. Rows are merged on the account and these dimensions."
+      },
+      {
+        "key": "metrics",
+        "label": "Metrics",
+        "type": "textarea",
+        "default": "spend,total_onsite_shopping_value,onsite_shopping,cost_per_onsite_shopping,impressions,clicks,ctr,conversion_rate,cpc,cpm",
+        "placeholder": "spend,impressions,clicks,ctr",
+        "show_if": {
+          "report_type": "BASIC"
+        }
+      },
+      {
+        "key": "gmv_max_reports",
+        "label": "GMV Max reports",
+        "type": "multiselect",
+        "show_if": {
+          "report_type": "GMV_MAX"
+        },
+        "help": "Each report loads into tiktok_ads_<report>.",
+        "options": [
+          [
+            "gmv_max_campaign_overview_report",
+            "Campaign overview"
+          ],
+          [
+            "gmv_max_product_campaign_level_report",
+            "Product - campaign level"
+          ],
+          [
+            "gmv_max_product_product_level_report",
+            "Product - product level"
+          ],
+          [
+            "gmv_max_product_creative_level_report",
+            "Product - creative level"
+          ],
+          [
+            "gmv_max_live_campaign_report",
+            "Live - campaign level"
+          ],
+          [
+            "gmv_max_live_livestream_report",
+            "Live - livestream level"
+          ]
+        ]
+      }
+    ]
+  },
+  "google_ad_manager": {
+    "kind": "api",
+    "account_picker": true,
+    "data_to_extract": [],
+    "extra_fields": [
+      {
+        "key": "predefined_report",
+        "label": "Predefined report",
+        "type": "select",
+        "options": [
+          [
+            "basic",
+            "Basic (ad group, no PMax) — One row per ad per day"
+          ],
+          [
+            "product_feed",
+            "Product feed (including PMax) — One row per product, campaign and day"
+          ],
+          [
+            "campaign",
+            "All ad types (campaign level) — One row per campaign per day"
+          ]
+        ]
+      },
+      {
+        "key": "query",
+        "label": "Query (GAQL)",
+        "type": "textarea"
+      },
+      {
+        "key": "google_ad_manager_date_preset",
+        "label": "Date preset",
+        "type": "select",
+        "default": "LAST_7_DAYS",
+        "options": [
+          "TODAY",
+          "YESTERDAY",
+          "LAST_7_DAYS",
+          "LAST_14_DAYS",
+          "LAST_30_DAYS"
+        ]
+      }
+    ],
+    "time_range_mode": "preset"
+  },
+  "lazada": {
+    "kind": "api",
+    "data_to_extract": [
+      [
+        "orders",
+        "Orders"
+      ],
+      [
+        "transaction",
+        "Transaction"
+      ]
+    ]
+  },
+  "lazada_ads": {
+    "kind": "api",
+    "data_to_extract": [
+      [
+        "sponsored_solution_discovery_report_campaign",
+        "Discovery Report Campaign"
+      ],
+      [
+        "sponsored_solution_report_overview",
+        "Report Overview"
+      ]
+    ]
+  },
+  "pancake": {
+    "kind": "api",
+    "page_picker": true,
+    "data_to_extract": [
+      [
+        "conversation",
+        "Conversations"
+      ],
+      [
+        "message",
+        "Messages"
+      ],
+      [
+        "page_customer",
+        "Customers"
+      ],
+      [
+        "page_post",
+        "Posts"
+      ],
+      [
+        "statistics_customer_engagement",
+        "Customers Engagement Statistics"
+      ],
+      [
+        "statistics_user_engagement",
+        "Users Engagement Statistics"
+      ],
+      [
+        "statistics_user",
+        "Users Statistics"
+      ],
+      [
+        "statistics_new_customer",
+        "New Customers Statistics (per day)"
+      ]
+    ]
+  },
+  "pancake_pos": {
+    "kind": "api",
+    "data_to_extract": [
+      [
+        "order",
+        "Đơn hàng"
+      ],
+      [
+        "return_order",
+        "Đơn trả hàng"
+      ],
+      [
+        "transaction",
+        "Giao dịch"
+      ],
+      [
+        "order_source",
+        "Danh sách nguồn đơn hàng"
+      ],
+      [
+        "product",
+        "Sản phẩm"
+      ],
+      [
+        "product_brand",
+        "Thương hiệu sản phẩm"
+      ],
+      [
+        "product_category",
+        "Danh mục sản phẩm"
+      ],
+      [
+        "customer",
+        "Khách hàng"
+      ],
+      [
+        "warehouse",
+        "Danh sách kho hàng"
+      ],
+      [
+        "purchase",
+        "Phiếu nhập kho"
+      ]
+    ]
+  },
+  "vietful": {
+    "kind": "api",
+    "data_to_extract": [
+      [
+        "product",
+        "Products"
+      ],
+      [
+        "product_inventory",
+        "Product Inventory"
+      ],
+      [
+        "product_inventory_by_expired",
+        "Product Inventory by Expired"
+      ],
+      [
+        "inbound_request",
+        "Inbound Request"
+      ],
+      [
+        "outbound_request",
+        "Outbound Request"
+      ],
+      [
+        "outbound_request_finance",
+        "Outbound Request Finance (Outbound Request must be selected)"
+      ],
+      [
+        "stock_transfer",
+        "Stock Transfer"
+      ]
+    ],
+    "extra_fields": [
+      {
+        "key": "product_inventory_granularity",
+        "label": "Product inventory granularity",
+        "type": "select",
+        "default": "day",
+        "options": [
+          [
+            "day",
+            "Day"
+          ],
+          [
+            "latest",
+            "Latest"
+          ]
+        ]
+      }
+    ]
+  },
+  "_rdbms": {
+    "kind": "rdbms",
+    "extra_fields": [
+      {
+        "key": "catalog",
+        "label": "Catalog",
+        "type": "select",
+        "options_from": "catalogs"
+      },
+      {
+        "key": "table_name",
+        "label": "Table name(s)",
+        "type": "multiselect",
+        "required": true,
+        "options_from": "tables"
+      },
+      {
+        "key": "extract_mode",
+        "label": "Extract mode",
+        "type": "select",
+        "required": true,
+        "default": "full",
+        "options": [
+          [
+            "full",
+            "Full"
+          ],
+          [
+            "incremental",
+            "Incremental"
+          ],
+          [
+            "backfill",
+            "Backfill"
+          ]
+        ]
+      },
+      {
+        "key": "additional_where_clause",
+        "label": "Additional where clause",
+        "type": "textarea"
+      },
+      {
+        "key": "batch_size_unit",
+        "label": "Batch size unit",
+        "type": "select",
+        "default": "default",
+        "options": [
+          [
+            "default",
+            "Default"
+          ],
+          [
+            "size_mb",
+            "Size (MB)"
+          ],
+          [
+            "records",
+            "Records"
+          ]
+        ]
+      },
+      {
+        "key": "batch_size_value",
+        "label": "Batch size value",
+        "type": "number",
+        "default": 0
+      }
+    ]
+  },
+  "google_bigquery": {
+    "kind": "bigquery",
+    "extra_fields": [
+      {
+        "key": "bigquery_source_mode",
+        "label": "Source mode",
+        "type": "radio",
+        "default": "query",
+        "options": [
+          [
+            "direct",
+            "Table"
+          ],
+          [
+            "query",
+            "SQL query"
+          ]
+        ]
+      },
+      {
+        "key": "bigquery_source_dataset",
+        "label": "Dataset",
+        "type": "select",
+        "required": true,
+        "options_from": "datasets"
+      },
+      {
+        "key": "bigquery_source_table",
+        "label": "Table",
+        "type": "select",
+        "show_if": {
+          "bigquery_source_mode": "direct"
+        },
+        "options_from": "tables"
+      },
+      {
+        "key": "bigquery_source_sql",
+        "label": "SQL",
+        "type": "code",
+        "show_if": {
+          "bigquery_source_mode": "query"
+        }
+      }
+    ]
+  }
+}

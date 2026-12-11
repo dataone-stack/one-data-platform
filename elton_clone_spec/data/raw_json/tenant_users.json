@@ -1,0 +1,16 @@
+{
+ "data": {
+  "tenant_users": [
+   {
+    "email": "Tienmq@ntbeauty.com.vn",
+    "id": 279
+   },
+   {
+    "email": "tainguyenteam@gmail.com",
+    "id": 371
+   }
+  ]
+ },
+ "message": "Success",
+ "success": true
+}

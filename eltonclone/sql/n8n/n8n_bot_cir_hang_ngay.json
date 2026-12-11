@@ -1,0 +1,261 @@
+{
+  "name": "Bot báo cáo CIR Facebook hằng ngày",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 14
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        592,
+        -256
+      ],
+      "id": "92aac0ca-4c58-47a1-9c19-d8419fc36e36",
+      "name": "Mỗi ngày 14h"
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "projectId": {
+          "__rl": true,
+          "value": "crypto-arcade-453509-i8",
+          "mode": "list",
+          "cachedResultName": "onegroup",
+          "cachedResultUrl": "https://console.cloud.google.com/bigquery?project=crypto-arcade-453509-i8"
+        },
+        "sqlQuery": "-- BÁO CÁO CIR FACEBOOK HẰNG NGÀY (n8n, node \"Query CIR\")\n-- Ngày chạy = hôm nay (giờ VN). Báo số của HÔM QUA (d1), CIR 3 ngày gần nhất (d1-2 → d1)\n-- và tháng hiện tại (ngày 1 của tháng chứa d1 → d1): doanh thu FB tháng, chi phí tháng, CIR tháng.\n-- CHỈ KÊNH FACEBOOK (gồm kênh con WEB, ZALO như bot ads theo kênh), bỏ qua sàn.\n-- Doanh thu FB = doanhThuLadi ; Chi phí ads = chi_phi_agency ; CIR = Chi phí ads / Doanh thu FB\nWITH\nparams AS (\n  SELECT d1, DATE_TRUNC(d1, MONTH) AS dau_thang\n  FROM (SELECT DATE_SUB(CURRENT_DATE('Asia/Ho_Chi_Minh'), INTERVAL 1 DAY) AS d1)\n),\ndays AS (\n  SELECT d AS ngay\n  FROM params p, UNNEST(GENERATE_DATE_ARRAY(DATE_SUB(p.d1, INTERVAL 2 DAY), p.d1)) AS d\n),\nagg AS (\n  SELECT\n    DATE(t.date_start)               AS ngay,\n    SUM(IFNULL(t.doanhThuLadi, 0))   AS doanh_thu,\n    SUM(IFNULL(t.chi_phi_agency, 0)) AS chi_phi_ads\n  FROM `crypto-arcade-453509-i8`.`dtm`.`t3_ads_total_with_tkqc` t\n  CROSS JOIN params p\n  WHERE DATE(t.date_start) BETWEEN DATE_SUB(p.d1, INTERVAL 2 DAY) AND p.d1\n    AND UPPER(TRIM(t.channel)) IN ('FACEBOOK', 'WEB', 'ZALO')\n  GROUP BY 1\n),\nthang AS (\n  SELECT\n    SUM(IFNULL(t.doanhThuLadi, 0))   AS dt_thang,\n    SUM(IFNULL(t.chi_phi_agency, 0)) AS chi_thang\n  FROM `crypto-arcade-453509-i8`.`dtm`.`t3_ads_total_with_tkqc` t\n  CROSS JOIN params p\n  WHERE DATE(t.date_start) BETWEEN p.dau_thang AND p.d1\n    AND UPPER(TRIM(t.channel)) IN ('FACEBOOK', 'WEB', 'ZALO')\n)\nSELECT\n  FORMAT_DATE('%Y-%m-%d', d.ngay)                                   AS ngay,\n  d.ngay = (SELECT d1 FROM params)                                  AS la_hom_qua,\n  IFNULL(a.doanh_thu, 0)                                            AS doanh_thu,\n  IFNULL(a.chi_phi_ads, 0)                                          AS chi_phi_ads,\n  ROUND(SAFE_DIVIDE(IFNULL(a.chi_phi_ads, 0), IFNULL(a.doanh_thu, 0)), 4) AS cir,\n  IFNULL(th.dt_thang, 0)                                            AS dt_thang,\n  IFNULL(th.chi_thang, 0)                                           AS chi_thang,\n  ROUND(SAFE_DIVIDE(IFNULL(th.chi_thang, 0), IFNULL(th.dt_thang, 0)), 4) AS cir_thang\nFROM days d\nLEFT JOIN agg a USING (ngay)\nCROSS JOIN thang th\nORDER BY d.ngay\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleBigQuery",
+      "typeVersion": 2.1,
+      "position": [
+        816,
+        -256
+      ],
+      "id": "d4e3c133-8e9d-4e63-b13c-b1d94e5d2ad8",
+      "name": "Query CIR",
+      "credentials": {
+        "googleApi": {
+          "id": "2K0qwIU4gU5T7DJ8",
+          "name": "GCP"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * n8n Code Node - Text BÁO CÁO CIR FACEBOOK HẰNG NGÀY (Telegram HTML). Mode: Run Once for All Items.\n * Đọc node \"Query CIR\": 3 dòng (3 ngày gần nhất, tăng dần), dòng la_hom_qua = true là hôm qua.\n * Chỉ kênh Facebook. CIR = Chi phí ads / Doanh thu FB.\n */\nconst rows = $('Query CIR').all().map(i => i.json).filter(r => r && r.ngay)\n    .sort((a, b) => String(a.ngay).localeCompare(String(b.ngay)));\n\nconst num = (x) => Number(x) || 0;\nconst fmt = (n) => Math.round(num(n)).toLocaleString('vi-VN');\nconst pct = (p) => (p == null || isNaN(Number(p))) ? '—' : (Number(p) * 100).toFixed(1) + '%';\nconst dmy = (s) => { const [y, m, d] = String(s).split('-'); return `${d}/${m}`; };\nconst cirOf = (chi, dt) => dt > 0 ? chi / dt : null;\nconst flag = (c) => c == null ? '⚪' : c >= 0.6 ? '🔴' : c >= 0.5 ? '🟠' : c >= 0.4 ? '🟡' : '🟢';\n\nconst hq = rows.find(r => r.la_hom_qua === true || r.la_hom_qua === 'true') || rows[rows.length - 1] || {};\nconst [y, m, d] = String(hq.ngay || '').split('-');\n\nconst cirHq = cirOf(num(hq.chi_phi_ads), num(hq.doanh_thu));\nlet msg = `📊 <b>BÁO CÁO FACEBOOK – DOANH THU & CHI PHÍ ADS</b>\\n`;\nmsg += `📅 <b>Ngày ${d}/${m}/${y}</b>\\n\\n`;\nmsg += `💰 Doanh thu FB: <b>${fmt(hq.doanh_thu)}</b>\\n`;\nmsg += `💸 Chi phí ads: <b>${fmt(hq.chi_phi_ads)}</b>\\n`;\nmsg += `${flag(cirHq)} CIR: <b>${pct(cirHq)}</b>\\n`;\n\nmsg += `\\n━━━━━━━━━━━━━\\n📈 <b>CIR 3 ngày gần nhất</b>\\n`;\nlet tDt = 0, tChi = 0;\nfor (const r of rows) {\n    const c = cirOf(num(r.chi_phi_ads), num(r.doanh_thu));\n    tDt += num(r.doanh_thu); tChi += num(r.chi_phi_ads);\n    msg += `${flag(c)} ${dmy(r.ngay)}: <b>${pct(c)}</b>  (Chi ${fmt(r.chi_phi_ads)} / DT ${fmt(r.doanh_thu)})\\n`;\n}\nconst c3 = cirOf(tChi, tDt);\nif (rows.length) msg += `➡️ Gộp ${dmy(rows[0].ngay)}–${dmy(rows[rows.length - 1].ngay)}: <b>${pct(c3)}</b>\n`;\n\n// Tháng hiện tại (ngày 1 → hôm qua), số giống nhau ở mọi dòng\nconst cTh = cirOf(num(hq.chi_thang), num(hq.dt_thang));\nmsg += `\n━━━━━━━━━━━━━\n🗓 <b>Tháng ${m}/${y}</b> (01/${m} – ${d}/${m})\n`;\nmsg += `💰 Doanh thu FB tháng: <b>${fmt(hq.dt_thang)}</b>\n`;\nmsg += `💸 Chi phí ads tháng: <b>${fmt(hq.chi_thang)}</b>\n`;\nmsg += `${flag(cTh)} CIR tháng: <b>${pct(cTh)}</b>`;\n\nreturn [{ json: { message: msg } }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1040,
+        -256
+      ],
+      "id": "f22fdd9d-1c4c-4f0f-8521-c5e8bac052a5",
+      "name": "Dựng text"
+    },
+    {
+      "parameters": {
+        "chatId": "-1003381455049",
+        "text": "={{ $json.message }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML",
+          "message_thread_id": 73
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1264,
+        -256
+      ],
+      "id": "ac85f2c2-82b6-4f6c-a8c3-131f89242350",
+      "name": "Gửi text",
+      "webhookId": "bb429055-9572-41b2-bd14-e4e7c379354c",
+      "credentials": {
+        "telegramApi": {
+          "id": "0v2dDcz0VcglrUyo",
+          "name": "HiPowerBIAlertBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "projectId": {
+          "__rl": true,
+          "value": "crypto-arcade-453509-i8",
+          "mode": "list",
+          "cachedResultName": "onegroup",
+          "cachedResultUrl": "https://console.cloud.google.com/bigquery?project=crypto-arcade-453509-i8"
+        },
+        "sqlQuery": "-- BÁO CÁO CIR FACEBOOK THEO STAFF (n8n, node \"Query Staff\")\n-- CHỈ KÊNH FACEBOOK (gồm WEB, ZALO), bỏ qua sàn.\n-- Hôm qua (d1): Doanh thu FB, Chi phí ads, CIR ; CIR từng ngày d1-2, d1-1, d1 và CIR gộp 3 ngày ;\n-- Tháng hiện tại (từ ngày 1 của tháng chứa d1 đến d1): Doanh thu FB tháng, CIR tháng.\n-- Doanh thu FB = doanhThuLadi ; Chi phí ads = chi_phi_agency ; CIR = Chi phí / Doanh thu FB\n-- Staff gộp không phân biệt hoa/thường, khoảng trắng.\n-- CHỈ IN 9 STAFF TRONG DANH SÁCH ds_staff (theo yêu cầu sếp); dòng TỔNG CỘNG = tổng 9 người này.\nWITH\nds_staff AS (\n  SELECT NORMALIZE(ten, NFC) AS staff_key\n  FROM UNNEST([\n    'PHẠM QUỐC DŨNG', 'NGUYỄN THỊ HUYỀN', 'NGUYỄN THỊ QUỲNH THANH', 'LÊ THỊ HOÀI NHI', 'TỐNG KHÁNH VÂN',\n    'NGUYỄN ANH VŨ', 'LÊ NGỌC HÂN', 'NINH VĂN ĐOÀN', 'PHẠM THÁI TRUNG'\n  ]) AS ten\n),\nparams AS (\n  SELECT d1, DATE_TRUNC(d1, MONTH) AS dau_thang\n  FROM (SELECT DATE_SUB(CURRENT_DATE('Asia/Ho_Chi_Minh'), INTERVAL 1 DAY) AS d1)\n),\nbase AS (\n  SELECT\n    DATE(t.date_start) AS ngay,\n    NORMALIZE(UPPER(REGEXP_REPLACE(TRIM(IFNULL(t.staff, '')), r'\\s+', ' ')), NFC) AS staff_key,\n    TRIM(t.staff) AS staff_raw,\n    IFNULL(t.doanhThuLadi, 0)   AS dt,\n    IFNULL(t.chi_phi_agency, 0) AS chi\n  FROM `crypto-arcade-453509-i8`.`dtm`.`t3_ads_total_with_tkqc` t\n  CROSS JOIN params p\n  WHERE DATE(t.date_start) BETWEEN LEAST(DATE_SUB(p.d1, INTERVAL 2 DAY), p.dau_thang) AND p.d1\n    AND UPPER(TRIM(t.channel)) IN ('FACEBOOK', 'WEB', 'ZALO')\n),\nbase_ds AS (\n  SELECT * FROM base WHERE staff_key IN (SELECT staff_key FROM ds_staff)\n),\ns AS (\n  SELECT\n    IF(b.staff_key = '', '(Chưa gán)', ANY_VALUE(b.staff_raw HAVING MAX LENGTH(b.staff_raw))) AS staff,\n    SUM(IF(b.ngay = p.d1, b.dt, 0))                            AS doanh_thu,\n    SUM(IF(b.ngay = p.d1, b.chi, 0))                           AS chi_phi_ads,\n    SUM(IF(b.ngay = DATE_SUB(p.d1, INTERVAL 2 DAY), b.chi, 0)) AS chi_d3,\n    SUM(IF(b.ngay = DATE_SUB(p.d1, INTERVAL 2 DAY), b.dt, 0))  AS dt_d3,\n    SUM(IF(b.ngay = DATE_SUB(p.d1, INTERVAL 1 DAY), b.chi, 0)) AS chi_d2,\n    SUM(IF(b.ngay = DATE_SUB(p.d1, INTERVAL 1 DAY), b.dt, 0))  AS dt_d2,\n    SUM(IF(b.ngay >= DATE_SUB(p.d1, INTERVAL 2 DAY), b.chi, 0)) AS chi_3n,\n    SUM(IF(b.ngay >= DATE_SUB(p.d1, INTERVAL 2 DAY), b.dt, 0))  AS dt_3n,\n    SUM(IF(b.ngay >= p.dau_thang, b.chi, 0))                   AS chi_thang,\n    SUM(IF(b.ngay >= p.dau_thang, b.dt, 0))                    AS dt_thang\n  FROM base_ds b\n  CROSS JOIN params p\n  GROUP BY b.staff_key\n)\nSELECT\n  FORMAT_DATE('%Y-%m-%d', (SELECT d1 FROM params)) AS ngay,\n  staff, doanh_thu, chi_phi_ads,\n  ROUND(SAFE_DIVIDE(chi_phi_ads, doanh_thu), 4) AS cir,\n  ROUND(SAFE_DIVIDE(chi_d3, dt_d3), 4)          AS cir_d3,   -- ngày d1-2\n  ROUND(SAFE_DIVIDE(chi_d2, dt_d2), 4)          AS cir_d2,   -- ngày d1-1\n  ROUND(SAFE_DIVIDE(chi_phi_ads, doanh_thu), 4) AS cir_d1,   -- hôm qua\n  ROUND(SAFE_DIVIDE(chi_3n, dt_3n), 4)          AS cir_3n,   -- gộp 3 ngày\n  dt_thang,                                                  -- doanh thu FB tháng hiện tại\n  ROUND(SAFE_DIVIDE(chi_thang, dt_thang), 4)    AS cir_thang, -- CIR tháng hiện tại\n  chi_d3, dt_d3, chi_d2, dt_d2, chi_3n, dt_3n, chi_thang\nFROM s\nWHERE dt_3n <> 0 OR chi_3n <> 0 OR dt_thang <> 0 OR chi_thang <> 0\nORDER BY doanh_thu DESC, chi_phi_ads DESC, staff\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleBigQuery",
+      "typeVersion": 2.1,
+      "position": [
+        1488,
+        -256
+      ],
+      "id": "cec4251b-36a0-44cd-bcc2-a389d8a561d1",
+      "name": "Query Staff",
+      "credentials": {
+        "googleApi": {
+          "id": "2K0qwIU4gU5T7DJ8",
+          "name": "GCP"
+        }
+      },
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * n8n Code Node - Render bảng CIR FACEBOOK THEO STAFF → HTML (gửi qua HTML to Image). Mode: Run Once for All Items.\n * Đọc node \"Query Staff\". Chỉ kênh Facebook. Hôm qua: Doanh thu FB, Chi phí ads, CIR ; CIR 3 ngày gần nhất ;\n * Tháng hiện tại: Doanh thu FB tháng, CIR tháng.\n * Output: { final, width, height }.\n */\nconst rows = $('Query Staff').all().map(i => i.json).filter(r => r && r.staff);\n\nconst num = (x) => Number(x) || 0;\nconst fmt = (n) => Math.round(num(n)).toLocaleString('vi-VN');\nconst pct = (p) => (p == null || p === '' || isNaN(Number(p))) ? '—' : (Number(p) * 100).toFixed(1) + '%';\nconst esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\nconst cirOf = (chi, dt) => dt > 0 ? chi / dt : null;\nfunction cirStyle(c) {\n    if (c == null || c === '' || isNaN(Number(c)) || Number(c) === 0) return '';\n    const p = Number(c) * 100;\n    if (p >= 60) return 'background:#F6C1C1;';\n    if (p >= 50) return 'background:#FFE0C2;';\n    if (p >= 40) return 'background:#FFF0C2;';\n    return 'background:#DFF0E3;';\n}\n\n// Ngày hôm qua lấy từ SQL (cột ngay); 2 ngày trước tự lùi\nconst d1s = (rows[0] && rows[0].ngay) || new Date(Date.now() + 7 * 3600e3 - 864e5).toISOString().slice(0, 10);\nconst d1 = new Date(d1s + 'T00:00:00Z');\nconst dm = (k) => { const x = new Date(d1.getTime() - k * 864e5); return String(x.getUTCDate()).padStart(2, '0') + '/' + String(x.getUTCMonth() + 1).padStart(2, '0'); };\nconst [y, m, d] = d1s.split('-');\nconst title = `CIR FACEBOOK THEO STAFF — Ngày ${d}/${m}/${y}`;\n\n// Dòng tổng: cộng tiền rồi mới chia (không cộng CIR)\nconst g = rows.reduce((a, r) => {\n    a.dt += num(r.doanh_thu); a.chi += num(r.chi_phi_ads);\n    a.chi3 += num(r.chi_3n); a.dt3 += num(r.dt_3n);\n    a.chi_d3 += num(r.chi_d3); a.dt_d3 += num(r.dt_d3); a.chi_d2 += num(r.chi_d2); a.dt_d2 += num(r.dt_d2);\n    a.dtTh += num(r.dt_thang); a.chiTh += num(r.chi_thang);\n    return a;\n}, { dt: 0, chi: 0, chi3: 0, dt3: 0, chi_d3: 0, dt_d3: 0, chi_d2: 0, dt_d2: 0, dtTh: 0, chiTh: 0 });\nconst tot = {\n    staff: 'TỔNG CỘNG', doanh_thu: g.dt, chi_phi_ads: g.chi,\n    cir: cirOf(g.chi, g.dt), cir_d3: cirOf(g.chi_d3, g.dt_d3), cir_d2: cirOf(g.chi_d2, g.dt_d2),\n    cir_d1: cirOf(g.chi, g.dt), cir_3n: cirOf(g.chi3, g.dt3),\n    dt_thang: g.dtTh, cir_thang: cirOf(g.chiTh, g.dtTh)\n};\n\nconst css = `<style>\n  .title{font-family:Arial,sans-serif;font-size:18px;font-weight:700;text-align:center;margin:8px 0 14px;color:#2f4050;}\n  table{border-collapse:collapse;width:100%;font-family:Arial,sans-serif;font-size:13px;border:1.5px solid #000;}\n  th{border:1px solid #000;padding:8px 6px;color:#fff;font-size:11px;text-transform:uppercase;text-align:center;}\n  td{border:1px solid #000;padding:7px 6px;text-align:right;white-space:nowrap;}\n  td.st{text-align:left;font-weight:bold;}\n  td.c{text-align:center;}\n  tr.total td{background:#4a637a;color:#fff;font-weight:700;}\n  tr.data:nth-child(even) td{background:#f2f2f2;}\n  .h-st{background:#354a5e;} .h-hq{background:#1A237E;} .h-3n{background:#00695C;} .h-th{background:#6A1B9A;}\n</style>`;\n\nconst row = (r, isTot) => {\n    const cs = (c) => isTot ? '' : cirStyle(c);\n    return `<tr class=\"${isTot ? 'total' : 'data'}\">\n      <td class=\"st\">${esc(r.staff)}</td>\n      <td>${fmt(r.doanh_thu)}</td><td>${fmt(r.chi_phi_ads)}</td>\n      <td class=\"c\" style=\"${cs(r.cir)}\">${pct(r.cir)}</td>\n      <td class=\"c\" style=\"${cs(r.cir_d3)}\">${pct(r.cir_d3)}</td>\n      <td class=\"c\" style=\"${cs(r.cir_d2)}\">${pct(r.cir_d2)}</td>\n      <td class=\"c\" style=\"${cs(r.cir_d1)}\">${pct(r.cir_d1)}</td>\n      <td class=\"c\" style=\"${cs(r.cir_3n)}\"><b>${pct(r.cir_3n)}</b></td>\n      <td>${fmt(r.dt_thang)}</td>\n      <td class=\"c\" style=\"${cs(r.cir_thang)}\"><b>${pct(r.cir_thang)}</b></td>\n    </tr>`;\n};\n\nlet body = row(tot, true);\nrows.forEach(r => body += row(r, false));\n\nconst html = `${css}\n<div class=\"title\">${title}</div>\n<table>\n  <thead>\n    <tr>\n      <th rowspan=\"2\" class=\"h-st\">Staff</th>\n      <th colspan=\"3\" class=\"h-hq\">Hôm qua ${dm(0)}</th>\n      <th colspan=\"4\" class=\"h-3n\">CIR 3 ngày gần nhất</th>\n      <th colspan=\"2\" class=\"h-th\">Tháng ${m}/${y}</th>\n    </tr>\n    <tr>\n      <th class=\"h-hq\">Doanh thu FB</th><th class=\"h-hq\">Chi phí ads</th><th class=\"h-hq\">CIR</th>\n      <th class=\"h-3n\">${dm(2)}</th><th class=\"h-3n\">${dm(1)}</th><th class=\"h-3n\">${dm(0)}</th><th class=\"h-3n\">Gộp 3 ngày</th>\n      <th class=\"h-th\">Doanh thu FB</th><th class=\"h-th\">CIR tháng</th>\n    </tr>\n  </thead>\n  <tbody>${body}</tbody>\n</table>`;\n\nconst final = html.replaceAll('\"', '\\\\\"').replaceAll('\\n', '\\\\n');\nreturn [{ json: { final, width: 1250, height: 200 + (rows.length + 1) * 38 } }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1712,
+        -256
+      ],
+      "id": "c40e4d05-f04b-49ec-bd8a-40c96558412d",
+      "name": "Dựng bảng staff"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://tools.theone5.com/render",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"html\": \"{{ $json.final }}\",\n  \"width\": {{ $json.width }},\n  \"height\": {{ $json.height }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1936,
+        -256
+      ],
+      "id": "2d25138d-74a5-4ceb-9268-8907b9dfa756",
+      "name": "HTML to Image"
+    },
+    {
+      "parameters": {
+        "operation": "sendPhoto",
+        "chatId": "-1003381455049",
+        "file": "={{ $json.url }}",
+        "additionalFields": {
+          "message_thread_id": 73
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        2160,
+        -256
+      ],
+      "id": "5022b035-bea8-4d76-98a1-6fe70f474e3f",
+      "name": "Gửi hình staff",
+      "webhookId": "b927b1c6-4ef8-420c-8c16-b0308f19eba0",
+      "credentials": {
+        "telegramApi": {
+          "id": "0v2dDcz0VcglrUyo",
+          "name": "HiPowerBIAlertBot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Mỗi ngày 14h": {
+      "main": [
+        [
+          {
+            "node": "Query CIR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Query CIR": {
+      "main": [
+        [
+          {
+            "node": "Dựng text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dựng text": {
+      "main": [
+        [
+          {
+            "node": "Gửi text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gửi text": {
+      "main": [
+        [
+          {
+            "node": "Query Staff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Query Staff": {
+      "main": [
+        [
+          {
+            "node": "Dựng bảng staff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dựng bảng staff": {
+      "main": [
+        [
+          {
+            "node": "HTML to Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTML to Image": {
+      "main": [
+        [
+          {
+            "node": "Gửi hình staff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "timezone": "Asia/Ho_Chi_Minh",
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

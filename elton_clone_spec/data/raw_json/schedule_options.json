@@ -1,0 +1,56 @@
+{
+ "data": {
+  "schedule_frequency_options": [
+   {
+    "label": "On Demand",
+    "value": "on_demand"
+   },
+   {
+    "label": "Every 1 hour",
+    "value": "@hourly"
+   },
+   {
+    "label": "Every 2 hours",
+    "value": "{minute_interval} 6-22/2 * * *"
+   },
+   {
+    "label": "Every 3 hours",
+    "value": "{minute_interval} 6-22/3 * * *"
+   },
+   {
+    "label": "Every 6 hours",
+    "value": "{minute_interval} 6-22/6 * * *"
+   },
+   {
+    "label": "Every 8 hours",
+    "value": "{minute_interval} 6-22/8 * * *"
+   },
+   {
+    "label": "Every 12 hours",
+    "value": "{minute_interval} 6-22/12 * * *"
+   },
+   {
+    "label": "Daily",
+    "value": "@daily"
+   },
+   {
+    "label": "Weekly",
+    "value": "@weekly"
+   },
+   {
+    "label": "Monthly",
+    "value": "@monthly"
+   },
+   {
+    "label": "Yearly",
+    "value": "@yearly"
+   },
+   {
+    "label": "Custom",
+    "value": "custom"
+   }
+  ]
+ },
+ "message": "Success",
+ "success": true
+}

@@ -1,0 +1,214 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "path": "5a831dc1-2187-49b7-aa5c-caec5b8a00b1",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        592,
+        -256
+      ],
+      "id": "68cfc5b5-acae-49fb-8489-ab5c0d5b7f16",
+      "name": "Webhook",
+      "webhookId": "5a831dc1-2187-49b7-aa5c-caec5b8a00b1"
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "projectId": {
+          "__rl": true,
+          "value": "crypto-arcade-453509-i8",
+          "mode": "list",
+          "cachedResultName": "onegroup",
+          "cachedResultUrl": "https://console.cloud.google.com/bigquery?project=crypto-arcade-453509-i8"
+        },
+        "sqlQuery": "-- BÁO CÁO ADS THEO KÊNH (n8n, node \"Query Channel\"), khớp Power BI (chế độ \"Không cộng\").\n-- Sửa so với bản cũ:\n--   * Lấy mọi company (bản cũ chỉ lấy One5 + Max Eagle nên mất toàn bộ dòng company 'Total' – phần lớn chi phí Facebook).\n--   * Chi phí = chi_phi_agency, không cộng phí sàn (bản cũ cộng ABS(tong_phi_san)).\n--   * DS mới cùng công thức với bot Toàn Công Ty: Max Eagle = sàn + doanh_so_moi, còn lại = sàn + ladi.\n--   * MTD = ngày 1 → hôm qua (bản cũ tính tới hôm nay, cộng cả số dở dang trong ngày).\nWITH\nparams AS (\n  SELECT\n    DATE_SUB(CURRENT_DATE('Asia/Ho_Chi_Minh'), INTERVAL 1 DAY)                    AS d1,   -- hôm qua\n    DATE_TRUNC(DATE_SUB(CURRENT_DATE('Asia/Ho_Chi_Minh'), INTERVAL 1 DAY), MONTH) AS som   -- đầu tháng của hôm qua\n),\n-- Gộp kênh con về 1 kênh. channel_key VIẾT HOA.\nchannel_map AS (\n  SELECT * FROM UNNEST([\n    STRUCT('WEB'  AS channel_key, 'Facebook' AS channel_group),\n    STRUCT('ZALO' AS channel_key, 'Facebook' AS channel_group)\n  ])\n),\nads AS (\n  SELECT\n    t.date_start,\n    CASE\n      WHEN t.channel IS NULL OR TRIM(t.channel) = '' OR LOWER(TRIM(t.channel)) = 'null' THEN 'Khác'\n      ELSE COALESCE(m.channel_group, TRIM(t.channel))\n    END AS channel,\n    SUM(CASE WHEN TRIM(t.company) = 'Max Eagle'\n               THEN IFNULL(t.doanh_so_san, 0) + IFNULL(t.doanh_so_moi, 0)\n             ELSE IFNULL(t.doanh_so_san, 0) + IFNULL(t.doanhThuLadi, 0) END) AS doanh_so_moi,\n    SUM(IFNULL(t.doanh_so_cu, 0))     AS doanh_so_cu,\n    SUM(IFNULL(t.chi_phi_agency, 0))  AS chiPhiAds\n  FROM `crypto-arcade-453509-i8`.`dtm`.`t3_ads_total_with_tkqc` t\n  CROSS JOIN params p\n  LEFT JOIN channel_map m ON UPPER(TRIM(t.channel)) = m.channel_key\n  WHERE t.date_start BETWEEN p.som AND p.d1\n  GROUP BY 1, 2\n)\nSELECT\n  a.channel,\n\n  -- 1. HÔM QUA (D-1)\n  SUM(IF(a.date_start = p.d1, a.chiPhiAds,    0)) AS chi_hom_qua,\n  SUM(IF(a.date_start = p.d1, a.doanh_so_moi, 0)) AS ds_moi_hom_qua,\n  SUM(IF(a.date_start = p.d1, a.doanh_so_cu,  0)) AS ds_cu_hom_qua,\n  ROUND(SAFE_DIVIDE(SUM(IF(a.date_start = p.d1, a.chiPhiAds,    0)),\n                    SUM(IF(a.date_start = p.d1, a.doanh_so_moi, 0))), 4) AS cir_hom_qua,\n\n  -- 2. LŨY KẾ THÁNG (MTD, ngày 1 → hôm qua)\n  SUM(a.chiPhiAds)    AS chi_mtd,\n  SUM(a.doanh_so_moi) AS ds_moi_mtd,\n  SUM(a.doanh_so_cu)  AS ds_cu_mtd,\n  ROUND(SAFE_DIVIDE(SUM(a.chiPhiAds), SUM(a.doanh_so_moi)), 4) AS cir_mtd\nFROM ads a\nCROSS JOIN params p\nGROUP BY 1\nHAVING SUM(a.doanh_so_moi) <> 0 OR SUM(a.chiPhiAds) <> 0\nORDER BY chi_mtd DESC, a.channel\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleBigQuery",
+      "typeVersion": 2.1,
+      "position": [
+        864,
+        -256
+      ],
+      "id": "8e087e30-ff94-411f-917f-1bdf46f85860",
+      "name": "Query Channel",
+      "credentials": {
+        "googleApi": {
+          "id": "2K0qwIU4gU5T7DJ8",
+          "name": "GCP"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * n8n Code Node - Text tóm tắt BÁO CÁO ADS THEO KÊNH (Telegram HTML)\n * Đọc thẳng từ node Query Channel. Mode: Run Once for All Items.\n * Khối ngày = HÔM QUA (D-1, giờ VN). MTD = từ đầu tháng tới hôm qua.\n */\nconst rows = $('Query Channel').all()\n    .map(i => i.json)\n    .filter(r => r && r.channel && String(r.channel).trim() !== '' && String(r.channel).toLowerCase() !== 'null');\n\n// Ngày hôm qua theo giờ VN (UTC+7)\nconst yest = new Date(Date.now() + 7 * 3600 * 1000 - 24 * 3600 * 1000);\nconst dd = String(yest.getUTCDate()).padStart(2, '0');\nconst mm = String(yest.getUTCMonth() + 1).padStart(2, '0');\nconst yyyy = yest.getUTCFullYear();\n\nconst num = (x) => Number(x) || 0;\nconst fmt = (n) => Math.round(num(n)).toLocaleString('vi-VN');\nconst pct = (p) => (p == null || isNaN(p)) ? '0.0%' : (Number(p) * 100).toFixed(1) + '%';\nconst esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\n// Đọc cột mới *_hom_qua; nếu SQL chưa đổi tên thì đọc tạm cột cũ *_hom_nay\nconst chiHq = (r) => num(r.chi_hom_qua ?? r.chi_hom_nay);\nconst dsmHq = (r) => num(r.ds_moi_hom_qua ?? r.ds_moi_hom_nay);\nconst dscHq = (r) => num(r.ds_cu_hom_qua ?? r.ds_cu_hom_nay);\nconst cirHq = (r) => r.cir_hom_qua ?? r.cir_hom_nay;\n\nconst g = rows.reduce((a, r) => ({\n    chi_hq:  a.chi_hq  + chiHq(r),\n    dsm_hq:  a.dsm_hq  + dsmHq(r),\n    dsc_hq:  a.dsc_hq  + dscHq(r),\n    chi_mtd: a.chi_mtd + num(r.chi_mtd),\n    dsm_mtd: a.dsm_mtd + num(r.ds_moi_mtd),\n    dsc_mtd: a.dsc_mtd + num(r.ds_cu_mtd)\n}), { chi_hq: 0, dsm_hq: 0, dsc_hq: 0, chi_mtd: 0, dsm_mtd: 0, dsc_mtd: 0 });\n\nconst cirHqTot  = g.dsm_hq  > 0 ? g.chi_hq  / g.dsm_hq  : 0;\nconst cirMtdTot = g.dsm_mtd > 0 ? g.chi_mtd / g.dsm_mtd : 0;\n\nlet msg = `📊 <b>BÁO CÁO ADS THEO KÊNH — Ngày ${dd}/${mm}/${yyyy}</b>\\n`;\n\nfor (const r of rows) {\n    msg += `\\n📌 <b>${esc(r.channel)}</b>\\n`;\n    msg += `• Hôm qua: Chi ${fmt(chiHq(r))} | DS mới ${fmt(dsmHq(r))} | CIR ${pct(cirHq(r))}\\n`;\n    msg += `• MTD: Chi ${fmt(r.chi_mtd)} | DS mới ${fmt(r.ds_moi_mtd)} | CIR ${pct(r.cir_mtd)}\\n`;\n}\n\nmsg += `\\n━━━━━━━━━━━━━\\n<b>TỔNG CỘNG</b>\\n`;\nmsg += `• Hôm qua: Chi ${fmt(g.chi_hq)} | DS mới ${fmt(g.dsm_hq)} | CIR ${pct(cirHqTot)}\\n`;\nmsg += `• MTD: Chi ${fmt(g.chi_mtd)} | DS mới ${fmt(g.dsm_mtd)} | CIR ${pct(cirMtdTot)}`;\n\nreturn [{ json: { message: msg } }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1088,
+        -256
+      ],
+      "id": "28cbad5f-22fa-46eb-b3c7-74ec8c7fda6d",
+      "name": "Dựng text"
+    },
+    {
+      "parameters": {
+        "chatId": "-1003381455049",
+        "text": "={{ $json.message }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML",
+          "message_thread_id": 73
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1312,
+        -256
+      ],
+      "id": "8a2f6be5-ac8c-4b1f-84aa-fac0c13bca7e",
+      "name": "Gửi text",
+      "webhookId": "bfd8d315-e7fe-489e-9912-c124242390c9",
+      "credentials": {
+        "telegramApi": {
+          "id": "0v2dDcz0VcglrUyo",
+          "name": "HiPowerBIAlertBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * n8n Code Node - Render bảng BÁO CÁO ADS THEO KÊNH\n * Output: { final, width, height }. Mode: Run Once for All Items.\n * Khối ngày = HÔM QUA (D-1, giờ VN). MTD = từ đầu tháng tới hôm qua.\n */\nconst rows = $('Query Channel').all()\n    .map(i => i.json)\n    .filter(r => r && r.channel && String(r.channel).trim() !== '' && String(r.channel).toLowerCase() !== 'null');\n\n// Ngày hôm qua theo giờ VN (UTC+7)\nconst yest = new Date(Date.now() + 7 * 3600 * 1000 - 24 * 3600 * 1000);\nconst dd = String(yest.getUTCDate()).padStart(2, '0');\nconst mm = String(yest.getUTCMonth() + 1).padStart(2, '0');\nconst yyyy = yest.getUTCFullYear();\nconst title = `BÁO CÁO ADS THEO KÊNH — Ngày ${dd}/${mm}/${yyyy}`;\n\nconst num = (x) => Number(x) || 0;\nconst fmt = (n) => (n == null || isNaN(n)) ? '0' : Math.round(n).toLocaleString('vi-VN');\nconst pct = (p) => (p == null || isNaN(p)) ? '0.00%' : (p * 100).toFixed(2) + '%';\nconst esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nfunction cirStyle(cir) {\n    const v = Number(cir || 0);\n    if (!isFinite(v) || v === 0) return '';\n    const p = v * 100;\n    if (p >= 60) return 'background:#F6C1C1;';\n    if (p >= 50) return 'background:#FFE0C2;';\n    if (p >= 40) return 'background:#FFF0C2;';\n    return 'background:#DFF0E3;';\n}\n\n// Đọc cột mới *_hom_qua; nếu SQL chưa đổi tên thì đọc tạm cột cũ *_hom_nay\nconst chiHq = (r) => num(r.chi_hom_qua ?? r.chi_hom_nay);\nconst dsmHq = (r) => num(r.ds_moi_hom_qua ?? r.ds_moi_hom_nay);\nconst dscHq = (r) => num(r.ds_cu_hom_qua ?? r.ds_cu_hom_nay);\nconst cirHq = (r) => r.cir_hom_qua ?? r.cir_hom_nay;\n\nconst g = rows.reduce((a, r) => ({\n    chi_hq:  a.chi_hq  + chiHq(r),\n    dsm_hq:  a.dsm_hq  + dsmHq(r),\n    dsc_hq:  a.dsc_hq  + dscHq(r),\n    chi_mtd: a.chi_mtd + num(r.chi_mtd),\n    dsm_mtd: a.dsm_mtd + num(r.ds_moi_mtd),\n    dsc_mtd: a.dsc_mtd + num(r.ds_cu_mtd)\n}), { chi_hq: 0, dsm_hq: 0, dsc_hq: 0, chi_mtd: 0, dsm_mtd: 0, dsc_mtd: 0 });\n\nconst cirHqTot  = g.dsm_hq  > 0 ? g.chi_hq  / g.dsm_hq  : 0;\nconst cirMtdTot = g.dsm_mtd > 0 ? g.chi_mtd / g.dsm_mtd : 0;\n\nconst css = `<style>\n  .title{font-family:Arial,sans-serif;font-size:18px;font-weight:700;text-align:center;margin:8px 0 14px;color:#2f4050;}\n  table{border-collapse:collapse;width:100%;font-family:Arial,sans-serif;font-size:13px;border:1.5px solid #000;}\n  th{border:1px solid #000;padding:8px 6px;background:#354a5e;color:#fff;font-size:11px;text-transform:uppercase;text-align:center;}\n  td{border:1px solid #000;padding:8px 6px;text-align:right;white-space:nowrap;}\n  td.ch{text-align:left;font-weight:bold;}\n  tr.total td{background:#4a637a;color:#fff;font-weight:700;}\n  tr.data:nth-child(even) td{background:#f2f2f2;}\n  .h-hq{background:#1A237E;} .h-mtd{background:#00695C;}\n</style>`;\n\nconst renderRow = (r, isTot = false) => {\n    const ch     = isTot ? 'TỔNG CỘNG' : esc(r.channel);\n    const chiHqV = isTot ? g.chi_hq  : chiHq(r);\n    const dsmHqV = isTot ? g.dsm_hq  : dsmHq(r);\n    const dscHqV = isTot ? g.dsc_hq  : dscHq(r);\n    const cirHqV = isTot ? cirHqTot  : cirHq(r);\n    const chiMtd = isTot ? g.chi_mtd : r.chi_mtd;\n    const dsmMtd = isTot ? g.dsm_mtd : r.ds_moi_mtd;\n    const dscMtd = isTot ? g.dsc_mtd : r.ds_cu_mtd;\n    const cirMtd = isTot ? cirMtdTot : r.cir_mtd;\n    return `<tr class=\"${isTot ? 'total' : 'data'}\">\n        <td class=\"ch\">${ch}</td>\n        <td>${fmt(chiHqV)}</td><td>${fmt(dsmHqV)}</td><td>${fmt(dscHqV)}</td>\n        <td style=\"text-align:center;${isTot ? '' : cirStyle(cirHqV)}\">${pct(cirHqV)}</td>\n        <td>${fmt(chiMtd)}</td><td>${fmt(dsmMtd)}</td><td>${fmt(dscMtd)}</td>\n        <td style=\"text-align:center;${isTot ? '' : cirStyle(cirMtd)}\">${pct(cirMtd)}</td>\n    </tr>`;\n};\n\nlet body = renderRow(null, true);\nrows.forEach(r => body += renderRow(r));\n\nconst html = `${css}\n<div class=\"title\">${title}</div>\n<table>\n  <thead>\n    <tr>\n      <th rowspan=\"2\">Kênh</th>\n      <th colspan=\"4\" class=\"h-hq\">Hôm qua ${dd}/${mm}</th>\n      <th colspan=\"4\" class=\"h-mtd\">Lũy kế tháng (MTD)</th>\n    </tr>\n    <tr>\n      <th class=\"h-hq\">Chi</th><th class=\"h-hq\">DS mới</th><th class=\"h-hq\">DS cũ</th><th class=\"h-hq\">CIR</th>\n      <th class=\"h-mtd\">Chi</th><th class=\"h-mtd\">DS mới</th><th class=\"h-mtd\">DS cũ</th><th class=\"h-mtd\">CIR</th>\n    </tr>\n  </thead>\n  <tbody>${body}</tbody>\n</table>`;\n\nconst final = html.replaceAll('\"', '\\\\\"').replaceAll('\\n', '\\\\n');\n\nreturn [{ json: { final, width: 1100, height: 200 + (rows.length + 1) * 42 } }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1536,
+        -256
+      ],
+      "id": "34e0b9ed-1db9-4c37-9c4d-b3eb1494d1fe",
+      "name": "Dựng báo cáo"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://tools.theone5.com/render",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"html\": \"{{ $json.final }}\",\n  \"width\": {{ $json.width }},\n  \"height\": {{ $json.height }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1760,
+        -256
+      ],
+      "id": "44d5c411-298f-4b8c-9e46-97446ef135e2",
+      "name": "HTML to Image"
+    },
+    {
+      "parameters": {
+        "operation": "sendPhoto",
+        "chatId": "-1003381455049",
+        "file": "={{ $json.url }}",
+        "additionalFields": {
+          "message_thread_id": 73
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1984,
+        -256
+      ],
+      "id": "80a9f9bc-3c51-410d-b9bc-85e55bd8f969",
+      "name": "Send a photo message",
+      "webhookId": "bfd8d315-e7fe-489e-9912-c124242390c9",
+      "credentials": {
+        "telegramApi": {
+          "id": "0v2dDcz0VcglrUyo",
+          "name": "HiPowerBIAlertBot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Query Channel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Query Channel": {
+      "main": [
+        [
+          {
+            "node": "Dựng text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dựng text": {
+      "main": [
+        [
+          {
+            "node": "Gửi text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gửi text": {
+      "main": [
+        [
+          {
+            "node": "Dựng báo cáo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dựng báo cáo": {
+      "main": [
+        [
+          {
+            "node": "HTML to Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTML to Image": {
+      "main": [
+        [
+          {
+            "node": "Send a photo message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "4bb4fe87a2ecf1272953cebaf7d11a2bbcfcfce6345f73b3b16a20103fb6927d"
+  }
+}

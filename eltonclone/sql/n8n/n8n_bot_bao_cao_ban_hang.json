@@ -1,0 +1,323 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8,
+              "triggerAtMinute": 32
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -1680,
+        448
+      ],
+      "id": "45593950-585f-46f7-a495-e760a401320d",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "jsCode": "// n8n Function node — Báo cáo TUẦN TRƯỚC\nvar TAX_RATE = 0.92;\n\nfunction fmtInt(n){var num=Number(n||0);return isFinite(num)?Math.round(num).toString():\"0\";}\nfunction fmtMoney(n){var num=Number(n||0);if(!isFinite(num))return\"0\";return Math.round(num).toString().replace(/\\B(?=(\\d{3})+(?!\\d))/g,\".\");}\nfunction fmtPct01(n01,d){if(d===undefined)d=1;var num=Number(n01);if(!isFinite(num))return(0).toFixed(d)+\"%\";return(num*100).toFixed(d)+\"%\";}\nfunction safeNum(x,def){if(def===undefined)def=0;var n=Number(x);return isFinite(n)?n:def;}\nfunction SAFE_DIV(a,b){var x=Number(a),y=Number(b);if(!isFinite(x)||!isFinite(y)||y===0)return 0;return x/y;}\nfunction trendArrow(c,p){c=safeNum(c);p=safeNum(p);if(c>p)return\"▲\";if(c<p)return\"▼\";return\"=\";}\nfunction cirBadge(c){var x=safeNum(c);if(x<=0.35)return\"🟢\";if(x<=0.50)return\"🟡\";return\"🔴\";}\nfunction showTrendMoney(l,c,p){return l+\" \"+trendArrow(c,p)+\" (\"+fmtMoney(p)+\" → \"+fmtMoney(c)+\")\";}\nfunction showTrendPct01(l,c,p,d){if(d===undefined)d=1;return l+\" \"+trendArrow(c,p)+\" (\"+fmtPct01(p,d)+\" → \"+fmtPct01(c,d)+\")\";}\n\n// ---------- Parse input ----------\nvar payload = items.map(function(i){return i.json;});\nvar rows = [];\nif (Array.isArray(payload) && payload.length===1 && payload[0] && Array.isArray(payload[0].data)) rows = payload[0].data;\nelse if (items[0] && items[0].json && Array.isArray(items[0].json.data)) rows = items[0].json.data;\nelse if (Array.isArray(payload) && payload.every(function(x){return x && typeof x===\"object\" && (\"period\" in x);})) rows = payload;\nelse throw new Error(\"Không nhận diện được input. Cần [{ data: [...] }] hoặc items[0].json.data\");\n\nif (!rows || !rows.length) return [{json:{message:\"📊 *BÁO CÁO TUẦN*\\n\\n(Không có dữ liệu)\"}}];\n\nfunction normPeriod(p){return String(p||\"\").trim().toLowerCase();}\nvar rowWeek=null;\nfor (var i=0;i<rows.length;i++){\n  var p=normPeriod(rows[i].period);\n  if (p.indexOf(\"tuần trước\")>=0 || p.indexOf(\"tuan truoc\")>=0) rowWeek=rows[i];\n}\nif (!rowWeek) rowWeek = rows[0]; // fallback: query chỉ trả 1 dòng\n\nfunction buildLastWeek(r){\n  var doanhSo=safeNum(r.tong_doanh_so),soDon=safeNum(r.so_don),aov=safeNum(r.aov);\n  var dsAds=safeNum(r.doanh_so_moi),chiPhiAds=safeNum(r.chi_phi_ads),cir=safeNum(r.cir),cir_new=safeNum(r.cir_new);\n  var doanhSoPrev=safeNum(r.tong_doanh_so_prev),cirPrev=safeNum(r.cir_prev),aovPrev=safeNum(r.aov_prev);\n  var doanhThuSauThue=doanhSo*TAX_RATE;\n  var cirSauThue=safeNum(SAFE_DIV(chiPhiAds, dsAds*TAX_RATE));  // DT ads NEW × 0.92\n\n  var msg=\"\";\n  msg+=\"🗓️*3) TOÀN CÔNG TY – TUẦN TRƯỚC (T2 → CN)*\\n\\n\";\n  msg+=\"• *Doanh thu:* \"+fmtMoney(doanhSo)+\"\\n\";\n  msg+=\"• *Doanh thu sau thuế:* \"+fmtMoney(doanhThuSauThue)+\"\\n\";\n  msg+=\"• *Số đơn:* \"+fmtInt(soDon)+\" | *AOV:* \"+fmtMoney(aov)+\"\\n\";\n  msg+=\"📣 *ADS (Tuần)*\\n\";\n  msg+=\"• *Chi ads:* \"+fmtMoney(chiPhiAds)+\"\\n\";\n  msg+=\"• *DT ads NEW:* \"+fmtMoney(dsAds)+\"\\n\";\n  msg+=\"• *CIR tuần:* \"+fmtPct01(cir_new,1)+\" → \"+cirBadge(cir_new)+\"\\n\";\n  msg+=\"• *CIR tuần sau thuế:* \"+fmtPct01(cirSauThue,1)+\" → \"+cirBadge(cirSauThue)+\"\\n\\n\";\n  msg+=\"🔁 *So với tuần trước nữa:* \"+showTrendMoney(\"*DT*\",doanhSo,doanhSoPrev)+\" / \"+showTrendPct01(\"*CIR*\",cir,cirPrev,1)+\" / \"+showTrendMoney(\"*AOV*\",aov,aovPrev);\n  return msg;\n}\n\nreturn [{json:{message: buildLastWeek(rowWeek)}}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -896,
+        448
+      ],
+      "id": "e0d92d3d-044c-4f6f-9645-366460b01d77",
+      "name": "json to Message1"
+    },
+    {
+      "parameters": {
+        "chatId": "-1003381455049",
+        "text": "={{ $json.message }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "message_thread_id": 6
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -640,
+        448
+      ],
+      "id": "aab5bd13-0d32-4b45-848e-24a41489535f",
+      "name": "Send a text message1",
+      "webhookId": "24e4a9f4-5123-41c6-a855-95da1b5d7705",
+      "credentials": {
+        "telegramApi": {
+          "id": "0v2dDcz0VcglrUyo",
+          "name": "HiPowerBIAlertBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        -656,
+        128
+      ],
+      "id": "2da7811c-41bd-4522-86b0-81a71adb142b",
+      "name": "Respond to Webhook"
+    },
+    {
+      "parameters": {
+        "path": "b844275f-c2a1-4f95-99bf-d05100224444",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -1776,
+        128
+      ],
+      "id": "0cf573db-cd62-4448-875a-2780c5c5efa6",
+      "name": "Webhook",
+      "webhookId": "b844275f-c2a1-4f95-99bf-d05100224444"
+    },
+    {
+      "parameters": {
+        "jsCode": "// n8n Function node\n// Input: [{ data: [...] }] hoặc items[0].json.data hoặc mỗi item là 1 row có \"period\"\n// Output: 2 items\n//  - { message: \"...(MTD)...\" }\n//  - { message: \"...(Hôm qua = D-1, so với hôm kia D-2)...\" }\n\nvar TAX_RATE = 0.92; // doanh thu sau thuế = doanh thu * 92%\n\n// ---------- Helpers ----------\nfunction safeNum(x, def) {\n  if (def === undefined) def = 0;\n  var n = Number(x);\n  return isFinite(n) ? n : def;\n}\n\nfunction SAFE_DIV(a, b) {\n  var x = Number(a);\n  var y = Number(b);\n  if (!isFinite(x) || !isFinite(y) || y === 0) return 0;\n  return x / y;\n}\n\nfunction fmtInt(n) {\n  return Math.round(safeNum(n, 0)).toString();\n}\n\nfunction fmtMoney(n) {\n  return Math.round(safeNum(n, 0)).toString().replace(/\\B(?=(\\d{3})+(?!\\d))/g, \".\");\n}\n\nfunction fmtPct01(n01, digits) {\n  if (digits === undefined) digits = 1;\n  return (safeNum(n01, 0) * 100).toFixed(digits) + \"%\";\n}\n\nfunction trendArrow(curr, prev) {\n  var c = safeNum(curr, 0);\n  var p = safeNum(prev, 0);\n  if (c > p) return \"▲\";\n  if (c < p) return \"▼\";\n  return \"=\";\n}\n\nfunction cirBadge(cir01) {\n  var x = safeNum(cir01, 0);\n  if (x <= 0.35) return \"🟢\";\n  if (x <= 0.50) return \"🟡\";\n  return \"🔴\";\n}\n\nfunction showTrendMoney(label, curr, prev) {\n  return label + \" \" + trendArrow(curr, prev) + \" (\" + fmtMoney(prev) + \" → \" + fmtMoney(curr) + \")\";\n}\n\nfunction showTrendPct01(label, curr01, prev01, digits) {\n  if (digits === undefined) digits = 1;\n  return label + \" \" + trendArrow(curr01, prev01) + \" (\" + fmtPct01(prev01, digits) + \" → \" + fmtPct01(curr01, digits) + \")\";\n}\n\n// Ngày theo giờ Việt Nam (UTC+7), offsetDays = -1 là hôm qua\nfunction vnDate(offsetDays) {\n  var now = new Date(Date.now() + 7 * 3600 * 1000 + offsetDays * 86400 * 1000);\n  var d = String(now.getUTCDate()).padStart(2, \"0\");\n  var m = String(now.getUTCMonth() + 1).padStart(2, \"0\");\n  return d + \"/\" + m;\n}\n\n// ---------- 1) Parse input ----------\nvar payload = items.map(function (i) { return i.json; });\nvar rows = [];\n\nif (payload.length === 1 && payload[0] && Array.isArray(payload[0].data)) {\n  rows = payload[0].data;\n} else if (payload.every(function (x) { return x && typeof x === \"object\" && (\"period\" in x); })) {\n  rows = payload;\n} else {\n  throw new Error(\"Không nhận diện được input. Cần dạng [{ data: [...] }] hoặc mỗi item có field period\");\n}\n\nif (!rows || !rows.length) {\n  return [{ json: { message: \"📊 *BÁO CÁO BÁN HÀNG*\\n\\n(Không có dữ liệu)\" } }];\n}\n\n// ---------- 2) Pick rows ----------\nfunction normPeriod(p) {\n  return String(p || \"\").trim().toLowerCase();\n}\n\nvar rowMTD = null;\nvar rowDay = null;\n\nfor (var i = 0; i < rows.length; i++) {\n  var p = normPeriod(rows[i].period);\n  if (p === \"mtd\") rowMTD = rows[i];\n  // nhận cả nhãn mới \"Hôm qua\" và nhãn cũ \"Hôm nay\"\n  if (p.indexOf(\"hôm qua\") >= 0 || p.indexOf(\"hom qua\") >= 0 ||\n      p.indexOf(\"hôm nay\") >= 0 || p.indexOf(\"hom nay\") >= 0) rowDay = rows[i];\n}\n\n// Cảnh báo nếu mới + cũ ≠ tổng (cột check_lech từ SQL)\nfunction checkWarning(r) {\n  var lech = Math.abs(safeNum(r.check_lech, 0));\n  return lech > 1000 ? \"\\n⚠️ _Lệch DS mới + cũ so với tổng: \" + fmtMoney(lech) + \"_\" : \"\";\n}\n\n// ---------- Builder: MTD ----------\nfunction buildMTD(r) {\n  var tongDoanhSo = safeNum(r.tong_doanh_so);\n  var soDon = safeNum(r.so_don);\n  var aov = safeNum(r.aov);\n\n  var dsMoi = safeNum(r.doanh_so_moi);\n  var dsCu = safeNum(r.doanh_so_cu);\n\n  var mucTieuThang = safeNum(r.muc_tieu_thang);\n  var tyLeDatKpi = safeNum(r.ty_le_dat_kpi);\n\n  var chiPhiAds = safeNum(r.chi_phi_ads);\n  var cir = safeNum(r.cir);\n  var cirNew = safeNum(r.cir_new);\n  var cirNewSauThue = SAFE_DIV(chiPhiAds, dsMoi * TAX_RATE);\n\n  var tyLeHoan = safeNum(r.ty_le_hoan_don_pct);\n\n  // cùng kỳ tháng trước (ngày 1 → cùng ngày)\n  var tongDoanhSoPrev = safeNum(r.tong_doanh_so_prev);\n  var cirPrev = safeNum(r.cir_prev);\n  var aovPrev = safeNum(r.aov_prev);\n\n  var msg = \"\";\n  msg += \"🧭 *1) TOÀN CÔNG TY – TỪ ĐẦU THÁNG ĐẾN NAY*\\n\\n\";\n  msg += \"• *Doanh thu:* \" + fmtMoney(tongDoanhSo) + \"\\n\";\n  msg += \"• *Doanh thu sau thuế:* \" + fmtMoney(tongDoanhSo * TAX_RATE) + \"\\n\";\n  msg += \"• *DS khách mới:* \" + fmtMoney(dsMoi) + \" | *DS khách cũ:* \" + fmtMoney(dsCu) + \"\\n\";\n  msg += \"• *Số đơn:* \" + fmtInt(soDon) + \" | *AOV:* \" + fmtMoney(aov) + \"\\n\";\n  msg += mucTieuThang > 0\n    ? \"• *Mục tiêu tháng:* \" + fmtMoney(mucTieuThang) + \" → *Đạt:* \" + fmtPct01(tyLeDatKpi, 1) + \"\\n\\n\"\n    : \"• *Mục tiêu tháng:* _chưa có KPI_\\n\\n\";\n\n  msg += \"📣 *ADS (MTD)*\\n\";\n  msg += \"• *Chi ads:* \" + fmtMoney(chiPhiAds) + \"\\n\";\n  msg += \"• *DT ads NEW:* \" + fmtMoney(dsMoi) + \"\\n\";\n  msg += \"• *CIR (trên DS mới):* \" + fmtPct01(cirNew, 1) + \" → \" + cirBadge(cirNew) + \"\\n\";\n  msg += \"• *CIR sau thuế:* \" + fmtPct01(cirNewSauThue, 1) + \" → \" + cirBadge(cirNewSauThue) + \"\\n\";\n  msg += \"• *CIR (trên DS tổng):* \" + fmtPct01(cir, 1) + \"\\n\\n\";\n\n  msg += \"🔁 *Chất lượng doanh thu*\\n\";\n  msg += \"• *Tỷ lệ hoàn:* \" + fmtPct01(tyLeHoan, 1) + \"\\n\";\n  msg += \"• *So với cùng kỳ tháng trước:* \"\n      + showTrendMoney(\"*DT*\", tongDoanhSo, tongDoanhSoPrev)\n      + \" / \" + showTrendPct01(\"*CIR*\", cir, cirPrev, 1)\n      + \" / \" + showTrendMoney(\"*AOV*\", aov, aovPrev);\n\n  msg += checkWarning(r);\n  return msg;\n}\n\n// ---------- Builder: Hôm qua (D-1) ----------\nfunction buildYesterday(r) {\n  var doanhSo = safeNum(r.tong_doanh_so);\n  var soDon = safeNum(r.so_don);\n  var aov = safeNum(r.aov);\n\n  var dsMoi = safeNum(r.doanh_so_moi);\n  var dsCu = safeNum(r.doanh_so_cu);\n\n  var chiPhiAds = safeNum(r.chi_phi_ads);\n  var cir = safeNum(r.cir);\n  var cirNew = safeNum(r.cir_new);\n  var cirNewSauThue = SAFE_DIV(chiPhiAds, dsMoi * TAX_RATE);\n\n  // kỳ so sánh = hôm kia (D-2)\n  var doanhSoPrev = safeNum(r.tong_doanh_so_prev);\n  var cirPrev = safeNum(r.cir_prev);\n  var aovPrev = safeNum(r.aov_prev);\n\n  var msg = \"\";\n  msg += \"📅 *2) TOÀN CÔNG TY – NGÀY HÔM QUA (\" + vnDate(-1) + \")*\\n\\n\";\n  msg += \"• *Doanh thu:* \" + fmtMoney(doanhSo) + \"\\n\";\n  msg += \"• *Doanh thu sau thuế:* \" + fmtMoney(doanhSo * TAX_RATE) + \"\\n\";\n  msg += \"• *DS khách mới:* \" + fmtMoney(dsMoi) + \" | *DS khách cũ:* \" + fmtMoney(dsCu) + \"\\n\";\n  msg += \"• *Số đơn:* \" + fmtInt(soDon) + \" | *AOV:* \" + fmtMoney(aov) + \"\\n\\n\";\n\n  msg += \"📣 *ADS (Ngày)*\\n\";\n  msg += \"• *Chi ads:* \" + fmtMoney(chiPhiAds) + \"\\n\";\n  msg += \"• *DT ads NEW:* \" + fmtMoney(dsMoi) + \"\\n\";\n  msg += \"• *CIR ngày (trên DS mới):* \" + fmtPct01(cirNew, 1) + \" → \" + cirBadge(cirNew) + \"\\n\";\n  msg += \"• *CIR ngày sau thuế:* \" + fmtPct01(cirNewSauThue, 1) + \" → \" + cirBadge(cirNewSauThue) + \"\\n\";\n  msg += \"• *CIR ngày (trên DS tổng):* \" + fmtPct01(cir, 1) + \"\\n\\n\";\n\n  msg += \"🔁 *So với hôm kia (\" + vnDate(-2) + \"):* \"\n      + showTrendMoney(\"*DT*\", doanhSo, doanhSoPrev)\n      + \" / \" + showTrendPct01(\"*CIR*\", cir, cirPrev, 1)\n      + \" / \" + showTrendMoney(\"*AOV*\", aov, aovPrev);\n\n  msg += checkWarning(r);\n  return msg;\n}\n\n// ---------- 3) Create outputs ----------\nvar outputs = [];\nif (rowMTD) outputs.push({ json: { message: buildMTD(rowMTD) } });\nif (rowDay) outputs.push({ json: { message: buildYesterday(rowDay) } });\n\nif (!outputs.length) {\n  outputs.push({ json: { message: \"📊 *BÁO CÁO BÁN HÀNG*\\n\\n(Không tìm thấy period = MTD / Hôm qua)\" } });\n}\n\nreturn outputs;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1120,
+        128
+      ],
+      "id": "393ebc98-bbf7-4f22-8a99-81a87f7106d0",
+      "name": "json to Message"
+    },
+    {
+      "parameters": {
+        "chatId": "-1003381455049",
+        "text": "={{ $json.message }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "message_thread_id": 6
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -896,
+        128
+      ],
+      "id": "d7284c11-389c-4307-8936-0b89568bca8c",
+      "name": "Send a text message",
+      "webhookId": "24e4a9f4-5123-41c6-a855-95da1b5d7705",
+      "credentials": {
+        "telegramApi": {
+          "id": "0v2dDcz0VcglrUyo",
+          "name": "HiPowerBIAlertBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [
+        -1312,
+        128
+      ],
+      "id": "f679d96b-07a4-4d68-bd1c-1063ce0ea676",
+      "name": "Gom thành data"
+    },
+    {
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [
+        -1152,
+        448
+      ],
+      "id": "3f0b5278-6187-4585-ae20-92090d0edb41",
+      "name": "Gom thành data1"
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "projectId": {
+          "__rl": true,
+          "value": "crypto-arcade-453509-i8",
+          "mode": "id"
+        },
+        "sqlQuery": "-- Bot Telegram \"Báo cáo bán hàng\" (n8n, node \"query\"): 2 dòng MTD và \"Hôm qua\".\n-- Sửa so với bản cũ:\n--   * Ngày theo giờ VN (CURRENT_DATE('Asia/Ho_Chi_Minh')); bản cũ dùng CURRENT_DATE() = giờ UTC, lúc 08:30 VN vẫn còn là ngày hôm trước.\n--   * \"Hôm qua\" = đúng 1 ngày D-1, so với hôm kia D-2. Bản cũ lấy 2 ngày (D-1 → D0) và so với D-3 → D-2.\n--   * MTD = ngày 1 → hôm qua, so với cùng kỳ tháng trước. Bản cũ cộng thêm phí sàn vào chi phí tháng trước, nên CIR so sánh bị lệch.\n-- Công thức doanh thu và chi phí giữ như cũ, khớp với Power BI (chi phí = chi_phi_agency; doanh thu = sàn + ladi).\nWITH\np AS (SELECT DATE_SUB(CURRENT_DATE('Asia/Ho_Chi_Minh'), INTERVAL 1 DAY) AS d1),\n\nky AS (\n  SELECT 'MTD' AS period, DATE_TRUNC(d1, MONTH) AS s, d1 AS e,\n         DATE_TRUNC(DATE_SUB(d1, INTERVAL 1 MONTH), MONTH) AS ps, DATE_SUB(d1, INTERVAL 1 MONTH) AS pe\n  FROM p\n  UNION ALL\n  SELECT 'Hôm qua', d1, d1, DATE_SUB(d1, INTERVAL 1 DAY), DATE_SUB(d1, INTERVAL 1 DAY) FROM p\n),\n\nads AS (\n  SELECT\n    date_start AS d,\n    SUM(CASE WHEN company = 'Max Eagle'\n               THEN COALESCE(doanh_so_san, 0) + COALESCE(doanh_so_moi, 0) + COALESCE(doanh_so_cu, 0)\n             ELSE COALESCE(doanh_so_san, 0) + COALESCE(doanhThuLadi, 0) END) AS tong,\n    SUM(CASE WHEN company = 'Max Eagle'\n               THEN COALESCE(doanh_so_san, 0) + COALESCE(doanh_so_moi, 0)\n             ELSE COALESCE(doanh_so_san, 0) + COALESCE(doanhThuLadi, 0) END) AS moi,\n    SUM(COALESCE(doanh_so_cu, 0)) AS cu,\n    SUM(COALESCE(chi_phi_agency, 0)) AS cp\n  FROM `crypto-arcade-453509-i8.dtm.t3_ads_total_with_tkqc`, p\n  WHERE date_start BETWEEN DATE_TRUNC(DATE_SUB(d1, INTERVAL 1 MONTH), MONTH) AND d1\n  GROUP BY 1\n),\n\ndon AS (\n  SELECT\n    DATE(ngay_tao_don) AS d,\n    COUNT(DISTINCT IF(status <> 'Đã hủy', ma_don_hang, NULL)) AS so_don,\n    COUNT(DISTINCT IF(status = 'Đã hoàn', ma_don_hang, NULL)) AS so_don_hoan\n  FROM `crypto-arcade-453509-i8.dtm.t3_revenue_all_channel`, p\n  WHERE DATE(ngay_tao_don) BETWEEN DATE_TRUNC(DATE_SUB(d1, INTERVAL 1 MONTH), MONTH) AND d1\n  GROUP BY 1\n),\n\nkpi AS (\n  SELECT SUM(t) AS target_tong FROM (\n    SELECT SUM(kpi_doanh_so_tong) AS t FROM `crypto-arcade-453509-i8.dtm.t1_me_kpi_manager`, p\n    WHERE DATE(year, month, 1) = DATE_TRUNC(d1, MONTH)\n    UNION ALL\n    SELECT SUM(kpi_ds_tong) FROM `crypto-arcade-453509-i8.dtm.t1_kpi_ads_total`, p\n    WHERE company = 'One5' AND DATE(year, month, 1) = DATE_TRUNC(d1, MONTH)\n  )\n),\n\nagg AS (\n  SELECT\n    k.period,\n    SUM(IF(a.d BETWEEN k.s AND k.e, a.tong, 0))   AS tong_doanh_so,\n    SUM(IF(a.d BETWEEN k.s AND k.e, a.moi, 0))    AS doanh_so_moi,\n    SUM(IF(a.d BETWEEN k.s AND k.e, a.cu, 0))     AS doanh_so_cu,\n    SUM(IF(a.d BETWEEN k.s AND k.e, a.cp, 0))     AS chi_phi_ads,\n    SUM(IF(a.d BETWEEN k.ps AND k.pe, a.tong, 0)) AS tong_doanh_so_prev,\n    SUM(IF(a.d BETWEEN k.ps AND k.pe, a.cp, 0))   AS chi_phi_ads_prev\n  FROM ky k CROSS JOIN ads a\n  GROUP BY 1\n),\n\nagg_don AS (\n  SELECT\n    k.period,\n    SUM(IF(o.d BETWEEN k.s AND k.e, o.so_don, 0))      AS so_don,\n    SUM(IF(o.d BETWEEN k.s AND k.e, o.so_don_hoan, 0)) AS so_don_hoan,\n    SUM(IF(o.d BETWEEN k.ps AND k.pe, o.so_don, 0))    AS so_don_prev\n  FROM ky k CROSS JOIN don o\n  GROUP BY 1\n)\n\nSELECT\n  a.period,\n  a.tong_doanh_so,\n  o.so_don,\n  SAFE_DIVIDE(a.tong_doanh_so, o.so_don)                     AS aov,\n  a.tong_doanh_so_prev,\n  o.so_don_prev,\n  SAFE_DIVIDE(a.tong_doanh_so_prev, o.so_don_prev)           AS aov_prev,\n  SAFE_DIVIDE(a.tong_doanh_so, a.tong_doanh_so_prev) - 1     AS growth_vs_prev,\n  a.chi_phi_ads,\n  SAFE_DIVIDE(a.chi_phi_ads, a.tong_doanh_so)                AS cir,\n  SAFE_DIVIDE(a.chi_phi_ads, a.doanh_so_moi)                 AS cir_new,\n  SAFE_DIVIDE(a.chi_phi_ads_prev, a.tong_doanh_so_prev)      AS cir_prev,\n  a.doanh_so_moi,\n  a.doanh_so_cu,\n  IF(a.period = 'MTD', kpi.target_tong, 0)                   AS muc_tieu_thang,\n  IF(a.period = 'MTD', SAFE_DIVIDE(a.tong_doanh_so, kpi.target_tong), NULL) AS ty_le_dat_kpi,\n  IF(a.period = 'MTD', o.so_don_hoan, 0)                     AS tong_don_hoan_mtd,\n  IF(a.period = 'MTD', SAFE_DIVIDE(o.so_don_hoan, o.so_don), NULL) AS ty_le_hoan_don_pct\nFROM agg a\nJOIN agg_don o USING (period)\nCROSS JOIN kpi\nORDER BY IF(a.period = 'MTD', 1, 2)\n",
+        "options": {
+          "returnAsNumbers": true
+        }
+      },
+      "type": "n8n-nodes-base.googleBigQuery",
+      "typeVersion": 2.1,
+      "position": [
+        -1504,
+        128
+      ],
+      "id": "6ef0265a-bd9a-421e-80e6-2eef5680d76f",
+      "name": "query",
+      "credentials": {
+        "googleApi": {
+          "id": "2K0qwIU4gU5T7DJ8",
+          "name": "GCP"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "projectId": {
+          "__rl": true,
+          "value": "crypto-arcade-453509-i8",
+          "mode": "id"
+        },
+        "sqlQuery": "WITH \n-- ===== TUẦN TRƯỚC (trọn Mon → Sun tuần liền trước) =====\ndoanh_thu_last_week AS (\n  SELECT brand, \n         COUNT(DISTINCT ma_don_hang) AS so_don_hang,\n         SUM(doanh_thu_ke_toan) AS doanh_thu_thuc_te \n  FROM `dtm.t3_revenue_all_channel` \n  WHERE DATE(ngay_tao_don) BETWEEN DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 7 DAY)\n                               AND DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 1 DAY)\n  GROUP BY brand\n),\nads_last_week AS (\n  SELECT TRIM(brand) AS brand,\n         CASE WHEN company = \"One5\" THEN SUM(doanh_so_san + doanhThuLadi)\n              WHEN company = \"Max Eagle\" THEN SUM(doanh_so_san + doanh_so_moi + doanh_so_cu)\n         END AS doanh_so_tong,\n         CASE WHEN company = \"One5\" THEN SUM(doanh_so_san + doanhThuLadi)\n              WHEN company = \"Max Eagle\" THEN SUM(doanh_so_san + doanh_so_moi)\n         END AS doanh_so_moi,\n         SUM(doanh_so_cu) AS doanh_so_cu,\n         SUM(chi_phi_agency) AS chi_phi_ads\n  FROM `crypto-arcade-453509-i8.dtm.t3_ads_total_with_tkqc`\n  WHERE DATE(date_start) BETWEEN DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 7 DAY)\n                             AND DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 1 DAY)\n  GROUP BY brand, company\n),\nads_last_week_total AS (\n  SELECT brand,\n         SUM(doanh_so_tong) AS doanh_so_tong,\n         SUM(doanh_so_moi) AS doanh_so_moi,\n         SUM(doanh_so_cu) AS doanh_so_cu,\n         SUM(chi_phi_ads) AS chi_phi_ads\n  FROM ads_last_week GROUP BY brand\n),\n\n-- ===== TUẦN TRƯỚC NỮA (2 tuần trước, trọn Mon → Sun) — để so sánh =====\ndoanh_thu_week_before AS (\n  SELECT brand, \n         COUNT(DISTINCT ma_don_hang) AS so_don_hang,\n         SUM(doanh_thu_ke_toan) AS doanh_thu_thuc_te \n  FROM `dtm.t3_revenue_all_channel` \n  WHERE DATE(ngay_tao_don) BETWEEN DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 14 DAY)\n                               AND DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 8 DAY)\n  GROUP BY brand\n),\nads_week_before AS (\n  SELECT TRIM(brand) AS brand,\n         CASE WHEN company = \"One5\" THEN SUM(doanh_so_san + doanhThuLadi)\n              WHEN company = \"Max Eagle\" THEN SUM(doanh_so_san + doanh_so_moi + doanh_so_cu)\n         END AS doanh_so_tong,\n         CASE WHEN company = \"One5\" THEN SUM(doanh_so_san + doanhThuLadi)\n              WHEN company = \"Max Eagle\" THEN SUM(doanh_so_san + doanh_so_moi)\n         END AS doanh_so_moi,\n         SUM(doanh_so_cu) AS doanh_so_cu,\n         SUM(chi_phi_agency) AS chi_phi_ads\n  FROM `crypto-arcade-453509-i8.dtm.t3_ads_total_with_tkqc`\n  WHERE DATE(date_start) BETWEEN DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 14 DAY)\n                             AND DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 8 DAY)\n  GROUP BY brand, company\n),\nads_week_before_total AS (\n  SELECT brand,\n         SUM(doanh_so_tong) AS doanh_so_tong,\n         SUM(doanh_so_moi) AS doanh_so_moi,\n         SUM(doanh_so_cu) AS doanh_so_cu,\n         SUM(chi_phi_ads) AS chi_phi_ads\n  FROM ads_week_before GROUP BY brand\n),\n\n-- Số đơn (loại đơn hủy)\nso_don_hang AS (\n  SELECT 'Tuần trước' AS period,\n         COUNT(DISTINCT ma_don_hang) AS so_don_hang,\n         SUM(doanh_thu_ke_toan) AS doanh_thu_thuc_te \n  FROM `dtm.t3_revenue_all_channel` \n  WHERE DATE(ngay_tao_don) BETWEEN DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 7 DAY)\n                               AND DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 1 DAY)\n    AND status <> \"Đã hủy\"\n),\nso_don_hang_prev AS (\n  SELECT 'Tuần trước' AS period,\n         COUNT(DISTINCT ma_don_hang) AS so_don_hang,\n         SUM(doanh_thu_ke_toan) AS doanh_thu_thuc_te \n  FROM `dtm.t3_revenue_all_channel` \n  WHERE DATE(ngay_tao_don) BETWEEN DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 14 DAY)\n                               AND DATE_SUB(DATE_TRUNC(CURRENT_DATE('Asia/Ho_Chi_Minh'), WEEK(MONDAY)), INTERVAL 8 DAY)\n    AND status <> \"Đã hủy\"\n),\n\nfinal AS (\n  SELECT \n    'Tuần trước' AS period,\n    COALESCE(lw.brand, wb.brand, dl.brand) AS brand,\n    COALESCE(lw.doanh_so_tong, 0) AS tong_doanh_so,\n    COALESCE(dl.so_don_hang, 0) AS so_don,\n    COALESCE(wb.doanh_so_tong, 0) AS tong_doanh_so_prev,\n    COALESCE(dw.so_don_hang, 0) AS so_don_prev,\n    COALESCE(lw.chi_phi_ads, 0) AS chi_phi_ads,\n    COALESCE(wb.chi_phi_ads, 0) AS chi_phi_ads_prev,\n    COALESCE(wb.doanh_so_tong, 0) AS doanh_so_tong_prev,\n    COALESCE(lw.doanh_so_moi, 0) AS doanh_so_moi,\n    COALESCE(lw.doanh_so_cu, 0) AS doanh_so_cu\n  FROM ads_last_week_total lw\n  FULL OUTER JOIN ads_week_before_total wb ON lw.brand = wb.brand\n  FULL OUTER JOIN doanh_thu_last_week dl ON COALESCE(lw.brand, wb.brand) = dl.brand\n  FULL OUTER JOIN doanh_thu_week_before dw ON COALESCE(lw.brand, wb.brand) = dw.brand\n)\n\nSELECT \n  fn.period,\n  SUM(tong_doanh_so) AS tong_doanh_so,\n  MAX(sdh.so_don_hang) AS so_don,\n  SAFE_DIVIDE(COALESCE(SUM(tong_doanh_so), 0), GREATEST(SUM(so_don), 1)) AS aov,\n  SUM(tong_doanh_so_prev) AS tong_doanh_so_prev,\n  MAX(prev.so_don_hang) AS so_don_prev,\n  SAFE_DIVIDE(COALESCE(SUM(tong_doanh_so_prev), 0), GREATEST(SUM(so_don_prev), 1)) AS aov_prev,\n  SAFE_DIVIDE(SUM(tong_doanh_so), GREATEST(SUM(tong_doanh_so_prev), 1)) - 1 AS growth_vs_prev,\n  SUM(chi_phi_ads) AS chi_phi_ads,\n  SAFE_DIVIDE(SUM(chi_phi_ads), SUM(tong_doanh_so)) AS cir,\n  SAFE_DIVIDE(SUM(chi_phi_ads), SUM(doanh_so_moi)) AS cir_new,\n  SAFE_DIVIDE(SUM(chi_phi_ads_prev), SUM(doanh_so_tong_prev)) AS cir_prev,\n  SUM(doanh_so_moi) AS doanh_so_moi,\n  SUM(doanh_so_cu) AS doanh_so_cu\nFROM final fn\nLEFT JOIN so_don_hang sdh ON fn.period = sdh.period\nLEFT JOIN so_don_hang_prev prev ON fn.period = prev.period\nGROUP BY period",
+        "options": {
+          "returnAsNumbers": true
+        }
+      },
+      "type": "n8n-nodes-base.googleBigQuery",
+      "typeVersion": 2.1,
+      "position": [
+        -1440,
+        448
+      ],
+      "id": "13f2350c-4287-4f88-8e82-2e2a07250f08",
+      "name": "query2",
+      "credentials": {
+        "googleApi": {
+          "id": "2K0qwIU4gU5T7DJ8",
+          "name": "GCP"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "query2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "json to Message1": {
+      "main": [
+        [
+          {
+            "node": "Send a text message1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "query",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "json to Message": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send a text message": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gom thành data": {
+      "main": [
+        [
+          {
+            "node": "json to Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gom thành data1": {
+      "main": [
+        [
+          {
+            "node": "json to Message1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "query": {
+      "main": [
+        [
+          {
+            "node": "Gom thành data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "query2": {
+      "main": [
+        [
+          {
+            "node": "Gom thành data1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "4bb4fe87a2ecf1272953cebaf7d11a2bbcfcfce6345f73b3b16a20103fb6927d"
+  }
+}

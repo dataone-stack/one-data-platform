@@ -1,0 +1,6896 @@
+{
+ "BigQuery": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=1",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nBigQuery"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "JSON Credentials *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "JSON Credentials *"
+   },
+   {
+    "label": "Project ID",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Project ID"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nBigQuery\nName\nDescription\nConfiguration\nJSON Credentials *\nProject ID\nDefault settings\nTest connection\nCancel\nCreate data source"
+ },
+ "Google Play Store": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=87",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Play Store"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "JSON Credentials",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "JSON Credentials"
+   },
+   {
+    "label": "Authorized bucket ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Authorized bucket ID"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nGoogle Play Store\nName\nDescription\nConfiguration\nNote\nIf the connection test fails, this is likely due to the synchronization delay from the Google Play Console. Wait 24 hours, then test the connection again.\nJSON Credentials\nAuthorized bucket ID\nTest connection\nCancel\nCreate data source"
+ },
+ "MongoDB": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=4",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMongoDB"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on"
+     }
+    ],
+    "extra": "",
+    "text": "SRV record"
+   },
+   {
+    "label": "Hosts and ports (comma-separated) *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "host1:port1,host2:port2",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Hosts and ports (comma-separated) *"
+   },
+   {
+    "label": "",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on"
+     }
+    ],
+    "extra": "",
+    "text": "Direct connection"
+   },
+   {
+    "label": "Port",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "Leave blank for a replica set or several MongoDB instances.",
+    "text": "Port\nLeave blank for a replica set or several MongoDB instances."
+   },
+   {
+    "label": "Username *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Username *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Authentication database *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Authentication database *"
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Read preference",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Read preference"
+   },
+   {
+    "label": "Replica set name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Replica set name"
+   },
+   {
+    "label": "Extra config (JSON format)",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": "{}"
+     }
+    ],
+    "extra": "",
+    "text": "Extra config (JSON format)"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMongoDB\nName\nDescription\nConfiguration\nSRV record\nHosts and ports (comma-separated) *\nDirect connection\nPort\nLeave blank for a replica set or several MongoDB instances.\nUsername *\nPassword *\nAuthentication database *\nAdvanced settings\nPrivate IP\nRead preference\nReplica set name\nExtra config (JSON format)\nCancel\nCreate data source"
+ },
+ "Microsoft SQL Server": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=16",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMicrosoft SQL Server"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host *"
+   },
+   {
+    "label": "Port *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "1433",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port *"
+   },
+   {
+    "label": "User *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "user name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Database *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "database name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Database *"
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Ensure UTC",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Ensure UTC"
+   },
+   {
+    "label": "Secret key",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "secret key",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMicrosoft SQL Server\nName\nDescription\nConfiguration\nHost *\nPort *\nUser *\nPassword *\nDatabase *\nAdvanced settings\nPrivate IP\nEnsure UTC\nSecret key\nTest connection\nCancel\nCreate data source"
+ },
+ "MySQL": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=3",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMySQL"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host *"
+   },
+   {
+    "label": "Port *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "3306",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port *"
+   },
+   {
+    "label": "User *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "user name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Database *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "database name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Database *"
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Ensure UTC",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Ensure UTC"
+   },
+   {
+    "label": "Secret key",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "secret key",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMySQL\nName\nDescription\nConfiguration\nHost *\nPort *\nUser *\nPassword *\nDatabase *\nAdvanced settings\nPrivate IP\nEnsure UTC\nSecret key\nTest connection\nCancel\nCreate data source"
+ },
+ "Oracle Database": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=34",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nOracle Database"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host *"
+   },
+   {
+    "label": "Port *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "1521",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port *"
+   },
+   {
+    "label": "User *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "user name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Service name"
+   },
+   {
+    "label": "",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "ORCLCDB",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": ""
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Ensure UTC",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Ensure UTC"
+   },
+   {
+    "label": "Secret key",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "secret key",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nOracle Database\nName\nDescription\nConfiguration\nHost *\nPort *\nUser *\nPassword *\nService name\nAdvanced settings\nPrivate IP\nEnsure UTC\nSecret key\nTest connection\nCancel\nCreate data source"
+ },
+ "PostgreSQL": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=2",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPostgreSQL"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Host *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Host *"
+   },
+   {
+    "label": "Port *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "5432",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Port *"
+   },
+   {
+    "label": "User *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "user name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "password",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Database *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "database name",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Database *"
+   },
+   {
+    "label": "Private IP",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "127.0.0.1",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private IP"
+   },
+   {
+    "label": "Ensure UTC",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Ensure UTC"
+   },
+   {
+    "label": "Secret key",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "secret key",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nPostgreSQL\nName\nDescription\nConfiguration\nHost *\nPort *\nUser *\nPassword *\nDatabase *\nAdvanced settings\nPrivate IP\nEnsure UTC\nSecret key\nTest connection\nCancel\nCreate data source"
+ },
+ "Adjust": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=79",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nAdjust"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Token",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Token"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nAdjust\nName\nDescription\nConfiguration\nAPI Token\nCancel\nCreate data source"
+ },
+ "Amazon": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=81",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nAmazon"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   },
+   {
+    "label": "Seller Central marketplace",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Seller Central marketplace\nUS"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nAmazon\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Amazon after you create it.\n\nApp type\nElton app\nAccount name\nSeller Central marketplace\nUS\nCancel\nCreate data source"
+ },
+ "Amazon Ads": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=82",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nAmazon Ads"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Region",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Region\nNorth America (NA)"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nAmazon Ads\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Amazon Ads after you create it.\n\nRegion\nNorth America (NA)\nCancel\nCreate data source"
+ },
+ "Anchanto": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=88",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nAnchanto"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Secret"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nAnchanto\nName\nDescription\nConfiguration\nAPI Secret\nCancel\nCreate data source"
+ },
+ "Apple App Store": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=53",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nApple App Store"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Key Type *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key Type *"
+   },
+   {
+    "label": "API Key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key *"
+   },
+   {
+    "label": "Private Key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Private Key *"
+   },
+   {
+    "label": "App *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App *\nSelect an app"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nApple App Store\nName\nDescription\nConfiguration\nFollow\ninstruction\nto create API Key.\nAPI Key Type *\nAPI Key *\nPrivate Key *\nApp *\nSelect an app\nCancel\nCreate data source"
+ },
+ "Baspro": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=75",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nBaspro"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API client code",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API client code"
+   },
+   {
+    "label": "API client secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API client secret"
+   },
+   {
+    "label": "Request client code",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Request client code"
+   },
+   {
+    "label": "Warehouse code",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Warehouse code"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nBaspro\nName\nDescription\nConfiguration\nAPI client code\nAPI client secret\nRequest client code\nWarehouse code\nCancel\nCreate data source"
+ },
+ "CareSoft": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=26",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nCareSoft"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Domain *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Domain *"
+   },
+   {
+    "label": "API Token *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Token *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nCareSoft\nName\nDescription\nConfiguration\nDomain *\nAPI Token *\nCancel\nCreate data source"
+ },
+ "Cin7 Core": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=70",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nCin7 Core"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account ID"
+   },
+   {
+    "label": "Application key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Application key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nCin7 Core\nName\nDescription\nConfiguration\nAccount ID\nApplication key\nCancel\nCreate data source"
+ },
+ "Cloud Team": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=25",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nCloud Team"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Base Url *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "https://abc.cloudteam.vn",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Base Url *"
+   },
+   {
+    "label": "Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nCloud Team\nName\nDescription\nConfiguration\nAPI Base Url *\nSecret *\nCancel\nCreate data source"
+ },
+ "Criteo": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=21",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nCriteo"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Client ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client ID *"
+   },
+   {
+    "label": "Client Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client Secret *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nCriteo\nName\nDescription\nConfiguration\nClient ID *\nClient Secret *\nCancel\nCreate data source"
+ },
+ "CukCuk": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=50",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nCukCuk"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App ID *"
+   },
+   {
+    "label": "Domain *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Domain *"
+   },
+   {
+    "label": "Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nCukCuk\nName\nDescription\nConfiguration\nApp ID *\nDomain *\nSecret *\nCancel\nCreate data source"
+ },
+ "Email": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=6",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nEmail"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Email server",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "imap.gmail.com",
+      "val": "imap.gmail.com"
+     }
+    ],
+    "extra": "",
+    "text": "Email server"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Email"
+   },
+   {
+    "label": "Password",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nEmail\nName\nDescription\nConfiguration\nEmail server\nEmail\nPassword\nCancel\nCreate data source"
+ },
+ "Facebook Ads": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=13",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nFacebook Ads"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nFacebook Ads\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Facebook after you create it.\n\nCancel\nCreate data source"
+ },
+ "Facebook Page Insights": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=32",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nFacebook Page Insights"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nFacebook Page Insights\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Facebook after you create it.\n\nCancel\nCreate data source"
+ },
+ "Flash Fulfillment": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=100",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nFlash Fulfillment"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Base URL",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "https://open.flashfulfillment.vn",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Base URL"
+   },
+   {
+    "label": "Merchant ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Merchant ID"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nFlash Fulfillment\nName\nDescription\nConfiguration\nBase URL\nMerchant ID\nAPI Key\nCancel\nCreate data source"
+ },
+ "FPT VMSmart": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=89",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nFPT VMSmart"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nFPT VMSmart\nName\nDescription\nConfiguration\nAPI Key\nCancel\nCreate data source"
+ },
+ "GetFly CRM": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=28",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGetFly CRM"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Company name",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Company name"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   },
+   {
+    "label": "Getfly version",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Getfly version\nv6"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nGetFly CRM\nName\nDescription\nConfiguration\nCompany name\nAPI Key\nGetfly version\nv6\nCancel\nCreate data source"
+ },
+ "Giao Hang Nhanh": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=62",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGiao Hang Nhanh"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Token API *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Token API *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nGiao Hang Nhanh\nName\nDescription\nConfiguration\nToken API *\nCancel\nCreate data source"
+ },
+ "Giao Hang Tiet Kiem": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=64",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGiao Hang Tiet Kiem"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Token API *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Token API *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nGiao Hang Tiet Kiem\nName\nDescription\nConfiguration\nToken API *\nCancel\nCreate data source"
+ },
+ "Google Ad Manager": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=14",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Ad Manager"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Get all ad account levels",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Get all ad account levels"
+   },
+   {
+    "label": "Get active accounts only",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Get active accounts only"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nGoogle Ad Manager\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Google after you create it.\n\nOnly ad accounts at levels 0 and 1 are fetched by default. Enable 'Get all ad account levels' to retrieve accounts from all hierarchy levels.\nGet all ad account levels\nGet active accounts only\nCancel\nCreate data source"
+ },
+ "Google Analytics v4": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=15",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Analytics v4"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nGoogle Analytics v4\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Google after you create it.\n\nCancel\nCreate data source"
+ },
+ "Google Business Profile": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=83",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Business Profile"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App ID"
+   },
+   {
+    "label": "App secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App secret"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nGoogle Business Profile\nName\nDescription\nConfiguration\nApp ID\nApp secret\nCancel\nCreate data source"
+ },
+ "Google Search Console": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=56",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Search Console"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nGoogle Search Console\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Google after you create it.\n\nCancel\nCreate data source"
+ },
+ "Haravan": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=23",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nHaravan"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nHaravan\nName\nDescription\nConfiguration\nCancel\nCreate data source"
+ },
+ "HighLevel": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=95",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nHighLevel"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Location IDs",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Location IDs"
+   },
+   {
+    "label": "API Token",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Token"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nHighLevel\nName\nDescription\nConfiguration\nLocation IDs\nAPI Token\nCancel\nCreate data source"
+ },
+ "HTsoft": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=52",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nHTsoft"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Client Tag *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client Tag *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nHTsoft\nName\nDescription\nConfiguration\nClient Tag *\nCancel\nCreate data source"
+ },
+ "Huboo": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=74",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nHuboo"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Token",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Token"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nHuboo\nName\nDescription\nConfiguration\nAPI Token\nCancel\nCreate data source"
+ },
+ "Insiders Analytics": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=65",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nInsiders Analytics"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Partner name",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Partner name"
+   },
+   {
+    "label": "Partner ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Partner ID"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nInsiders Analytics\nName\nDescription\nConfiguration\nPartner name\nPartner ID\nAPI Key\nCancel\nCreate data source"
+ },
+ "Insiders Web Push": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=31",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nInsiders Web Push"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Partner ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Partner ID"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nInsiders Web Push\nName\nDescription\nConfiguration\nPartner ID\nAPI Key\nCancel\nCreate data source"
+ },
+ "Instagram Insights": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=43",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nInstagram Insights"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nInstagram Insights\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Instagram after you create it.\n\nCancel\nCreate data source"
+ },
+ "iStore iSend": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=96",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\niStore iSend"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Base URL",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Base URL"
+   },
+   {
+    "label": "Account number",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account number"
+   },
+   {
+    "label": "Password",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\niStore iSend\nName\nDescription\nConfiguration\nBase URL\nAccount number\nPassword\nCancel\nCreate data source"
+ },
+ "JST ERP": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=85",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nJST ERP"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nJST ERP\nName\nDescription\nConfiguration\nCancel\nCreate data source"
+ },
+ "KiotViet Retail": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=24",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nKiotViet Retail"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Client ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client ID *"
+   },
+   {
+    "label": "Client Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client Secret *"
+   },
+   {
+    "label": "Shop name *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Shop name *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nKiotViet Retail\nName\nDescription\nConfiguration\nLàm theo\nhướng dẫn từ KiotViet\nđể lấy Client ID và Client Secret\nClient ID *\nClient Secret *\nShop name *\nCancel\nCreate data source"
+ },
+ "KiotViet F&B": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=59",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nKiotViet F&B"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Client ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client ID *"
+   },
+   {
+    "label": "Client Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client Secret *"
+   },
+   {
+    "label": "Shop name *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Shop name *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nKiotViet F&B\nName\nDescription\nConfiguration\nLàm theo\nhướng dẫn từ KiotViet\nđể lấy Client ID và Client Secret\nClient ID *\nClient Secret *\nShop name *\nCancel\nCreate data source"
+ },
+ "Klaviyo": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=80",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nKlaviyo"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nKlaviyo\nName\nDescription\nConfiguration\nAccount name\nAPI Key\nCancel\nCreate data source"
+ },
+ "Lark Base": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=27",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLark Base"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nLark Base\nName\nDescription\nConfiguration\nApp type\nElton app\n\nYou'll authorize this data source with Lark after you create it.\n\nCancel\nCreate data source"
+ },
+ "Lark Admin": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=91",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLark Admin"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nCustom app"
+   },
+   {
+    "label": "App ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App ID"
+   },
+   {
+    "label": "App secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App secret"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nLark Admin\nName\nDescription\nConfiguration\nApp type\nCustom app\nApp ID\nApp secret\nCancel\nCreate data source"
+ },
+ "Lark Approval": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=77",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLark Approval"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nCustom app"
+   },
+   {
+    "label": "App ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App ID"
+   },
+   {
+    "label": "App secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App secret"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nLark Approval\nName\nDescription\nConfiguration\nApp type\nCustom app\nApp ID\nApp secret\nCancel\nCreate data source"
+ },
+ "Lark Attendance": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=94",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLark Attendance"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nCustom app"
+   },
+   {
+    "label": "App ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App ID"
+   },
+   {
+    "label": "App secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App secret"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nLark Attendance\nName\nDescription\nConfiguration\nApp type\nCustom app\nApp ID\nApp secret\nCancel\nCreate data source"
+ },
+ "Lark Sheets": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=76",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLark Sheets"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nLark Sheets\nName\nDescription\nConfiguration\nApp type\nElton app\n\nYou'll authorize this data source with Lark after you create it.\n\nCancel\nCreate data source"
+ },
+ "Lazada": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=9",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLazada"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nLazada\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Lazada after you create it.\n\nCancel\nCreate data source"
+ },
+ "Lazada Ads": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=58",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLazada Ads"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nLazada Ads\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Lazada after you create it.\n\nCancel\nCreate data source"
+ },
+ "Loyverse": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=66",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nLoyverse"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Access token *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Access token *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nLoyverse\nName\nDescription\nConfiguration\nAccess token *\nCancel\nCreate data source"
+ },
+ "MePuzz": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=54",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMePuzz"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App Code *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App Code *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMePuzz\nName\nDescription\nConfiguration\nApp Code *\nCancel\nCreate data source"
+ },
+ "MISA AMIS": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=41",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMISA AMIS"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Org company code",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Org company code"
+   },
+   {
+    "label": "App ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App ID"
+   },
+   {
+    "label": "Access code",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Access code"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMISA AMIS\nName\nDescription\nConfiguration\nOrg company code\nApp ID\nAccess code\nCancel\nCreate data source"
+ },
+ "MISA CRM": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=68",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMISA CRM"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App ID"
+   },
+   {
+    "label": "App secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App secret"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMISA CRM\nName\nDescription\nConfiguration\nApp ID\nApp secret\nCancel\nCreate data source"
+ },
+ "Mixpanel": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=37",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMixpanel"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Service account username *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Service account username *"
+   },
+   {
+    "label": "Service account secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Service account secret *"
+   },
+   {
+    "label": "Server location",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Server location\nUS"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMixpanel\nName\nDescription\nConfiguration\nService account username *\nService account secret *\nServer location\nUS\nCancel\nCreate data source"
+ },
+ "Mux": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=35",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nMux"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Token ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Token ID *"
+   },
+   {
+    "label": "Token Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Token Secret *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nMux\nName\nDescription\nConfiguration\nToken ID *\nToken Secret *\nCancel\nCreate data source"
+ },
+ "Namitech": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=61",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nNamitech"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Sub Domain *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Sub Domain *"
+   },
+   {
+    "label": "API Token *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Token *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nNamitech\nName\nDescription\nConfiguration\nAPI Sub Domain *\nAPI Token *\nCancel\nCreate data source"
+ },
+ "Nhanh.vn": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=20",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nNhanh.vn"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Version",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Version\nv3"
+   },
+   {
+    "label": "Business name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Business name"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nNhanh.vn\nName\nDescription\nConfiguration\nAPI Version\nv3\nBusiness name\nCancel\nCreate data source"
+ },
+ "Notion": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=39",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nNotion"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nNotion\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Notion after you create it.\n\nCancel\nCreate data source"
+ },
+ "OmiCall": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=92",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nOmiCall"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nOmiCall\nName\nDescription\nConfiguration\nAPI Key\nCancel\nCreate data source"
+ },
+ "OnCustomer": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=49",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nOnCustomer"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Domain *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Domain *"
+   },
+   {
+    "label": "API Token *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Token *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nOnCustomer\nName\nDescription\nConfiguration\nDomain *\nAPI Token *\nCancel\nCreate data source"
+ },
+ "OpenAI Ads": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=99",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nOpenAI Ads"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Token",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Token"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nOpenAI Ads\nName\nDescription\nConfiguration\nAPI Token\nTest connection\nCancel\nCreate data source"
+ },
+ "Oracle BI Publisher": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=30",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nOracle BI Publisher"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "URL *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "URL *"
+   },
+   {
+    "label": "User ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "User ID *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nOracle BI Publisher\nName\nDescription\nConfiguration\nURL *\nUser ID *\nPassword *\nCancel\nCreate data source"
+ },
+ "Oviro": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=93",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nOviro"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   },
+   {
+    "label": "API Secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Secret"
+   },
+   {
+    "label": "Company ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Company ID"
+   },
+   {
+    "label": "Base URL",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Base URL"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nOviro\nName\nDescription\nConfiguration\nAccount name\nAPI Key\nAPI Secret\nCompany ID\nBase URL\nCancel\nCreate data source"
+ },
+ "Palexy": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=33",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPalexy"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nPalexy\nName\nDescription\nConfiguration\nAPI Key *\nCancel\nCreate data source"
+ },
+ "Pancake Chat": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=46",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPancake Chat"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Access Token *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Access Token *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nPancake Chat\nName\nDescription\nConfiguration\nAccess Token *\nCancel\nCreate data source"
+ },
+ "Pancake POS": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=38",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPancake POS"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   },
+   {
+    "label": "Shop ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Shop ID"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nPancake POS\nName\nDescription\nConfiguration\nAccount name\nShop ID\nAPI Key\nCancel\nCreate data source"
+ },
+ "Paypal": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=40",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPaypal"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Client ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client ID *"
+   },
+   {
+    "label": "Client secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client secret *"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nPaypal\nName\nDescription\nConfiguration\nClient ID *\nClient secret *\nAccount name\nCancel\nCreate data source"
+ },
+ "Pinterest": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=73",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPinterest"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nPinterest\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Pinterest after you create it.\n\nCancel\nCreate data source"
+ },
+ "PiTEL Call Center": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=90",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nPiTEL Call Center"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API URL",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "example.tel4vn.com",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API URL"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nPiTEL Call Center\nName\nDescription\nConfiguration\nAPI URL\nAPI Key\nCancel\nCreate data source"
+ },
+ "Sapo Invoice": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=97",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nSapo Invoice"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   },
+   {
+    "label": "Client ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client ID"
+   },
+   {
+    "label": "Client secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client secret"
+   },
+   {
+    "label": "Connected tenant ID",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Connected tenant ID"
+   },
+   {
+    "label": "Connected tenant name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Connected tenant name"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nSapo Invoice\nName\nDescription\nConfiguration\nContact Sapo to create a private app for Sapo Invoice and get its app info.\nAccount name\nClient ID\nClient secret\nConnected tenant ID\nConnected tenant name\nCancel\nCreate data source"
+ },
+ "Sapo POS": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=63",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nSapo POS"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Store Name *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Store Name *"
+   },
+   {
+    "label": "API Key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key *"
+   },
+   {
+    "label": "Secret Key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret Key *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nSapo POS\nName\nDescription\nConfiguration\nContact Sapo to create a private app for Sapo POS and get its app info.\nStore Name *\nAPI Key *\nSecret Key *\nCancel\nCreate data source"
+ },
+ "Sapo Web": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=45",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nSapo Web"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Store name",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Store name"
+   },
+   {
+    "label": "Version",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Version\nv3"
+   },
+   {
+    "label": "API Key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key"
+   },
+   {
+    "label": "Secret key",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Secret key"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nSapo Web\nName\nDescription\nConfiguration\nStore name\nVersion\nv3\nLàm theo\nhướng dẫn ở bước 1\nđể lấy thông tin.\nAPI Key\nSecret key\nCancel\nCreate data source"
+ },
+ "ShopBase": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=42",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nShopBase"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API key *"
+   },
+   {
+    "label": "Password *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Password *"
+   },
+   {
+    "label": "Base Url *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Base Url *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nShopBase\nName\nDescription\nConfiguration\nAPI key *\nPassword *\nBase Url *\nCancel\nCreate data source"
+ },
+ "Shopee": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=18",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nShopee"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "Optional. If left blank, the shop name from Shopee is used as the table suffix.",
+    "text": "Account name\nOptional. If left blank, the shop name from Shopee is used as the table suffix."
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nShopee\nName\nDescription\nConfiguration\nAccount name\nOptional. If left blank, the shop name from Shopee is used as the table suffix.\n\nYou'll authorize this data source with Shopee after you create it.\n\nCancel\nCreate data source"
+ },
+ "Shopee Ads": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=51",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nShopee Ads"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nShopee Ads\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Shopee after you create it.\n\nCancel\nCreate data source"
+ },
+ "Shopee Affiliate Marketing Solution": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=84",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nShopee Affiliate Marketing Solution"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "Optional. If left blank, the shop name from Shopee is used as the table suffix.",
+    "text": "Account name\nOptional. If left blank, the shop name from Shopee is used as the table suffix."
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nShopee Affiliate Marketing Solution\nName\nDescription\nConfiguration\nAccount name\nOptional. If left blank, the shop name from Shopee is used as the table suffix.\n\nYou'll authorize this data source with Shopee after you create it.\n\nCancel\nCreate data source"
+ },
+ "Shopee Brand Portal": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=98",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nShopee Brand Portal"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Timezone",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Timezone\nGMT+7"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nShopee Brand Portal\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Shopee after you create it.\n\nTimezone\nGMT+7\n\nSign in as a principal administrator — a Shopee account without Brand Portal access cannot complete this.\n\nCancel\nCreate data source"
+ },
+ "Shopify": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=44",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nShopify"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Shop name *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Shop name *"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nDev Dashboard app"
+   },
+   {
+    "label": "Client ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client ID *"
+   },
+   {
+    "label": "Client Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client Secret *"
+   },
+   {
+    "label": "Shopify plan",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Shopify plan\nBasic"
+   },
+   {
+    "label": "App has read_users permission",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App has read_users permission"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nShopify\nName\nDescription\nConfiguration\nShop name *\nApp type\nDev Dashboard app\nRecommended for apps created in the Shopify Dev Dashboard.\nFollow the instruction to get your Client ID & Client Secret.\nClient ID *\nClient Secret *\nShopify plan\nBasic\nApp has read_users permission\nCancel\nCreate data source"
+ },
+ "Smax": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=55",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nSmax"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Business Alias *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Business Alias *"
+   },
+   {
+    "label": "Token *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Token *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nSmax\nName\nDescription\nConfiguration\nBusiness Alias *\nToken *\nCancel\nCreate data source"
+ },
+ "South Telecom VN": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=86",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nSouth Telecom VN"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Secret",
+    "required": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Secret"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nSouth Telecom VN\nName\nDescription\nConfiguration\nAPI Secret\nCancel\nCreate data source"
+ },
+ "Stocky (Shopify App)": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=67",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nStocky (Shopify App)"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Shop name *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Shop name *"
+   },
+   {
+    "label": "API Key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nStocky (Shopify App)\nName\nDescription\nConfiguration\nShop name *\nAPI Key *\nCancel\nCreate data source"
+ },
+ "Stripe": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=36",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nStripe"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "API Key *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "API Key *"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nStripe\nName\nDescription\nConfiguration\nAPI Key *\nAccount name\nCancel\nCreate data source"
+ },
+ "Subiz Chat": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=29",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nSubiz Chat"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Enable webhook",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "button",
+      "type": "button",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Enable webhook"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nSubiz Chat\nName\nDescription\nConfiguration\nEnable webhook\nCancel\nCreate data source"
+ },
+ "Tiktok Account Insights": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=47",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nTiktok Account Insights"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nTiktok Account Insights\nName\nDescription\nConfiguration\nApp type\nElton app\n\nYou'll authorize this data source with TikTok after you create it.\n\nCancel\nCreate data source"
+ },
+ "TikTok Ads": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=19",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nTikTok Ads"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nTikTok Ads\nName\nDescription\nConfiguration\nApp type\nElton app\nCancel\nCreate data source"
+ },
+ "Tiktok Shop": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=8",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nTiktok Shop"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nElton app"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nTiktok Shop\nName\nDescription\nConfiguration\nApp type\nElton app\n\nYou'll authorize this data source with TikTok Shop after you create it.\n\nCancel\nCreate data source"
+ },
+ "VietFul": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=60",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nVietFul"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Realm *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Realm *"
+   },
+   {
+    "label": "Client ID *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client ID *"
+   },
+   {
+    "label": "Client Secret *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "password",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Client Secret *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nVietFul\nName\nDescription\nConfiguration\nRealm *\nClient ID *\nClient Secret *\nCancel\nCreate data source"
+ },
+ "Xero": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=69",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nXero"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nXero\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Xero after you create it.\n\nCancel\nCreate data source"
+ },
+ "XML Endpoint": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=22",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nXML Endpoint"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Endpoint URL *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "Link to XML endpoint, example: https://yourdomain.com/feed.xml",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Endpoint URL *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nXML Endpoint\nName\nDescription\nConfiguration\nEndpoint URL *\nCancel\nCreate data source"
+ },
+ "YouTube Analytics": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=17",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nYouTube Analytics"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nYouTube Analytics\nName\nDescription\nConfiguration\n\nYou'll authorize this data source with Google after you create it.\n\nCancel\nCreate data source"
+ },
+ "Zalo OA": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=48",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nZalo OA"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Account name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Account name"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nZalo OA\nName\nDescription\nConfiguration\nAccount name\n\nYou'll authorize this data source with Zalo after you create it.\n\nCancel\nCreate data source"
+ },
+ "Kafka": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=57",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nKafka"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "Consumer group*",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Consumer group*"
+   },
+   {
+    "label": "Bootstrap Servers * (single, or comma seperated)",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "host1:port1, host2:port2, host3:port3, ...",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Bootstrap Servers * (single, or comma seperated)"
+   },
+   {
+    "label": "Offset Reset *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Offset Reset *\nEarliest"
+   },
+   {
+    "label": "Security protocol *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Security protocol *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nShow documentation\nGeneral information\nType\nKafka\nName\nDescription\nConfiguration\nConsumer group*\nBootstrap Servers * (single, or comma seperated)\nOffset Reset *\nEarliest\nSecurity protocol *\nTest connection\nCancel\nCreate data source"
+ },
+ "Google Drive": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=11",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Drive"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nService account"
+   },
+   {
+    "label": "JSON Credentials *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "JSON Credentials *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nGoogle Drive\nName\nDescription\nConfiguration\nApp type\nService account\nJSON Credentials *\nCancel\nCreate data source"
+ },
+ "Google Sheets": {
+  "url": "https://eltondata.com/en/app/datasource/create?sourceTypeId=12",
+  "fields": [
+   {
+    "label": "Type",
+    "required": false,
+    "inputs": [],
+    "extra": "",
+    "text": "Type\nGoogle Sheets"
+   },
+   {
+    "label": "Name",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Name"
+   },
+   {
+    "label": "Description",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "Description"
+   },
+   {
+    "label": "App type",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "div",
+      "type": "ant-select",
+      "ph": "",
+      "val": ""
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "App type\nService account"
+   },
+   {
+    "label": "JSON Credentials *",
+    "required": false,
+    "inputs": [
+     {
+      "tag": "textarea",
+      "type": "textarea",
+      "ph": "",
+      "val": ""
+     }
+    ],
+    "extra": "",
+    "text": "JSON Credentials *"
+   }
+  ],
+  "text": "Data Sources\n/\nCreate data source\nGeneral information\nType\nGoogle Sheets\nName\nDescription\nConfiguration\nApp type\nService account\nJSON Credentials *\nCancel\nCreate data source"
+ }
+}

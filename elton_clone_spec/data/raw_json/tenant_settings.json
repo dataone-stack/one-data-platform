@@ -1,0 +1,11 @@
+{
+ "data": {
+  "settings": {
+   "allow_user_create_tags": true,
+   "require_transformation_approval_on_create": false,
+   "require_transformation_approval_on_edit": false
+  }
+ },
+ "message": "Success",
+ "success": true
+}
